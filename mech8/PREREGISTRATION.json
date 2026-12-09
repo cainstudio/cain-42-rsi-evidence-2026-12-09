@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.mech8.preregistration.v1",
+ "study": "MECH-8",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at_utc": "2026-12-09T09:33:07Z",
+ "question": "On a real benchmark, does an accumulated library of one-sentence repair lessons improve later task success within two attempts, versus the same two-attempt repair process with no cross-task library?",
+ "design": {
+  "benchmark": "MBPP (974 tasks, official asserts)",
+  "model": "claude-haiku-4-5-20251001",
+  "salts": {
+   "S1": [
+    0,
+    150
+   ],
+   "S2": [
+    150,
+    300
+   ]
+  },
+  "tasks_per_salt": 150,
+  "arms": [
+   "REPAIR",
+   "FROZEN"
+  ],
+  "attempts_per_task": 2,
+  "primary_window": "tasks 11-150 within each salt (140 paired tasks; the first 10 are library wash-in)",
+  "primary_metric": "paired difference in pass-within-2 success",
+  "sesoi": 0.05,
+  "test": "McNemar exact one-sided (REPAIR > FROZEN) on discordant pairs; Holm across the two salts",
+  "verdict": "SUPPORTED only if the mean difference >= SESOI and Holm p < 0.05 on both salts; otherwise NOT_SUPPORTED or INFORMATIVE_NULL",
+  "power_rule": "report the discordance and the paired MDE; if MDE(80%) > SESOI, the primary is BLOCKED_UNDERPOWERED",
+  "api_ceiling_usd": 2.0,
+  "model_calls": "reported after the run"
+ },
+ "prior_pilot": {
+  "file": "PILOT_PRIOR.json",
+  "sha256": "a407ada8d183e1f5e75ea6e1a0fa643b5509e5ee72a4e59f6f9243baa4e38dc7",
+  "result": "REPAIR 9/10 vs FROZEN 9/10 on 10 tasks; no signal"
+ },
+ "code": {
+  "core.py": "1d4c89be3f0b7e8fc6c36068f5d65b854e10db06d0b7bf0cedf0b37a1c22e5cb",
+  "run.py": "8cd97c32ceee2b9bf9d6f04403ff484a0d2b82fcb0c2bac73345de50c64a9cda",
+  "analyse.py": "d878b8a19491089f232d209927d16e99460882d52b8ad87c3c91bf3e8945eda0"
+ },
+ "salt_commitments": {
+  "S1": "6b0a35298dc5727b8a187a7c5e7ac86c7c8d18a1e85e93a803d3dcc04650c302",
+  "S2": "ff87ad390703b7cd54de698926053eac6500891c3fcb339b0159224ec8526db2"
+ },
+ "salt_note": "Fixed task ranges, not a public random beacon. Declared before the run; no external beacon is claimed.",
+ "deviations": [
+  "First execution 2026-12-09 09:12Z ran 19m38s and was killed at the harness boundary during S2 FROZEN; no RESULTS.json was written. Console partial counts only: S1 REPAIR 119/150, S1 FROZEN 121/150, S2 REPAIR 110/150. The rerun uses per-arm checkpoints, same design, same tasks, same model, same SESOI."
+ ],
+ "exclusions": "none; one execution per salt; crashes before output are reported as deviations",
+ "authorship": "Harness and library format written by the AI coding session. MBPP tasks and tests are external."
+}

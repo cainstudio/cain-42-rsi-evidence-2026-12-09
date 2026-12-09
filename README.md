@@ -17,6 +17,7 @@ This repository holds the new RSI records from the 9 December 2026 campaign: the
 | **MECH-5** — HumanEval baseline | `CEILING` (10/10) | [`mech5/PILOT_HUMANEVAL.json`](mech5/PILOT_HUMANEVAL.json) |
 | **MECH-6** — real-surface MBPP library | `NO_LIBRARY_SIGNAL_UNDERPOWERED` | [`mech6/PILOT_MBPP.json`](mech6/PILOT_MBPP.json) |
 | **MECH-7** — real-surface MBPP repair library | `NO_REPAIR_LIBRARY_SIGNAL_UNDERPOWERED` | [`mech7/PILOT_REPAIR.json`](mech7/PILOT_REPAIR.json) |
+| **MECH-8** — powered MBPP repair campaign | `BLOCKED_BY_API_BUDGET` | [`mech8/BLOCKED_API_BUDGET.json`](mech8/BLOCKED_API_BUDGET.json) |
 | **SOP-3** — second-order under shared structure | `SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE` | [`sop3/SOP3_REPORT.json`](sop3/SOP3_REPORT.json) |
 | **SOP-4** — self-rewrite | `NOT_SUPPORTED` | [`sop4/SOP4_REPORT.json`](sop4/SOP4_REPORT.json) |
 | SOP-3 claim audit | Corrected claim and clause table | [`publications/SOP3_CLAIM_AUDIT.md`](publications/SOP3_CLAIM_AUDIT.md) |
@@ -35,12 +36,14 @@ This repository holds the new RSI records from the 9 December 2026 campaign: the
 - **General Level E.** SOP-3 is second-order under shared structure on a constructed domain, with a human-designed fix. SOP-4, the self-rewrite study, is `NOT_SUPPORTED`.
 - **Real-surface Level E.** MECH-3/4/5 are ceiling or floor; HumanEval is 10/10. MBPP has range (0.65), but the solution library shows no signal (LIB = FROZEN = RANDOM = 8/10; 2× compute 9/10) and the pilot is underpowered.
 - **Real-surface repair transfer.** A one-sentence repair lesson did not change any MBPP task outcome: REPAIR 9/10, FROZEN 9/10, identical per-task results.
+- **Powered real-surface repair.** MECH-8 could not be completed: the API balance reached zero after one surviving arm. The unpaired console counts (S1 REPAIR 119 vs FROZEN 121) are not a paired test and are not evidence.
 - **Independent review.** All of the above is same-team; no external reviewer, no independent reproduction.
 
 ## Seals and cost
 
 - MECH-1, MECH-2, MECH-2R: 0 model calls, $0. Sealed bundles with manifests, Merkle roots and stdlib verifiers in their directories.
 - MECH-3/4/5/6/7: pilots, not sealed, not evidence. 192 model calls total, **$0.1546**.
+- MECH-8: powered campaign blocked by API budget; **$0.6531** spent, one arm survived. Not evidence.
 - SOP-3: preregistered, sealed bundle, Merkle `271c8734e5656453ec84d1b6070e5fe87833f8e9005d61076ac060ab3eb46dce`, verifier 33/33.
 
 ## One-line position

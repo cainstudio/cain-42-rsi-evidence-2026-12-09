@@ -1,0 +1,943 @@
+{
+ "salt": "S1",
+ "arm": "REPAIR",
+ "tasks": [
+  {
+   "task_id": 1,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00278
+  },
+  {
+   "task_id": 2,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00026
+  },
+  {
+   "task_id": 3,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00066
+  },
+  {
+   "task_id": 4,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00047
+  },
+  {
+   "task_id": 5,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00498
+  },
+  {
+   "task_id": 6,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00109
+  },
+  {
+   "task_id": 7,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00024
+  },
+  {
+   "task_id": 8,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00019
+  },
+  {
+   "task_id": 9,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00084
+  },
+  {
+   "task_id": 10,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00018
+  },
+  {
+   "task_id": 11,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00056
+  },
+  {
+   "task_id": 12,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00017
+  },
+  {
+   "task_id": 13,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00065
+  },
+  {
+   "task_id": 14,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00021
+  },
+  {
+   "task_id": 15,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00094
+  },
+  {
+   "task_id": 16,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00077
+  },
+  {
+   "task_id": 17,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00018
+  },
+  {
+   "task_id": 18,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00261
+  },
+  {
+   "task_id": 19,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00045
+  },
+  {
+   "task_id": 20,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00096
+  },
+  {
+   "task_id": 21,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00025
+  },
+  {
+   "task_id": 22,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00086
+  },
+  {
+   "task_id": 23,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00029
+  },
+  {
+   "task_id": 24,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00068
+  },
+  {
+   "task_id": 25,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0005
+  },
+  {
+   "task_id": 26,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00118
+  },
+  {
+   "task_id": 27,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00028
+  },
+  {
+   "task_id": 28,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00058
+  },
+  {
+   "task_id": 29,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00033
+  },
+  {
+   "task_id": 30,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00117
+  },
+  {
+   "task_id": 31,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00224
+  },
+  {
+   "task_id": 32,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00086
+  },
+  {
+   "task_id": 33,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00089
+  },
+  {
+   "task_id": 34,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00091
+  },
+  {
+   "task_id": 35,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00059
+  },
+  {
+   "task_id": 36,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00093
+  },
+  {
+   "task_id": 37,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00057
+  },
+  {
+   "task_id": 38,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00074
+  },
+  {
+   "task_id": 39,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00224
+  },
+  {
+   "task_id": 40,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00038
+  },
+  {
+   "task_id": 41,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00031
+  },
+  {
+   "task_id": 42,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00062
+  },
+  {
+   "task_id": 43,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00103
+  },
+  {
+   "task_id": 44,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00089
+  },
+  {
+   "task_id": 45,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00087
+  },
+  {
+   "task_id": 46,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00029
+  },
+  {
+   "task_id": 47,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.001
+  },
+  {
+   "task_id": 48,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00186
+  },
+  {
+   "task_id": 49,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00129
+  },
+  {
+   "task_id": 50,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00109
+  },
+  {
+   "task_id": 51,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0004
+  },
+  {
+   "task_id": 52,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00028
+  },
+  {
+   "task_id": 53,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.001
+  },
+  {
+   "task_id": 54,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0008
+  },
+  {
+   "task_id": 55,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00062
+  },
+  {
+   "task_id": 56,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00096
+  },
+  {
+   "task_id": 57,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00126
+  },
+  {
+   "task_id": 58,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00035
+  },
+  {
+   "task_id": 59,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00222
+  },
+  {
+   "task_id": 60,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00235
+  },
+  {
+   "task_id": 61,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00124
+  },
+  {
+   "task_id": 62,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00029
+  },
+  {
+   "task_id": 63,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00149
+  },
+  {
+   "task_id": 64,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00036
+  },
+  {
+   "task_id": 65,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00116
+  },
+  {
+   "task_id": 66,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00028
+  },
+  {
+   "task_id": 67,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00142
+  },
+  {
+   "task_id": 68,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00069
+  },
+  {
+   "task_id": 69,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00053
+  },
+  {
+   "task_id": 70,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00121
+  },
+  {
+   "task_id": 71,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.001
+  },
+  {
+   "task_id": 72,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00098
+  },
+  {
+   "task_id": 73,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00079
+  },
+  {
+   "task_id": 74,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00341
+  },
+  {
+   "task_id": 75,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00149
+  },
+  {
+   "task_id": 76,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00181
+  },
+  {
+   "task_id": 77,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00121
+  },
+  {
+   "task_id": 78,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0008
+  },
+  {
+   "task_id": 79,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00029
+  },
+  {
+   "task_id": 80,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00061
+  },
+  {
+   "task_id": 81,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00121
+  },
+  {
+   "task_id": 82,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00032
+  },
+  {
+   "task_id": 83,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.0008
+  },
+  {
+   "task_id": 84,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00078
+  },
+  {
+   "task_id": 85,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00032
+  },
+  {
+   "task_id": 86,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00063
+  },
+  {
+   "task_id": 87,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00081
+  },
+  {
+   "task_id": 88,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00043
+  },
+  {
+   "task_id": 89,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00129
+  },
+  {
+   "task_id": 90,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00035
+  },
+  {
+   "task_id": 91,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00131
+  },
+  {
+   "task_id": 92,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00271
+  },
+  {
+   "task_id": 93,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00029
+  },
+  {
+   "task_id": 94,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00131
+  },
+  {
+   "task_id": 95,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00063
+  },
+  {
+   "task_id": 96,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00072
+  },
+  {
+   "task_id": 97,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0008
+  },
+  {
+   "task_id": 98,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00047
+  },
+  {
+   "task_id": 99,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00065
+  },
+  {
+   "task_id": 100,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00251
+  },
+  {
+   "task_id": 101,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00069
+  },
+  {
+   "task_id": 102,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00102
+  },
+  {
+   "task_id": 103,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00205
+  },
+  {
+   "task_id": 104,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00038
+  },
+  {
+   "task_id": 105,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00031
+  },
+  {
+   "task_id": 106,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00129
+  },
+  {
+   "task_id": 107,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00398
+  },
+  {
+   "task_id": 108,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00184
+  },
+  {
+   "task_id": 109,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0011
+  },
+  {
+   "task_id": 110,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00379
+  },
+  {
+   "task_id": 111,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00153
+  },
+  {
+   "task_id": 112,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0003
+  },
+  {
+   "task_id": 113,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00055
+  },
+  {
+   "task_id": 114,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00177
+  },
+  {
+   "task_id": 115,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00034
+  },
+  {
+   "task_id": 116,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00032
+  },
+  {
+   "task_id": 117,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.0015
+  },
+  {
+   "task_id": 118,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00088
+  },
+  {
+   "task_id": 119,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00111
+  },
+  {
+   "task_id": 120,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00067
+  },
+  {
+   "task_id": 121,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00394
+  },
+  {
+   "task_id": 122,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00217
+  },
+  {
+   "task_id": 123,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00124
+  },
+  {
+   "task_id": 124,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00116
+  },
+  {
+   "task_id": 125,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00135
+  },
+  {
+   "task_id": 126,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00073
+  },
+  {
+   "task_id": 127,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00076
+  },
+  {
+   "task_id": 128,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00092
+  },
+  {
+   "task_id": 129,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00162
+  },
+  {
+   "task_id": 130,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00131
+  },
+  {
+   "task_id": 131,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00096
+  },
+  {
+   "task_id": 132,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.0008
+  },
+  {
+   "task_id": 133,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00032
+  },
+  {
+   "task_id": 134,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00134
+  },
+  {
+   "task_id": 135,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00057
+  },
+  {
+   "task_id": 136,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00161
+  },
+  {
+   "task_id": 137,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00078
+  },
+  {
+   "task_id": 138,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00378
+  },
+  {
+   "task_id": 139,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00064
+  },
+  {
+   "task_id": 140,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.002
+  },
+  {
+   "task_id": 141,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.0014
+  },
+  {
+   "task_id": 142,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00185
+  },
+  {
+   "task_id": 143,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00079
+  },
+  {
+   "task_id": 144,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00068
+  },
+  {
+   "task_id": 145,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00046
+  },
+  {
+   "task_id": 146,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00066
+  },
+  {
+   "task_id": 147,
+   "pass": true,
+   "attempts": 2,
+   "cost": 0.00359
+  },
+  {
+   "task_id": 148,
+   "pass": false,
+   "attempts": 2,
+   "cost": 0.00202
+  },
+  {
+   "task_id": 149,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00183
+  },
+  {
+   "task_id": 150,
+   "pass": true,
+   "attempts": 1,
+   "cost": 0.00142
+  }
+ ],
+ "lessons": [
+  "Always verify that function return values match the expected output format and type specified by the test cases before implementation.",
+  "Always test edge cases including empty inputs, single elements, and cases where the expected condition is never met to verify the function returns the correct default value.",
+  "Always verify that the input is in the expected format (a string or sequence of binary digits) before converting, rather than relying on implicit type coercion.",
+  "Always verify that string-to-integer conversions preserve the intended data type and semantic meaning, not just the syntactic representation.",
+  "Always run the failing test against the corrected function to verify it passes before considering the repair complete.",
+  "Always verify that array/list indices are within bounds before accessing them, using length checks like `N < len(row)` to prevent IndexError exceptions.",
+  "Always verify that the function handles empty input cases before applying operations like `min()` that require non-empty sequences.",
+  "Always consider edge cases like empty inputs and ensure they align with the intended behavior before implementing the main logic.",
+  "Always verify that function implementations match their docstrings and return the correct type and value as specified in the test cases.",
+  "Always validate that input collections are non-empty and that their elements have the expected structure before accessing them.",
+  "Always consider whether your data structures can be nested and implement recursive handling for recursive data types.",
+  "Always run failing tests against the corrected code to verify they pass.",
+  "Always verify that mappings are bijective (one-to-one) by checking both directions of the mapping to ensure no two different keys map to the same value and vice versa.",
+  "Always verify that the function's return type matches the expected output format of the test, not just the logical correctness of the filtering logic.",
+  "Always verify that loop bounds and array/dimension indexing correctly handle edge cases like minimum values and off-by-one errors through unit tests with small input values.",
+  "Always write unit tests that cover edge cases such as tuples of unequal lengths before implementing the function.",
+  "Always verify that function inputs match their intended purpose by checking if the parameter name and usage align with the actual data structure being passed (e.g., iterating over `str1` suggests it should be a list, not a single string).",
+  "Always test edge cases and boundary conditions, particularly numbers with fewer elements than the algorithm assumes and the first/last elements that may not follow the same pattern as middle elements.",
+  "Always verify that your function returns the correct type and value by examining the actual test case and tracing through your logic with concrete examples before submission.",
+  "Always test edge cases like empty strings and single-word inputs without underscores to ensure the function handles all valid inputs correctly.",
+  "Always verify the order of operands when concatenating sequences, as the operation is not commutative and the order determines which sequence appears first in the result.",
+  "Always verify that your solution handles the actual problem requirements rather than just producing sorted output, such as by checking if the function needs to maintain a specific merge order or property beyond basic sorting.",
+  "Always trace through your logic with concrete examples to verify that each code path produces the expected output before considering the implementation complete.",
+  "Always verify that the function returns the exact data type and format expected by the test, including whether strings, lists, or other containers should be returned as-is or converted.",
+  "Always verify that the function's return type matches the test's expected type, not just the transformed data structure.",
+  "Always test edge cases like empty strings or None values, as they often require special handling distinct from the normal code path.",
+  "Always verify that the algorithm correctly handles duplicate elements and doesn't inadvertently reuse the same array index multiple times when searching for required values.",
+  "Always verify that mathematical operations on complex numbers are computed before applying functions that depend on the result, rather than applying the function to individual components.",
+  "Always verify that comparison operators match the requirement (e.g., use `>` for \"longer than\" rather than `>=` for \"at least\").",
+  "Always check the expected return type and structure of your function by examining the test case or docstring before implementation.",
+  "Always verify that function inputs match their expected types before performing operations, such as checking if elements are strings before joining them.",
+  "Always validate that array indices remain within bounds before accessing them, especially when iterating through nested structures with varying dimensions."
+ ],
+ "passed": 119,
+ "cost_usd": 0.1627,
+ "wall_seconds": 308.8
+}

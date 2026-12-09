@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.mech8.blocked.v1",
+ "study": "MECH-8",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "preregistration_sha256": "321089e0c797ce938ed6ac506d9d3c3a6ae5da9deffe3d6b3e869c33ca480180",
+ "verdict": "BLOCKED_BY_API_BUDGET",
+ "first_execution": {
+  "started": "2026-12-09T09:12:42Z",
+  "wall_seconds": 1178,
+  "outcome": "killed at the harness boundary during S2 FROZEN; no RESULTS.json",
+  "console_partial_unpaired": {"S1_REPAIR": "119/150", "S1_FROZEN": "121/150", "S2_REPAIR": "110/150"},
+  "note": "Console counts only; no per-task data; not a paired test and not evidence."
+ },
+ "rerun": {
+  "started": "2026-12-09T09:33:07Z",
+  "error": "anthropic.BadRequestError 400: Your credit balance is too low to access the Anthropic API",
+  "surviving_partial": "PARTIAL_S1_REPAIR.json — 119/150, $0.1627",
+  "note": "Checkpointed rerun stopped on the first arm because the account balance reached zero."
+ },
+ "spend_usd": {"first_execution": 0.4904, "blocked_rerun": 0.1627, "total_mech8": 0.6531, "cumulative_pilots": 0.8081},
+ "interpretation": "The powered real-surface repair campaign could not be completed. This is a resource block, not a null result and not a Level E claim. The unpaired console counts (S1 REPAIR 119 vs FROZEN 121) are consistent with no library benefit but cannot decide it.",
+ "limits": [
+  "one surviving arm; no FROZEN per-task data; no paired test",
+  "the API account is out of credit; no second provider key is configured",
+  "the first execution was killed at the harness boundary and wrote no RESULTS",
+  "no external reviewer, no independent reproduction"
+ ],
+ "next": "Top up the Anthropic balance or provide another model endpoint, then rerun: python3 run.py S1; python3 run.py S2. Per-arm checkpoints resume. Do not publish a verdict from the unpaired console counts."
+}
