@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.mech7.pilot.v1",
+ "study": "MECH-7",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "benchmark": "MBPP (974 tasks, official asserts)",
+ "model": "claude-haiku-4-5-20251001",
+ "date": "2026-12-09",
+ "design": "Repair library on a real benchmark. Attempt 1; if it fails, the model sees the failing test and tries again. REPAIR carries up to five one-sentence lessons distilled from earlier successful repairs; FROZEN carries none. Success is pass within two attempts. Same tasks, same tests.",
+ "tasks": 10,
+ "arms": {
+  "REPAIR": {"passed": 9, "of": 10, "per_task": [true, true, true, true, true, false, true, true, true, true], "attempts": [1, 1, 1, 1, 2, 2, 1, 1, 1, 1], "cost_usd": 0.0124},
+  "FROZEN": {"passed": 9, "of": 10, "per_task": [true, true, true, true, true, false, true, true, true, true], "attempts": [2, 1, 1, 1, 2, 2, 1, 1, 1, 1], "cost_usd": 0.0103}
+ },
+ "lessons_generated": ["Always verify that all code paths handle boundary conditions correctly, particularly ensuring that unfilled cells at the end of a column don't silently fail to be rejected."],
+ "total_calls": 26,
+ "total_cost_usd": 0.0227,
+ "verdict": "NO_REPAIR_LIBRARY_SIGNAL_UNDERPOWERED",
+ "interpretation": "REPAIR and FROZEN reached the same 9/10 and the same per-task outcomes. The one distilled lesson did not change any task that the task-specific failing test had not already fixed. At n=10 this is underpowered; it is a no-signal pilot, not a powered null, and not evidence for Level E.",
+ "limits": [
+  "10 tasks only; underpowered for a 0.05 effect",
+  "one model, one provider, one task order",
+  "only one lesson was generated; the library never reached five",
+  "MBPP failure modes may not recur often enough for cross-task transfer",
+  "not preregistered; exploratory"
+ ],
+ "next": "A powered campaign would need hundreds of tasks and McNemar with a preregistered SESOI. A more promising instrument is a benchmark whose failure modes recur across tasks (e.g., a repo with repeated bug classes), not independent MBPP problems. Do not scale this pilot as-is."
+}
