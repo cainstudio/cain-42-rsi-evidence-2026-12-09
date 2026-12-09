@@ -15,6 +15,7 @@ This index names every new RSI record added in this campaign, what it supports, 
 | **MECH-3** — real-surface string construction | `CEILING_NO_SEPARATION` | `experiments/mech3/PILOT_REAL_SURFACE.json` — 32 calls, $0.0257; all arms solve |
 | **MECH-4** — real-surface code repair | `NO_DISCRIMINATING_RANGE` | `experiments/mech4/PILOT_CODE_REPAIR.json` — 64 calls, $0.0426; ceiling and floor |
 | **MECH-5** — HumanEval baseline | `CEILING` | `experiments/mech5/PILOT_HUMANEVAL.json` — 10/10, $0.0085 |
+| **MECH-6** — real-surface MBPP library | `NO_LIBRARY_SIGNAL_UNDERPOWERED` | `experiments/mech6/PILOT_MBPP.json` — baseline 13/20 = 0.65; LIB = FROZEN = RANDOM = 8/10; 2× compute 9/10 |
 | **SOP-3** — second-order under shared structure | `SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE` | `artifacts/sop3/` — H10 +0.201 vs 4× fixed; H4 +0.156 vs +0.002 |
 | **SOP-4** — self-rewrite | `NOT_SUPPORTED` | `artifacts/sop4/` — self-rewrite beat its starting rule but not random search |
 | SOP-1, SOP-2, SOP-5 | `NOT_SUPPORTED` | published failures in `artifacts/sop1`, `sop2`, `sop5` |
@@ -32,13 +33,14 @@ The corrected SOP-3 claim and its clause-by-clause audit are in `publications/SO
 - **Open-ended RSI.** Not established; not establishable on a finite substrate.
 - **Compounding in the MECH line.** MECH-1's slope was null; MECH-2R's gain is a one-time learned rule retained, then flat.
 - **General Level E.** SOP-3 is second-order under shared structure on a constructed domain, with a human-designed fix. SOP-4, the self-rewrite study, is `NOT_SUPPORTED`.
-- **Real-surface Level E.** MECH-3/4/5 are ceiling or floor; HumanEval is 10/10. No instrument yet has a baseline between 0.3 and 0.7.
+- **Real-surface Level E.** MECH-3/4/5 are ceiling or floor; HumanEval is 10/10. MBPP has range (0.65) but the solution library shows no signal (LIB = FROZEN = RANDOM = 8/10; 2× compute 9/10) and the pilot is underpowered.
+- **Real-surface library transfer.** An accumulated library of the model's own successful MBPP solutions did not improve later tasks at n=10.
 - **Independent review.** All of the above is same-team; no external reviewer, no independent reproduction.
 
 ## Cost and seals
 
 - MECH-1, MECH-2, MECH-2R: 0 model calls, $0. Sealed bundles with manifests and Merkle roots in `rsi-evidence/mech1|mech2|mech2r/`.
-- MECH-3/4/5: pilots, not sealed, not evidence. 106 model calls total, **$0.0768**.
+- MECH-3/4/5/6: pilots, not sealed, not evidence. 166 model calls total, **$0.1319**.
 - SOP-3: preregistered, sealed bundle, Merkle `271c8734e5656453ec84d1b6070e5fe87833f8e9005d61076ac060ab3eb46dce`, verifier 33/33.
 
 ## One-line position

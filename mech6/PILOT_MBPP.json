@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.mech6.pilot.v1",
+ "study": "MECH-6",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "benchmark": "MBPP (974 tasks, official asserts)",
+ "model": "claude-haiku-4-5-20251001",
+ "date": "2026-12-09",
+ "calibration": {
+  "tasks": 20,
+  "passed": 13,
+  "baseline": 0.65,
+  "cost_usd": 0.0116,
+  "note": "A real benchmark with range: 13/20, not 0 or 1."
+ },
+ "library_pilot": {
+  "tasks": 10,
+  "arms": {
+   "LIB": {"passed": 8, "of": 10, "per_task": [false, true, true, true, true, false, true, true, true, true], "cost_usd": 0.0107},
+   "FROZEN": {"passed": 8, "of": 10, "per_task": [true, true, true, true, false, false, true, true, true, true], "cost_usd": 0.0074},
+   "RANDOM": {"passed": 8, "of": 10, "per_task": [true, true, true, true, false, false, true, true, true, true], "cost_usd": 0.0125},
+   "COMPUTE": {"passed": 9, "of": 10, "per_task": [true, true, true, true, true, false, true, true, true, true], "cost_usd": 0.0129, "note": "two attempts per task"}
+  },
+  "design": "LIB prompt carries up to three previous successful solutions; RANDOM carries three random earlier solutions; FROZEN carries none; COMPUTE gets two model attempts. Same MBPP tasks and tests."
+ },
+ "total_calls": 60,
+ "total_cost_usd": 0.0551,
+ "verdict": "NO_LIBRARY_SIGNAL_UNDERPOWERED",
+ "interpretation": "On a real benchmark with a 0.65 baseline, an accumulated library of the model's own successful solutions did not improve later success: LIB = FROZEN = RANDOM = 8/10. Two attempts per task reached 9/10. At n=10 this is underpowered; it is a no-signal pilot, not a null established with power, and not evidence for Level E.",
+ "limits": [
+  "10 pilot tasks + 20 calibration tasks; underpowered for a 0.05 effect",
+  "one model, one provider, one task order",
+  "MBPP tasks are largely independent; a solution library has little transfer surface",
+  "no external reviewer, no independent reproduction",
+  "not preregistered; exploratory"
+ ],
+ "next": "Either (a) power a real-surface campaign at hundreds of tasks with McNemar and a preregistered SESOI, or (b) change the process variable to a repair library (failed attempts + failing-test feedback), which has a plausible transfer surface. Do not scale this pilot as-is; it cannot decide a 0.05 effect."
+}
