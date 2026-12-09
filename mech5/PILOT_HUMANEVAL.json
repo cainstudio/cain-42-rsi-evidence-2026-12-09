@@ -1,0 +1,23 @@
+{
+ "schema": "cain42.mech5.pilot.v1",
+ "study": "MECH-5-calibration",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "benchmark": "HumanEval",
+ "model": "claude-haiku-4-5-20251001",
+ "date": "2026-12-09",
+ "design": "Baseline pass rate on the first 10 HumanEval tasks. One model call per task; the official test code decides pass/fail. This is a calibration, not a process-learning campaign.",
+ "tasks": 10,
+ "passed": 10,
+ "baseline": 1.0,
+ "cost_usd": 0.0085,
+ "wall_seconds": 14.7,
+ "verdict": "CEILING",
+ "interpretation": "The model solves 10/10. A benchmark at 1.00 has no range and cannot measure a process effect. Do not scale this sample; it would only estimate a ceiling more precisely.",
+ "limits": [
+  "10 tasks, one model, one provider, one attempt per task",
+  "exploratory calibration, not preregistered",
+  "no external reviewer, no independent reproduction",
+  "a ceiling is not a null effect: it means the instrument has no headroom"
+ ],
+ "next": "Calibrate on harder items (HumanEval+ / SWE-bench Lite subset) until the baseline is between ~0.3 and ~0.7, then preregister the repair-library campaign. No real-surface Level E claim without that."
+}

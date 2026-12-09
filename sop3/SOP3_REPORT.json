@@ -1,0 +1,364 @@
+{
+ "schema": "cain42.sop3.report.v1",
+ "study": "SOP-3",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 THIRD-ORDER: NOT TESTED",
+ "verdict": "SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE",
+ "endpoint": "per-world mean normalized fitness over tasks 8-47 (generations 2-6)",
+ "sesoi": 0.05,
+ "n_worlds_per_family": 80,
+ "selection": {
+  "SHARED": {
+   "best_fixed": "probe25",
+   "learn": "learn100",
+   "hindsight_fixed": "probe100"
+  },
+  "DRIFT": {
+   "best_fixed": "probe75",
+   "learn": "learn100",
+   "hindsight_fixed": "probe100"
+  },
+  "NULL": {
+   "best_fixed": "blind3",
+   "learn": "learn100",
+   "hindsight_fixed": "blind3"
+  }
+ },
+ "arm_means": {
+  "SHARED": {
+   "BEST_FIXED_2X": 0.775243,
+   "BEST_FIXED_4X": 0.798411,
+   "FIRST_ORDER": 0.762596,
+   "LEARN": 0.999792,
+   "LEARN_V1": 0.999757,
+   "RANDLINK": 0.764822,
+   "blind1": 0.750039,
+   "blind2": 0.76306,
+   "blind3": 0.763524,
+   "blind4": 0.74681,
+   "probe100": 0.76447,
+   "probe25": 0.763485,
+   "probe50": 0.763533,
+   "probe75": 0.763576
+  },
+  "DRIFT": {
+   "BEST_FIXED_2X": 0.777075,
+   "BEST_FIXED_4X": 0.80602,
+   "FIRST_ORDER": 0.763338,
+   "LEARN": 0.839288,
+   "LEARN_V1": 0.787192,
+   "RANDLINK": 0.763086,
+   "blind1": 0.750547,
+   "blind2": 0.762109,
+   "blind3": 0.762604,
+   "blind4": 0.747287,
+   "probe100": 0.762986,
+   "probe25": 0.761549,
+   "probe50": 0.761602,
+   "probe75": 0.762465
+  },
+  "NULL": {
+   "BEST_FIXED_2X": 0.780022,
+   "BEST_FIXED_4X": 0.810069,
+   "FIRST_ORDER": 0.761654,
+   "LEARN": 0.763238,
+   "LEARN_V1": 0.761827,
+   "RANDLINK": 0.763694,
+   "blind1": 0.750933,
+   "blind2": 0.762461,
+   "blind3": 0.762969,
+   "blind4": 0.74842,
+   "probe100": 0.762891,
+   "probe25": 0.762296,
+   "probe50": 0.762617,
+   "probe75": 0.762769
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "statement": "learning improver beats the dev-selected best fixed improver",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.2363064,
+   "sd_diff": 0.0067337725059754576,
+   "se": 0.0007528586534190115,
+   "t": 313.87883891198516,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.2348078723350291,
+    0.2378049276649709
+   ],
+   "mde80": 0.0021355927505427833,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "probe25",
+   "family": "SHARED",
+   "treatment_mean": 0.999791666875,
+   "control_mean": 0.763485266875,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H2": {
+   "statement": "the gain is learned content, not the number of group moves",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.23496958874999999,
+   "sd_diff": 0.007163439911876036,
+   "se": 0.000800896929784496,
+   "t": 293.3830559360806,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.23337544328773835,
+    0.23656373421226162
+   ],
+   "mde80": 0.0022718602879999127,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "RANDLINK",
+   "family": "SHARED",
+   "treatment_mean": 0.999791666875,
+   "control_mean": 0.764822078125,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H3": {
+   "statement": "the gain is search knowledge, not reused solutions",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.23719616625,
+   "sd_diff": 0.006580525300214104,
+   "se": 0.0007357250949467974,
+   "t": 322.3978193473915,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.2357317420800921,
+    0.23866059041990792
+   ],
+   "mde80": 0.0020869909272150026,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "FIRST_ORDER",
+   "family": "SHARED",
+   "treatment_mean": 0.999791666875,
+   "control_mean": 0.762595500625,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H6": {
+   "statement": "the gain survives a 25% per-task drift in the hidden linkage",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.07682286656250001,
+   "sd_diff": 0.01910361242146304,
+   "se": 0.002135848799510036,
+   "t": 35.96830757875894,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.072571565870497,
+    0.08107416725450302
+   ],
+   "mde80": 0.006058644862185701,
+   "n_required_sesoi": 2,
+   "treatment": "LEARN",
+   "control": "probe75",
+   "family": "DRIFT",
+   "treatment_mean": 0.8392881575000001,
+   "control_mean": 0.7624652909374999,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H7": {
+   "statement": "beats the best fixed improver chosen in hindsight on sealed data",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.23532116749999998,
+   "sd_diff": 0.006384086649273608,
+   "se": 0.0007137625861012323,
+   "t": 329.69109348444414,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.2339004586104409,
+    0.23674187638955907
+   ],
+   "mde80": 0.002024691085855251,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "probe100",
+   "family": "SHARED",
+   "treatment_mean": 0.999791666875,
+   "control_mean": 0.764470499375,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H9": {
+   "statement": "beats the best fixed improver given twice the evaluations",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.22454857625,
+   "sd_diff": 0.007758703669841153,
+   "se": 0.0008674494411520951,
+   "t": 258.86070772236343,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.2228219613274954,
+    0.22627519117250458
+   ],
+   "mde80": 0.0024606461379886187,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "BEST_FIXED_2X",
+   "family": "SHARED",
+   "treatment_mean": 0.999791666875,
+   "control_mean": 0.775243090625,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H10": {
+   "statement": "beats the best fixed improver given four times the evaluations",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.2013801875,
+   "sd_diff": 0.007041115750222963,
+   "se": 0.0007872206727471487,
+   "t": 255.8116097196069,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.1998132639464335,
+    0.2029471110535665
+   ],
+   "mde80": 0.002233065601572548,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "BEST_FIXED_4X",
+   "family": "SHARED",
+   "treatment_mean": 0.999791666875,
+   "control_mean": 0.798411479375,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H11": {
+   "statement": "the long-run evidence memory beats the SOP-2 learner under drift",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.05209629125,
+   "sd_diff": 0.02015739740389758,
+   "se": 0.0022536655422296385,
+   "t": 23.116247852136535,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.04761048219768221,
+    0.05658210030231779
+   ],
+   "mde80": 0.00639284913878118,
+   "n_required_sesoi": 2,
+   "treatment": "LEARN",
+   "control": "LEARN_V1",
+   "family": "DRIFT",
+   "treatment_mean": 0.8392881575000001,
+   "control_mean": 0.7871918662499999,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H4": {
+   "statement": "learner compounds (generation 6 minus generation 1) while the best fixed does not",
+   "kind": "compounding",
+   "learn": {
+    "n": 80,
+    "mean_diff": 0.1557508578125,
+    "sd_diff": 0.032986903423381626,
+    "se": 0.003688047921095092,
+    "t": 42.23124567379615,
+    "df": 79,
+    "p": 0.0,
+    "ci95": [
+     0.1484099820526201,
+     0.1630917335723799
+    ],
+    "mde80": 0.010461682771628442,
+    "n_required_sesoi": 4
+   },
+   "best_fixed": {
+    "n": 80,
+    "mean_diff": 0.0019314218750000015,
+    "sd_diff": 0.01853661154115711,
+    "se": 0.002072456173926722,
+    "t": 0.9319482357692033,
+    "df": 79,
+    "p": 0.3542027243950896,
+    "ci95": [
+     -0.0021936989520837053,
+     0.006056542702083708
+    ],
+    "mde80": 0.005878822486473097,
+    "n_required_sesoi": 2
+   },
+   "supported": true
+  },
+  "H5": {
+   "statement": "with no shared structure, learning is non-inferior to the best fixed (margin SESOI)",
+   "kind": "non-inferiority",
+   "n": 80,
+   "mean_diff": 0.00026909875000000747,
+   "sd_diff": 0.006962888555201082,
+   "se": 0.0007784746064592457,
+   "t": 0.3456744096303354,
+   "df": 79,
+   "p": 0.7305062322752964,
+   "ci95": [
+    -0.0012804161940850648,
+    0.0018186136940850795
+   ],
+   "mde80": 0.0022082561161858977,
+   "n_required_sesoi": 1,
+   "treatment": "LEARN",
+   "control": "blind3",
+   "family": "NULL",
+   "treatment_mean": 0.763237874375,
+   "control_mean": 0.762968775625,
+   "p_one_sided": 0.3652531161376482,
+   "supported": true
+  },
+  "H8": {
+   "statement": "H1 replicates on each sealed salt separately",
+   "kind": "replication",
+   "per_salt": {
+    "0": {
+     "mean_diff": 0.236562484375,
+     "ci95": [
+      0.23423188895712416,
+      0.23889307979287583
+     ],
+     "p_one_sided": 0.0,
+     "n": 40
+    },
+    "1": {
+     "mean_diff": 0.236050315625,
+     "ci95": [
+      0.2340630640865777,
+      0.2380375671634223
+     ],
+     "p_one_sided": 0.0,
+     "n": 40
+    }
+   },
+   "supported": true
+  }
+ },
+ "model_calls": 0,
+ "api_usd": 0.0
+}

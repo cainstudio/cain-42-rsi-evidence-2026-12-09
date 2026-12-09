@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.mech2.preregistration.v1",
+ "study": "MECH-2",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at_utc": "2026-12-09T05:28:17Z",
+ "question": "Does the improver get better at improving: can it learn the hidden transition rule that generates the next mechanism, and use it to construct future mechanisms at a fixed budget where a fixed process fails?",
+ "design": {
+  "generations": 6,
+  "lineages_per_salt": 12,
+  "salts": {
+   "S1": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+   ],
+   "S2": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011
+   ]
+  },
+  "pilot_seeds_excluded": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "arms": [
+   "META",
+   "FIXED",
+   "RANDOM",
+   "ORACLE"
+  ],
+  "primary_metric": "balanced accuracy on family B test at generation 6",
+  "sesoi": 0.05,
+  "alpha": 0.05,
+  "test": "two-sided paired Student-t across 12 lineages (df=11)",
+  "multiple_testing": "Holm over the six contrasts within each salt",
+  "verdict": "CONFIRMED needs mean paired gain > SESOI and Holm p < 0.05; a claim needs CONFIRMED on both salts",
+  "power_rule": "if MDE(80%) for P1 > SESOI on either salt, the primary is BLOCKED_UNDERPOWERED",
+  "api_budget_usd": 0.0,
+  "model_calls": 0
+ },
+ "grammar_sha256": "1aee3212c9330534ca2697d218dabea23a54d986a775643d1793908a2a88ec41",
+ "grammar_md_sha256": "db5dd86b462eb02e677b07ada2841e7c80537ca903c8e93105317d57623196b8",
+ "code": {
+  "core.py": "1ca63b081c22e6724d9d31d2d0c30d206c1158e659c718a51a7e8dd79625ee1d",
+  "run.py": "e012b152f4fa4415475bb84a5be5c52873465269150d0871a66c67e2feb9edaf",
+  "analyse.py": "5583895319cc4123f6d18028488ff9893baa5862c7dfdca1b86c0d2ad3d7524e"
+ },
+ "pilot_sha256": "c5e597429c21cb4ee9744e5a0544858d0d3ae1f482f673fc69e4bf32c3419cc2",
+ "salt_commitments": {
+  "S1": "e6767b0a8dd6d008ac75f6087be05d88310d07e0d7f19c89c219fc2e85eb5675",
+  "S2": "d506f1eeaa949b449e5d9515cee8c45aaf55a41358c695151f4efc369d8e7bfd"
+ },
+ "salt_note": "Deterministic seed blocks, not a public random beacon. Declared before the sealed run; no external beacon is claimed.",
+ "contrasts": [
+  {
+   "id": "P1_meta_vs_fixed_bacc_g6",
+   "a": "META",
+   "b": "FIXED",
+   "field": "bacc",
+   "gen": 6
+  },
+  {
+   "id": "P2_meta_vs_random_bacc_g6",
+   "a": "META",
+   "b": "RANDOM",
+   "field": "bacc",
+   "gen": 6
+  },
+  {
+   "id": "P3_meta_vs_fixed_success_g6",
+   "a": "META",
+   "b": "FIXED",
+   "field": "success",
+   "gen": 6
+  },
+  {
+   "id": "P4_meta_vs_fixed_evals_g6",
+   "a": "META",
+   "b": "FIXED",
+   "field": "evals",
+   "gen": 6,
+   "reverse": true
+  },
+  {
+   "id": "P5_meta_evals_learning_gain",
+   "a": "META",
+   "b": "META",
+   "field": "evals",
+   "gen": 6,
+   "baseline_gen": 3
+  },
+  {
+   "id": "P6_meta_vs_oracle_evals_g6",
+   "a": "META",
+   "b": "ORACLE",
+   "field": "evals",
+   "gen": 6,
+   "reverse": true
+  }
+ ],
+ "exclusions": "none; one execution per salt; crashes before output are reported as deviations",
+ "authorship": "Substrate, grammar and controls written by the AI coding session running the campaign. No mathematical novelty is claimed."
+}

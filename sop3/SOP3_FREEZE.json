@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.sop3.freeze.v1",
+ "frozen_at": "2026-12-09T05:18:21Z",
+ "preregistration_sha256": "a84119428deb8b90e71a01e47e5c3f0690815552b7901b9b97ca0981eb2ffcee",
+ "code_sha256": {
+  "cain/sop3/engine.py": "fa46dce2e227b1cd387edce92d71a8a22e30a3ee239d281ce3f1ee625a992e54",
+  "cain/sop3/run.py": "29124f652d5d915148ec7ddb4ebdbe08542c8a17a7515d086ad76cdbbb70592c",
+  "cain/sop3/__init__.py": "c9a69fb3ffee6afea3af00092f883cb9e7f3520a854b61f20960fa502ebd9c0e",
+  "cain/decidability/stats.py": "81cc51ecb4392b407a689a09e7b3453009d9e505830cebb5bb3446110c4c45a5",
+  "cain/sop/verify_sop_offline.py": "976213709442503434dc3704e2e6d1eb6821e6d2784290396552659ba7ca1477"
+ }
+}

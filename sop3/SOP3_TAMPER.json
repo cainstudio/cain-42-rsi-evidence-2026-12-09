@@ -1,0 +1,42 @@
+{
+ "cases": {
+  "verdict_flip": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 32/33"
+  },
+  "h9_flip": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 32/33"
+  },
+  "fixed_arm_raised": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 32/33"
+  },
+  "learn_row_lowered": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 26/33"
+  },
+  "over_budget": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 32/33"
+  },
+  "memory_value": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 30/33"
+  },
+  "memory_entry_deleted": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 31/33"
+  },
+  "salt_swapped": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 32/33"
+  },
+  "prereg_sesoi_edited": {
+   "rejected": true,
+   "verifier": "SOP-3 NOT VERIFIED: 32/33"
+  }
+ },
+ "rejected": 9,
+ "total": 9
+}

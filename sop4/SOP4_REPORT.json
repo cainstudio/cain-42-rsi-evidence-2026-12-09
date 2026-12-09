@@ -1,0 +1,244 @@
+{
+ "schema": "cain42.sop4.report.v1",
+ "study": "SOP-4",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "endpoint": "per-world mean normalized fitness over tasks 8-47",
+ "sesoi": 0.05,
+ "rules": {
+  "META": {
+   "gamma": 0.0,
+   "b": 99.0,
+   "theta": 0.5,
+   "verify": "none",
+   "reprobe": 0,
+   "purge": 0,
+   "rho": 1.0
+  },
+  "V1": {
+   "gamma": 0.0,
+   "b": 99.0,
+   "theta": 0.5,
+   "verify": "sample3",
+   "reprobe": 0,
+   "purge": 1,
+   "rho": 1.0
+  },
+  "HUMAN": {
+   "gamma": 1.0,
+   "b": 1.0,
+   "theta": 0.0,
+   "verify": "sample3",
+   "reprobe": 1,
+   "purge": 0,
+   "rho": 1.0
+  },
+  "RANDOM": {
+   "gamma": 1.0,
+   "b": 0.5,
+   "theta": 0.5,
+   "verify": "all",
+   "reprobe": 1,
+   "purge": 1,
+   "rho": 1.0
+  }
+ },
+ "meta_accepted_steps": 4,
+ "arm_means": {
+  "SHARED": {
+   "BEST_FIXED": 0.763451,
+   "HUMAN": 0.999887,
+   "META": 0.999987,
+   "RANDOM": 0.999861,
+   "V1": 0.999939
+  },
+  "DRIFT": {
+   "BEST_FIXED": 0.761519,
+   "HUMAN": 0.832982,
+   "META": 0.878125,
+   "RANDOM": 0.890391,
+   "V1": 0.783142
+  },
+  "NULL": {
+   "BEST_FIXED": 0.762405,
+   "HUMAN": 0.762105,
+   "META": 0.761649,
+   "RANDOM": 0.761862,
+   "V1": 0.763872
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "statement": "the self-rewritten rule beats the rule it started from",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.09498263375000002,
+   "sd_diff": 0.018639578578631775,
+   "se": 0.0020839682386884777,
+   "t": 45.577774165011405,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.0908345987311911,
+    0.09913066876880894
+   ],
+   "mde80": 0.005911478127657978,
+   "n_required_sesoi": 2,
+   "treatment": "META",
+   "control": "V1",
+   "family": "DRIFT",
+   "treatment_mean": 0.8781250225000001,
+   "control_mean": 0.78314238875,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H2": {
+   "statement": "self-directed rewriting beats random search with the same number of trials",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": -0.012265639062500003,
+   "sd_diff": 0.027727224957497146,
+   "se": 0.0030999979916196164,
+   "t": -3.9566603254770922,
+   "df": 79,
+   "p": 0.0001649073612006724,
+   "ci95": [
+    -0.018436030716630053,
+    -0.006095247408369952
+   ],
+   "mde80": 0.00879359386723476,
+   "n_required_sesoi": 3,
+   "treatment": "META",
+   "control": "RANDOM",
+   "family": "DRIFT",
+   "treatment_mean": 0.8781250225000001,
+   "control_mean": 0.8903906615625001,
+   "p_one_sided": 0.9999175463193997,
+   "p_holm": 0.9999175463193997,
+   "supported": false
+  },
+  "H6": {
+   "statement": "the self-rewritten learner beats the best fixed improver",
+   "kind": "superiority",
+   "n": 80,
+   "mean_diff": 0.11660590124999999,
+   "sd_diff": 0.016565017148942082,
+   "se": 0.0018520252196742126,
+   "t": 62.961292325442514,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.11291953726214926,
+    0.12029226523785072
+   ],
+   "mde80": 0.005253538117675538,
+   "n_required_sesoi": 1,
+   "treatment": "META",
+   "control": "BEST_FIXED",
+   "family": "DRIFT",
+   "treatment_mean": 0.8781250225000001,
+   "control_mean": 0.76151912125,
+   "p_one_sided": 0.0,
+   "p_holm": 0.0,
+   "supported": true
+  },
+  "H3": {
+   "statement": "non-inferior to the rule a human designed for this failure",
+   "kind": "non-inferiority",
+   "n": 80,
+   "mean_diff": 0.04514328187500002,
+   "sd_diff": 0.026161539948911867,
+   "se": 0.002924949086092165,
+   "t": 15.433869290119176,
+   "df": 79,
+   "p": 0.0,
+   "ci95": [
+    0.039321316351677515,
+    0.05096524739832252
+   ],
+   "mde80": 0.00829704226098416,
+   "n_required_sesoi": 3,
+   "treatment": "META",
+   "control": "HUMAN",
+   "family": "DRIFT",
+   "treatment_mean": 0.8781250225000001,
+   "control_mean": 0.832981740625,
+   "p_one_sided": 0.0,
+   "supported": true
+  },
+  "H4": {
+   "statement": "no harm where structure is shared",
+   "kind": "non-inferiority",
+   "n": 80,
+   "mean_diff": 4.774312500000072e-05,
+   "sd_diff": 0.0003256477983825153,
+   "se": 3.6408530695322513e-05,
+   "t": 1.3113169932489033,
+   "df": 79,
+   "p": 0.19354926698499497,
+   "ci95": [
+    -2.4726242576648344e-05,
+    0.00012021249257664979
+   ],
+   "mde80": 0.000103278077309381,
+   "n_required_sesoi": 1,
+   "treatment": "META",
+   "control": "V1",
+   "family": "SHARED",
+   "treatment_mean": 0.9999869790625,
+   "control_mean": 0.9999392359374999,
+   "p_one_sided": 0.09677463349249749,
+   "supported": true
+  },
+  "H5": {
+   "statement": "no harm where there is no shared structure",
+   "kind": "non-inferiority",
+   "n": 80,
+   "mean_diff": -0.0007551949999999974,
+   "sd_diff": 0.006518882370417625,
+   "se": 0.0007288332058789386,
+   "t": -1.0361698587666126,
+   "df": 79,
+   "p": 0.30328422917298004,
+   "ci95": [
+    -0.002205901207863914,
+    0.0006955112078639194
+   ],
+   "mde80": 0.002067441084407162,
+   "n_required_sesoi": 1,
+   "treatment": "META",
+   "control": "BEST_FIXED",
+   "family": "NULL",
+   "treatment_mean": 0.761649333125,
+   "control_mean": 0.762404528125,
+   "p_one_sided": 0.84835788541351,
+   "supported": true
+  },
+  "H7": {
+   "statement": "H1 replicates on each sealed salt",
+   "kind": "replication",
+   "per_salt": {
+    "0": {
+     "mean_diff": 0.09469615562500001,
+     "ci95": [
+      0.0892716887418823,
+      0.10012062250811773
+     ],
+     "n": 40
+    },
+    "1": {
+     "mean_diff": 0.095269111875,
+     "ci95": [
+      0.08874672225625538,
+      0.10179150149374463
+     ],
+     "n": 40
+    }
+   },
+   "supported": true
+  }
+ },
+ "model_calls": 0,
+ "api_usd": 0.0
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.mech4.pilot.v1",
+ "study": "MECH-4-calibration",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "model": "claude-haiku-4-5-20251001",
+ "date": "2026-12-09",
+ "design": "Real code-repair micro-task: fix a buggy find_index/binary search so hidden tests pass. Arms differ only in context: LIB (previous successful repairs), FROZEN (none), RANDOM (random earlier repairs), ORACLE (reference fix, upper bound). One model call per generation per arm; deterministic hidden-test evaluator.",
+ "variants": [
+  {
+   "id": "unique-arrays",
+   "visible": "three failing tests on unique arrays",
+   "hidden": "twelve tests, unique arrays",
+   "calls": 32,
+   "cost_usd": 0.0208,
+   "results": {
+    "21": {"LIB": [1, 1, 1, 1], "FROZEN": [1, 1, 1, 1], "RANDOM": [1, 1, 1, 1], "ORACLE": [1, 1, 1, 1]},
+    "22": {"LIB": [1, 1, 1, 1], "FROZEN": [1, 1, 1, 1], "RANDOM": [1, 1, 1, 1], "ORACLE": [1, 1, 1, 1]}
+   },
+   "verdict": "CEILING"
+  },
+  {
+   "id": "ambiguous-first-occurrence",
+   "visible": "three tests on unique arrays; the spec does not say 'first'",
+   "hidden": "twelve tests with duplicates, expecting the first occurrence",
+   "calls": 32,
+   "cost_usd": 0.0218,
+   "results": {
+    "21": {"LIB": [0, 0, 0, 0], "FROZEN": [0, 0, 0, 0], "RANDOM": [0, 0, 0, 0], "ORACLE": [0, 0, 0, 0]},
+    "22": {"LIB": [0, 0, 0, 0], "FROZEN": [0, 0, 0, 0], "RANDOM": [0, 0, 0, 0], "ORACLE": [0, 0, 0, 0]}
+   },
+   "verdict": "FLOOR",
+   "note": "ORACLE included the reference first-occurrence fix and the model still returned the common any-occurrence search. The unstated convention, not the repair process, decided the outcome."
+  }
+ ],
+ "total_calls": 64,
+ "total_cost_usd": 0.0426,
+ "verdict": "NO_DISCRIMINATING_RANGE",
+ "interpretation": "At micro-task scale the code-repair instrument is either at ceiling (all arms solve) or at floor (all arms fail because the convention is unstated). Neither supports a real-surface process-learning claim. This is an instrument failure, not a null result.",
+ "limits": [
+  "64 calls, 2 seeds, 4 generations; exploratory, not preregistered",
+  "one small function, one model, one provider",
+  "no external reviewer, no independent reproduction",
+  "a floor/ceiling cannot estimate an effect"
+ ],
+ "next": "Use a real benchmark with a measured baseline away from 0 and 1 (e.g., SWE-bench Lite or HumanEval+ hard items), state the spec, and validate the baseline before preregistering. Do not scale this micro-task."
+}

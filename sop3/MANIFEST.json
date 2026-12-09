@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.sop.manifest.v1",
+ "study": "SOP-3",
+ "organization": "FIRME AI CORPORATION",
+ "files": {
+  "SOP3_DEV_SELECTION.json": "bf01afc4bec105301eb56faaeb8c0e276065948c63204c9fdbea16a77af733ae",
+  "SOP3_FREEZE.json": "542bccc2d4e10a0b497245ee7f1ae5568def6b5d8c837e402a15eed9b49000d7",
+  "SOP3_LIMITATIONS.md": "ac2d2f1d891ab9d72b1cff7c67ff9f16cd00ebe729ade15bf943692276cfcd92",
+  "SOP3_MEMORY.json": "47359ff831c657f1f60929dd4938b7153ebc252e76a045bba82281168d9b3c64",
+  "SOP3_PREREGISTRATION.json": "a84119428deb8b90e71a01e47e5c3f0690815552b7901b9b97ca0981eb2ffcee",
+  "SOP3_REPORT.json": "4159db2e0159dac51104e5e26d624771727f2f22be8d26a75c9e7fe3d6cd5000",
+  "SOP3_ROWS.json": "bdf33c23ee5440b5abeee6afb26eb2cf6f1b66a1cc0abd4d406c23b759cf02af",
+  "SOP3_SALTS_REVEALED.json": "38d4d34e6c3fa15684a023d48f362b0e9c631f9457cdcb9e837d4f729542fe71",
+  "SOP3_TAMPER.json": "6ded4c6c89e6575ba5b63dd14a4b346ab350c9e5b31f73f8c2580bbf8e5fdba5",
+  "verify_sop_offline.py": "976213709442503434dc3704e2e6d1eb6821e6d2784290396552659ba7ca1477"
+ },
+ "merkle_root": "271c8734e5656453ec84d1b6070e5fe87833f8e9005d61076ac060ab3eb46dce",
+ "public_key": "41ccb0c0be1b5e378e7a7473c128205cd297963a2cd2e6d8caf44c24020171d4",
+ "engine_source": "withheld",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "signature": "4fd87187ffac23d4ba3e25f5a3e78d530bf427c339680a1082c42d781dfa6514ad2d803a670d7712a07c7e849607307c14137d3c2838dff6a8e4857d5e16470a"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.mech2.grammar.v1",
+ "study": "MECH-2",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "question": "Does the improver get better at improving: can it learn the hidden transition rule that generates the next mechanism, and use it to construct future mechanisms at a fixed budget where a fixed process fails?",
+ "domain": {"bits": 10, "inputs": 1024},
+ "mechanism": "g_t = g_{t-1} XOR lit_t, where lit_t = (lit_2 + (t-2)*step) mod 20 and step is hidden (1, 3, 7 or 9).",
+ "family_A": "four readouts y_j = g_t XOR r_j, r_j four distinct positive literals; positive children break the complement symmetry.",
+ "family_B": "one unseen positive-literal readout y = g_t XOR p.",
+ "construction_grammar": "candidate = g_{t-1} XOR literal, literal from 20; child from the 10 positive literals.",
+ "arms": {
+  "META": "learns the literal transition step from past successful constructions and predicts the next literal first.",
+  "FIXED": "static literal order 0..19.",
+  "RANDOM": "random literal order each generation.",
+  "ORACLE": "full search over all 20 literals, no budget (upper bound)."
+ },
+ "budgets": {"A_train": 160, "A_val": 80, "B_dev": 64, "B_test": 240, "calibration_generations": [2, 3], "calibration_K": 20, "test_K": 5, "success_threshold_bacc": 0.85},
+ "noise": 0.03,
+ "generations": 6,
+ "lineages": 12,
+ "sesoi": 0.05,
+ "primary_metric": "balanced accuracy on family B test at generation 6",
+ "verdict_rule": "CONFIRMED needs mean paired gain > SESOI and Holm p < 0.05 on both salts."
+}

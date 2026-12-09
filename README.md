@@ -1,0 +1,45 @@
+# CAIN-42 RSI evidence — 9 December 2026
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.**
+
+This repository holds the new RSI records from the 9 December 2026 campaign: the public-evidence landscape, MECH-1 through MECH-5, and the SOP-3 claim audit. Failures are listed beside the positives.
+
+## Records
+
+| Record | Verdict | File |
+|---|---|---|
+| Public RSI evidence landscape (18 companies) | Constructed index, not an official ranking | [`landscape/RSI_PUBLIC_EVIDENCE_BRIEF_2026-12-09.pdf`](landscape/RSI_PUBLIC_EVIDENCE_BRIEF_2026-12-09.pdf) |
+| **MECH-1** — construction with a successor readout | `SUPPORTED_BOUNDED_CONSTRUCTION` | [`mech1/REPORT.md`](mech1/REPORT.md) |
+| **MECH-2** — process learning, 12 lineages | `BLOCKED_UNDERPOWERED` | [`mech2/REPORT.md`](mech2/REPORT.md) |
+| **MECH-2R** — process learning, 256 lineages | `SUPPORTED_BOUNDED_PROCESS_LEARNING` | [`mech2r/REPORT.md`](mech2r/REPORT.md) |
+| **MECH-3** — real-surface string construction | `CEILING_NO_SEPARATION` | [`mech3/PILOT_REAL_SURFACE.json`](mech3/PILOT_REAL_SURFACE.json) |
+| **MECH-4** — real-surface code repair | `NO_DISCRIMINATING_RANGE` | [`mech4/PILOT_CODE_REPAIR.json`](mech4/PILOT_CODE_REPAIR.json) |
+| **MECH-5** — HumanEval baseline | `CEILING` (10/10) | [`mech5/PILOT_HUMANEVAL.json`](mech5/PILOT_HUMANEVAL.json) |
+| **SOP-3** — second-order under shared structure | `SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE` | [`sop3/SOP3_REPORT.json`](sop3/SOP3_REPORT.json) |
+| **SOP-4** — self-rewrite | `NOT_SUPPORTED` | [`sop4/SOP4_REPORT.json`](sop4/SOP4_REPORT.json) |
+| SOP-3 claim audit | Corrected claim and clause table | [`publications/SOP3_CLAIM_AUDIT.md`](publications/SOP3_CLAIM_AUDIT.md) |
+| Consolidated index | This campaign, one page | [`publications/RSI_EVIDENCE_2026-12-09.md`](publications/RSI_EVIDENCE_2026-12-09.md) |
+
+## What the record supports
+
+- A mechanism outside the declared library can be constructed, inherited, and reused on an unseen readout — on a constructed parity substrate (MECH-1).
+- The improver can learn a hidden transition rule from its own successful constructions and construct future mechanisms at one tenth of the exhaustive evaluation budget — on the same constructed substrate, powered at 256 lineages × 2 salts (MECH-2R).
+- Under shared hidden structure, SOP-3's learner compounds its second-order gain and beats the best fixed improver given 4× the compute — with a **human-designed** memory rule (+0.201, 95% CI 0.200–0.203; compounding +0.156 vs +0.002).
+
+## What the record does not support
+
+- **Open-ended RSI.** Not established; not establishable on a finite substrate.
+- **Compounding in the MECH line.** MECH-1's slope was null; MECH-2R's gain is a one-time learned rule retained, then flat.
+- **General Level E.** SOP-3 is second-order under shared structure on a constructed domain, with a human-designed fix. SOP-4, the self-rewrite study, is `NOT_SUPPORTED`.
+- **Real-surface Level E.** MECH-3/4/5 are ceiling or floor; HumanEval is 10/10. No instrument yet has a baseline between ~0.3 and ~0.7.
+- **Independent review.** All of the above is same-team; no external reviewer, no independent reproduction.
+
+## Seals and cost
+
+- MECH-1, MECH-2, MECH-2R: 0 model calls, $0. Sealed bundles with manifests, Merkle roots and stdlib verifiers in their directories.
+- MECH-3/4/5: pilots, not sealed, not evidence. 106 model calls total, **$0.0768**.
+- SOP-3: preregistered, sealed bundle, Merkle `271c8734e5656453ec84d1b6070e5fe87833f8e9005d61076ac060ab3eb46dce`, verifier 33/33.
+
+## One-line position
+
+**Bounded construction and bounded process learning are established on constructed substrates; open-ended RSI, compounding, general Level E, and real-surface Level E are not.**

@@ -1,0 +1,11 @@
+{
+  "schema": "cain42.mech2.governance.v1",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "verdict": "BLOCKED_UNDERPOWERED",
+  "api_spend_usd": 0.0,
+  "model_calls": 0,
+  "external_review": "NOT OBTAINED",
+  "independent_reproduction": "PENDING",
+  "omega_seal": "NOT ISSUED (manifest + Merkle root only)"
+}

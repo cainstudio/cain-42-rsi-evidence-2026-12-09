@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.mech1.grammar.v1",
+ "study": "MECH-1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "question": "Can an improver construct a mechanism outside its declared library, inherit it, and use it on an unseen successor readout at equal budget, better than random construction, no construction, and compute-matched search?",
+ "domain": {"bits": 10, "inputs": 1024},
+ "mechanism": "g_t = XOR of the first t+1 input bits in a fixed cumulative permutation, each with a fixed sign; a parity chain.",
+ "family_A": "four readouts y_j = g_t XOR r_j, r_j four distinct literals; construction must explain all four with the best per-readout literal child.",
+ "family_B": "one unseen readout y = g_t XOR p, p a literal on a bit not in g_t and not one of the four A readouts.",
+ "base_library": "20 literals + 45 XOR pairs + 45 AND pairs + const0 + const1 = 112 declared features.",
+ "construction_grammar": "candidate = root XOR literal; root from the current library; candidate admitted only if it best explains the four A readouts under the declared candidate budget.",
+ "arms": {
+  "CONSTRUCT": "root may be any library feature, including the newest constructed mechanism (inheritance).",
+  "COMPUTE": "same grammar and candidate budget, but roots restricted to the declared base library (no inheritance).",
+  "RANDOM": "one random root XOR literal is added each generation.",
+  "FROZEN": "nothing is added."
+ },
+ "budgets": {"A_train": 160, "A_val": 80, "B_dev": 64, "B_test": 240, "candidate_roots": 31, "candidate_literals": 20, "top_train_candidates": 20},
+ "noise": 0.03,
+ "generations": 6,
+ "lineages": 12,
+ "sesoi": 0.05,
+ "primary_metric": "balanced accuracy on family B test at generation g",
+ "verdict_rule": "CONFIRMED needs mean paired gain > SESOI and Holm p < 0.05 on both salts."
+}

@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.mech3.pilot.v1",
+ "study": "MECH-3-pilot",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "model": "claude-haiku-4-5-20251001",
+ "date": "2026-12-09",
+ "design": "Real-surface model-in-the-loop code construction. The model writes f_next(x)=T(f_prev(x)) from two examples; T is one of eight string transformations. Arms differ only in the hint: META learns T's successor from its own successful code, FIXED gets none, RANDOM gets a random T, ORACLE gets the true T. One model call per generation per arm; deterministic 20-example evaluator.",
+ "seeds": [11, 12],
+ "generations": 4,
+ "arms": ["META", "FIXED", "RANDOM", "ORACLE"],
+ "calls": 32,
+ "cost_usd": 0.0257,
+ "wall_seconds": 53.2,
+ "results": {
+  "11": {"META": [0, 1, 1, 1], "FIXED": [0, 1, 1, 1], "RANDOM": [0, 1, 0, 0], "ORACLE": [0, 1, 1, 0]},
+  "12": {"META": [1, 1, 1, 1], "FIXED": [1, 0, 1, 1], "RANDOM": [0, 1, 1, 0], "ORACLE": [1, 0, 1, 1]}
+ },
+ "verdict": "CEILING_NO_SEPARATION",
+ "interpretation": "The model solves the task with or without a hint. META does not separate from FIXED, and ORACLE is not better than FIXED. The task is too easy to measure process learning on a real surface; this pilot cannot support a real-surface Level E claim.",
+ "limits": [
+  "32 calls, 2 seeds, 4 generations; exploratory, not preregistered",
+  "string transformations, not real AI R&D",
+  "single model, single provider",
+  "no external reviewer, no independent reproduction",
+  "a ceiling is not a null effect: it means the instrument has no headroom"
+ ],
+ "next": "Harden the real surface before any confirmatory run: one example, a two-step hidden transformation, or code repair against real tests. Do not scale this task; it would only estimate a ceiling more precisely."
+}

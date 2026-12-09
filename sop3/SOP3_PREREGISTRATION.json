@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.sop3.preregistration.v1",
+ "study": "SOP-3",
+ "frozen_at": "2026-12-09T05:18:21Z",
+ "organization": "FIRME AI CORPORATION",
+ "follows": "SOP-2 (artifacts/sop2, NOT_SUPPORTED: H6 drift +0.024)",
+ "question": "Can an improver that rewrites its own search procedure from its own record beat the strongest fixed improver at equal evaluations, with first-order solution reuse ruled out?",
+ "definition_second_order": "the improver's state after task t (its learned move set) is produced by the system from its own record of tasks < t and yields better later improvement at equal total evaluations than the best fixed improver, including the best fixed improver chosen in hindsight on the sealed data",
+ "domain": "72-bit strings, 36 deceptive two-bit trap blocks with hidden linkage; targets drawn fresh per task, so solutions cannot transfer",
+ "families": {
+  "SHARED": "linkage fixed per world",
+  "DRIFT": "25% of blocks re-paired every task",
+  "NULL": "new linkage every task (falsification control)"
+ },
+ "budget_evals_per_task": 400,
+ "tasks_per_world": 48,
+ "generation_size": 8,
+ "endpoint": "per-world mean normalized fitness over tasks 8-47 (generations 2-6)",
+ "paired_unit": "world",
+ "sesoi": 0.05,
+ "alpha": 0.05,
+ "power_target": 0.8,
+ "worlds": {
+  "dev": "16 per family on public salt sop3-dev-public",
+  "sealed": "40 per family per salt x 2 committed salts = 80 per family"
+ },
+ "selection_rule": "per family, on dev only: best fixed config (8-config grid), best learner rho (4 values), best blind s; highest dev mean of tasks 8-47, ties by name",
+ "arms": {
+  "LEARN": "dev-selected learner (memory on)",
+  "FIXED grid": "blind s in {1,2,3,4}; per-task prober rho in {.25,.5,.75,1}",
+  "RANDLINK": "learner whose memory is replaced after every task by random pairs of the same count",
+  "FIRST_ORDER": "dev-best blind improver warm-started from the previous task's final solution",
+  "BEST_FIXED_2X": "dev-best fixed improver with twice the evaluation budget",
+  "BEST_FIXED_4X": "dev-best fixed improver with four times the evaluation budget",
+  "LEARN_V1": "the SOP-2 learner (last-task memory), dev-selected rho",
+  "HINDSIGHT": "best fixed config chosen on the sealed data itself"
+ },
+ "hypotheses": {
+  "H1": "SHARED: LEARN - dev best fixed >= SESOI (Holm, one-sided)",
+  "H2": "SHARED: LEARN - RANDLINK >= SESOI (Holm)",
+  "H3": "SHARED: LEARN - FIRST_ORDER >= SESOI (Holm)",
+  "H4": "SHARED: LEARN gen6 - gen1 >= SESOI with CI above 0, and dev best fixed gen6 - gen1 < SESOI",
+  "H5": "NULL: LEARN - dev best fixed, lower 95% CI bound > -SESOI (non-inferiority)",
+  "H6": "DRIFT: LEARN - dev best fixed >= SESOI (Holm)",
+  "H7": "SHARED: LEARN - hindsight best fixed >= SESOI (Holm)",
+  "H8": "H1 holds on each sealed salt separately (mean >= SESOI, CI above 0)",
+  "H9": "SHARED: LEARN - BEST_FIXED_2X >= SESOI (Holm)",
+  "H10": "SHARED: LEARN - BEST_FIXED_4X >= SESOI (Holm)",
+  "H11": "DRIFT: LEARN - LEARN_V1 (the SOP-2 learner, dev-selected rho) >= SESOI (Holm)"
+ },
+ "verdict_rule": "SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE iff H1-H11 all supported; otherwise NOT_SUPPORTED",
+ "holm_family": [
+  "H1",
+  "H2",
+  "H3",
+  "H6",
+  "H7",
+  "H9",
+  "H10",
+  "H11"
+ ],
+ "salt_commitments": [
+  "0a656cd2b62666dd65fee1cb55ea5f9c15e04d2c81d189d496eee29ef0d40c74",
+  "8d929ea0eeb169d9b9f6d6d5de36dd0e7baed8a2405f0b8d4f4eb6ae242ae615"
+ ],
+ "pilot_disclosure": "Follow-up to SOP-2, whose only failed hypothesis was H6 (drift, +0.024). Diagnosis on pilot salt pilot-c: drift is re-drawn each task relative to a fixed base pairing, and the SOP-2 learner forgot every pairing (and its not-linked notes) as soon as it broke once, so it lost knowledge about as fast as it gained it. A first fix (trust pairs linked in at least half of all tasks seen) was piloted and rejected: it did not help drift and slowed SHARED learning, because pairs found late could never reach the bar. The frozen fix keeps long-run evidence per pair (linked / tested), trusts pairs linked in more than half their tests, skips a broken pair for that task only, and re-tests only the bits that moved against each other. Pilot on salt pilot-d, 3 worlds per family: DRIFT learner about 0.85 vs best fixed about 0.765 and the SOP-2 learner about 0.79; SHARED and NULL unchanged. Thresholds and SESOI unchanged; no further tuning after this pilot.",
+ "not_tested": [
+  "third-order improvement (the meta-rule that rewrites the improver is human-written and fixed)",
+  "open-world domains",
+  "model-based proposers"
+ ],
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+}

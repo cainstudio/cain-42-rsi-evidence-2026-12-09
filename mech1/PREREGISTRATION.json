@@ -1,0 +1,117 @@
+{
+ "schema": "cain42.mech1.preregistration.v1",
+ "study": "MECH-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at_utc": "2026-12-09T03:38:59Z",
+ "question": "Can an improver construct a mechanism outside its declared library, inherit it, and use it on an unseen successor readout at equal budget, better than random construction, no construction, and compute-matched search?",
+ "design": {
+  "generations": 6,
+  "lineages_per_salt": 12,
+  "salts": {
+   "S1": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+   ],
+   "S2": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011
+   ]
+  },
+  "pilot_seeds_excluded": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "arms": [
+   "CONSTRUCT",
+   "RANDOM",
+   "FROZEN",
+   "COMPUTE"
+  ],
+  "primary_metric": "balanced accuracy on family B test",
+  "sesoi": 0.05,
+  "alpha": 0.05,
+  "test": "two-sided paired Student-t across 12 lineages (df=11)",
+  "multiple_testing": "Holm over the six contrasts within each salt",
+  "verdict": "CONFIRMED needs mean paired gain > SESOI and Holm p < 0.05; a claim needs CONFIRMED on both salts",
+  "power_rule": "if MDE(80%) for P1 > SESOI on either salt, the primary is BLOCKED_UNDERPOWERED",
+  "api_budget_usd": 0.0,
+  "model_calls": 0
+ },
+ "grammar_sha256": "b616fa53ea2b5abdbd08ea9dea3bf284e47c7c71b4286a0c4c650d3c8796ddde",
+ "grammar_md_sha256": "14b12afc900f03aa844f07e9c512a71a058c3c926ff2e93332d16dacfab0a1a0",
+ "code": {
+  "core.py": "8039e16cb75b0cd2fc3043a67c86ea5ba1526ea98320b3d03ff31cdf3da27609",
+  "run.py": "a5302a1f057a616085918d4c608dd53da07cadbcd4a4799fc67294d202282e8a",
+  "analyse.py": "9cfc8a3431ab2f9febe421c265437503d6275f38f9551483eb001d87be5d6cec"
+ },
+ "pilot_sha256": "f0356c03837421edad5e21977d81911b782b606df0d7e01d374dfa591312a76e",
+ "salt_commitments": {
+  "S1": "4b6853d9cde97086a56f5551ad50120f000106c053b69ad1e9d09622f34e6bbb",
+  "S2": "8eea541106103d724faa6c81fecb15b4423d019f19e0d35888b560c81855ffd8"
+ },
+ "salt_note": "Deterministic seed blocks, not a public random beacon. Declared before the sealed run; no external beacon is claimed.",
+ "contrasts": [
+  {
+   "id": "P1_construct_vs_frozen_g6",
+   "a": "CONSTRUCT",
+   "b": "FROZEN",
+   "gen": 6
+  },
+  {
+   "id": "P2_construct_vs_random_g6",
+   "a": "CONSTRUCT",
+   "b": "RANDOM",
+   "gen": 6
+  },
+  {
+   "id": "P3_construct_vs_compute_g6",
+   "a": "CONSTRUCT",
+   "b": "COMPUTE",
+   "gen": 6
+  },
+  {
+   "id": "P4_construct_vs_compute_g3",
+   "a": "CONSTRUCT",
+   "b": "COMPUTE",
+   "gen": 3
+  },
+  {
+   "id": "P5_construct_vs_frozen_g3",
+   "a": "CONSTRUCT",
+   "b": "FROZEN",
+   "gen": 3
+  },
+  {
+   "id": "P6_slope_construct_vs_compute",
+   "a": "CONSTRUCT",
+   "b": "COMPUTE",
+   "gen": "slope"
+  }
+ ],
+ "exclusions": "none; one execution per salt; crashes before output are reported as deviations",
+ "authorship": "Substrate, grammar and controls written by the AI coding session running the campaign. No mathematical novelty is claimed."
+}

@@ -1,0 +1,128 @@
+{
+ "schema": "cain42.sop3.dev-selection.v1",
+ "dev_salt": "sop3-dev-public",
+ "worlds_per_family": 16,
+ "rule": "highest dev mean of tasks 8-31; ties broken by name",
+ "selection": {
+  "SHARED": {
+   "best_fixed": {
+    "name": "probe25",
+    "kind": "probe",
+    "rho": 0.25
+   },
+   "learn": {
+    "name": "learn100",
+    "kind": "learn",
+    "rho": 1.0
+   },
+   "learn_v1": {
+    "name": "v1learn100",
+    "kind": "learn_v1",
+    "rho": 1.0
+   },
+   "best_blind": {
+    "name": "blind3",
+    "kind": "blind",
+    "s": 3
+   },
+   "dev_scores": {
+    "blind1": 0.752279,
+    "blind2": 0.76148,
+    "blind3": 0.763585,
+    "blind4": 0.748199,
+    "probe25": 0.765104,
+    "probe50": 0.763759,
+    "probe75": 0.763694,
+    "probe100": 0.764931,
+    "learn25": 0.85408,
+    "learn50": 0.972635,
+    "learn75": 0.99681,
+    "learn100": 1.0,
+    "v1learn25": 0.860221,
+    "v1learn50": 0.973416,
+    "v1learn75": 0.994813,
+    "v1learn100": 0.999935
+   }
+  },
+  "DRIFT": {
+   "best_fixed": {
+    "name": "probe75",
+    "kind": "probe",
+    "rho": 0.75
+   },
+   "learn": {
+    "name": "learn100",
+    "kind": "learn",
+    "rho": 1.0
+   },
+   "learn_v1": {
+    "name": "v1learn100",
+    "kind": "learn_v1",
+    "rho": 1.0
+   },
+   "best_blind": {
+    "name": "blind3",
+    "kind": "blind",
+    "s": 3
+   },
+   "dev_scores": {
+    "blind1": 0.748155,
+    "blind2": 0.760352,
+    "blind3": 0.762934,
+    "blind4": 0.747418,
+    "probe25": 0.762435,
+    "probe50": 0.761241,
+    "probe75": 0.764562,
+    "probe100": 0.762478,
+    "learn25": 0.779319,
+    "learn50": 0.815169,
+    "learn75": 0.827691,
+    "learn100": 0.837695,
+    "v1learn25": 0.76875,
+    "v1learn50": 0.769965,
+    "v1learn75": 0.782096,
+    "v1learn100": 0.788238
+   }
+  },
+  "NULL": {
+   "best_fixed": {
+    "name": "blind3",
+    "kind": "blind",
+    "s": 3
+   },
+   "learn": {
+    "name": "learn100",
+    "kind": "learn",
+    "rho": 1.0
+   },
+   "learn_v1": {
+    "name": "v1learn25",
+    "kind": "learn_v1",
+    "rho": 0.25
+   },
+   "best_blind": {
+    "name": "blind3",
+    "kind": "blind",
+    "s": 3
+   },
+   "dev_scores": {
+    "blind1": 0.750673,
+    "blind2": 0.7625,
+    "blind3": 0.763976,
+    "blind4": 0.748307,
+    "probe25": 0.763585,
+    "probe50": 0.761806,
+    "probe75": 0.762001,
+    "probe100": 0.763694,
+    "learn25": 0.764171,
+    "learn50": 0.761697,
+    "learn75": 0.762326,
+    "learn100": 0.764258,
+    "v1learn25": 0.764236,
+    "v1learn50": 0.763455,
+    "v1learn75": 0.762153,
+    "v1learn100": 0.76237
+   }
+  }
+ }
+}

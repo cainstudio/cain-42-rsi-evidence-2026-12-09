@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Public RSI Evidence — December 2026</title>
+<style>
+:root{--ink:#14181c;--muted:#5a6570;--line:#d8dee3;--accent:#0f6b4a;--accent2:#eaf2ee;--warn:#a8412a;--bg:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#f2f4f5;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.page{width:210mm;min-height:297mm;margin:8mm auto;background:var(--bg);padding:9.5mm 11mm 7.5mm;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+.kicker{font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:22pt;line-height:1.08;margin:2.5mm 0 2mm;letter-spacing:-.02em}
+.dek{font-size:9.0pt;line-height:1.38;color:var(--muted);margin:0 0 4mm;max-width:150mm}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-bottom:4mm}
+.stat{border:1px solid var(--line);border-top:3px solid var(--accent);padding:2.6mm 3mm}
+.stat .n{font-size:18pt;font-weight:700;line-height:1}
+.stat .l{font-size:7.4pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-top:1mm}
+.stat .d{font-size:7.2pt;color:var(--muted);line-height:1.3;margin-top:1.2mm}
+.stat.warn{border-top-color:var(--warn)}
+.grid{display:grid;grid-template-columns:1.04fr 1fr;gap:6mm}
+h2{font-size:8.0pt;text-transform:uppercase;letter-spacing:.09em;margin:0 0 1.6mm;padding-bottom:1mm;border-bottom:1px solid var(--line)}
+p{font-size:7.9pt;line-height:1.36;margin:0 0 1.7mm}
+ul,ol{margin:0 0 2.2mm;padding-left:4.2mm}
+li{font-size:7.8pt;line-height:1.33;margin-bottom:1.15mm}
+table{width:100%;border-collapse:collapse;font-size:7.05pt;line-height:1.2}
+th{text-align:left;font-size:6.6pt;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:1px solid var(--ink);padding:1.2mm .7mm;font-weight:700}
+td{padding:.82mm .6mm;border-bottom:1px solid #eceff1;vertical-align:top}
+td.rk{color:var(--muted);width:5mm;text-align:right}
+td.co{font-weight:700;width:37mm}
+td.tot{font-weight:700;text-align:right;width:9mm}
+td.note{color:var(--muted);font-size:6.5pt}
+tr.cain td{background:var(--accent2);border-top:1px solid var(--accent);border-bottom:1px solid var(--accent)}
+tr.cain td.co::after{content:" ◆";color:var(--accent);font-size:6pt}
+.lens{font-size:6.9pt;margin-bottom:2mm}
+.lens td{padding:1.1mm .8mm}
+.lens td.n{font-weight:700;text-align:right;width:13mm}
+.tag{display:inline-block;font-size:6.3pt;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--accent);padding:.5mm 1.2mm;border-radius:1mm}
+.tag.w{background:var(--warn)}
+.small{font-size:6.8pt;color:var(--muted);line-height:1.35}
+.ceil{margin-top:1mm}
+.ceil .row{display:flex;gap:2mm;align-items:baseline;border-bottom:1px solid #eceff1;padding:1.1mm 0}
+.ceil b{font-size:12.5pt;width:15mm;flex:none}
+.ceil span{font-size:6.7pt;color:var(--muted);line-height:1.28}
+.foot{margin-top:2.4mm;padding-top:1.5mm;border-top:1px solid var(--line);font-size:6.0pt;color:var(--muted);line-height:1.3}
+.foot b{color:var(--ink)}
+.dl{font-size:6.5pt;margin-bottom:1.1mm;color:var(--muted)}
+.dl a{color:var(--accent);text-decoration:none;font-weight:700}
+.dl code{font-size:6.4pt}
+@media print{@page{size:A4;margin:0}html,body{background:#fff}.page{margin:0;box-shadow:none;width:210mm;min-height:297mm}}
+</style></head><body><div class="page">
+
+<div class="kicker">Research brief · 9 December 2026 · Public evidence audit</div>
+<h1>Where public RSI evidence actually stands</h1>
+<p class="dek">A quality-weighted index of 18 companies. CAIN-42 ranks first on raw published volume, ninth on a balanced score, and last on independent validation. That gap — not the bundle count — is the story.</p>
+
+<div class="stats">
+  <div class="stat"><div class="n">#1 <span style="font-size:9pt;color:#5a6570">/ 18</span></div><div class="l">Raw published artifacts</div><div class="d">914 sealed bundles · 36,809 files · 882 public repos</div></div>
+  <div class="stat"><div class="n">#9 <span style="font-size:9pt;color:#5a6570">/ 18</span></div><div class="l">Balanced quality score</div><div class="d">Meta and Sakana lead; Google, Anthropic, OpenAI follow</div></div>
+  <div class="stat warn"><div class="n">#18 <span style="font-size:9pt;color:#5a6570">/ 18</span></div><div class="l">Independent validation</div><div class="d">1 paid attestation, independence unverified · 0 replications</div></div>
+</div>
+
+<div class="grid">
+<div>
+<h2>The three lenses</h2>
+<table class="lens">
+<tr><th>Weighting</th><th>CAIN-42</th><th>Leader</th></tr>
+<tr><td>Artifact-weighted (60/20/20/0)</td><td class="n">#1</td><td>CAIN-42</td></tr>
+<tr><td>Balanced (25 each)</td><td class="n">#9</td><td>Meta / Sakana</td></tr>
+<tr><td>Independence-weighted (10/15/15/60)</td><td class="n">#15</td><td>Google DeepMind</td></tr>
+<tr><td>Independence-only (stress test)</td><td class="n">#18</td><td>Google DeepMind</td></tr>
+</table>
+<p class="small">Rankings move with the weights, and that is the point. There is no official company ranking of RSI evidence. FrontierRSI, RSI Bench, RSI4S-Bench and AI4AI-Bench rank <i>models or agents</i>, not companies; CAIN-42 is not a model, so it cannot be entered.</p>
+
+<h2>What the field counts as evidence</h2>
+<ul>
+<li><b>60%</b> of 90 self-described RSI studies evaluate on tasks not used for selection.</li>
+<li>Only <b>22%</b> audit two or more full-loop reruns.</li>
+<li>Of 26 claiming a better improvement procedure, only <b>4</b> compare earlier vs. later procedures at matched budget.</li>
+</ul>
+<p class="small">Source: arXiv 2610.27610, full-text coding of 114 studies, frame frozen Oct 2026. This is the bar CAIN-42 is being measured against — and it clears the design bar while failing the reception bar.</p>
+
+<h2>Why the gap is real</h2>
+<ul>
+<li><b>Reach:</b> 882 public repos, 4 GitHub followers, 0 stars on sampled repos; Hugging Face Space has 0 likes.</li>
+<li><b>Replication:</b> the one attestation is a $500 paid review whose independence is explicitly <i>NOT ESTABLISHED</i>; independent live-engine re-executions: 0.</li>
+<li><b>Truth vs. consistency:</b> CAIN's own T6 test shows a fully self-consistent forgery still passes its verifier. A self-issued seal proves consistency, not truth.</li>
+<li><b>Literature:</b> absent from the arXiv audit, the ACTAVA survey, the FRI review, and every public RSI benchmark.</li>
+</ul>
+
+<h2>What would move it</h2>
+<ol>
+<li><b>One unaffiliated live-engine reproduction</b> — public key, commit pin, full logs. Worth more than 900 bundles.</li>
+<li><b>One peer-reviewed paper.</b> The KSR-83 negative result is publishable and currently invisible.</li>
+<li><b>Enter a public benchmark as a system</b> — a number on someone else's leaderboard is exogenous validation.</li>
+<li><b>Fix the independence field</b> — unpaid, unaffiliated, full execution log. The paid label caps the ceiling.</li>
+<li><b>Consolidate.</b> Ten canonical bundles with a citation beat 914 with no readers.</li>
+</ol>
+</div>
+
+<div>
+<h2>Top 18 — quality-weighted composite</h2>
+<table>
+<thead><tr><th>#</th><th>Company</th><th>Vol</th><th>Proc</th><th>Ver</th><th>Ind</th><th>Tot/40</th></tr></thead>
+<tbody>
+<tr><td class="rk">1</td><td class="co">Meta (FAIR / MSL)</td><td>8</td><td>9</td><td>9</td><td>7</td><td class="tot">33</td></tr>
+<tr><td class="rk">2</td><td class="co">Sakana AI</td><td>7</td><td>9</td><td>9</td><td>8</td><td class="tot">33</td></tr>
+<tr><td class="rk">3</td><td class="co">Google DeepMind</td><td>9</td><td>8</td><td>6</td><td>9</td><td class="tot">32</td></tr>
+<tr><td class="rk">4</td><td class="co">Anthropic</td><td>9</td><td>7</td><td>5</td><td>9</td><td class="tot">30</td></tr>
+<tr><td class="rk">5</td><td class="co">OpenAI</td><td>9</td><td>7</td><td>5</td><td>9</td><td class="tot">30</td></tr>
+<tr><td class="rk">6</td><td class="co">Microsoft Research</td><td>7</td><td>7</td><td>8</td><td>6</td><td class="tot">28</td></tr>
+<tr><td class="rk">7</td><td class="co">NVIDIA</td><td>6</td><td>8</td><td>7</td><td>7</td><td class="tot">28</td></tr>
+<tr><td class="rk">8</td><td class="co">Hugging Face</td><td>7</td><td>5</td><td>9</td><td>6</td><td class="tot">27</td></tr>
+<tr class="cain"><td class="rk">9</td><td class="co">CAIN-42 / FIRME AI</td><td>10</td><td>7</td><td>8</td><td>1</td><td class="tot">26</td></tr>
+<tr><td class="rk">10</td><td class="co">Abundant AI</td><td>5</td><td>6</td><td>7</td><td>6</td><td class="tot">24</td></tr>
+<tr><td class="rk">11</td><td class="co">Scale AI (Scale Labs)</td><td>5</td><td>6</td><td>7</td><td>6</td><td class="tot">24</td></tr>
+<tr><td class="rk">12</td><td class="co">DeepSeek</td><td>6</td><td>5</td><td>7</td><td>4</td><td class="tot">22</td></tr>
+<tr><td class="rk">13</td><td class="co">Ai2 (Allen Institute)</td><td>4</td><td>3</td><td>9</td><td>5</td><td class="tot">21</td></tr>
+<tr><td class="rk">14</td><td class="co">Alibaba (Qwen)</td><td>8</td><td>5</td><td>3</td><td>3</td><td class="tot">19</td></tr>
+<tr><td class="rk">15</td><td class="co">Moonshot AI (Kimi)</td><td>4</td><td>5</td><td>6</td><td>3</td><td class="tot">18</td></tr>
+<tr><td class="rk">16</td><td class="co">MiniMax</td><td>4</td><td>4</td><td>5</td><td>3</td><td class="tot">16</td></tr>
+<tr><td class="rk">17</td><td class="co">Mistral AI</td><td>3</td><td>4</td><td>5</td><td>4</td><td class="tot">16</td></tr>
+<tr><td class="rk">18</td><td class="co">xAI</td><td>3</td><td>4</td><td>4</td><td>4</td><td class="tot">15</td></tr>
+</tbody></table>
+<p class="small" style="margin-top:1.6mm">Scores 0–10, analyst judgment. Tot = sum of the four criteria (max 40). Ties broken by row order. <span class="tag">◆ CAIN-42</span> <span class="tag w">INDEPENDENCE 1/10</span></p>
+
+<h2 style="margin-top:2.8mm">The ceiling is still low — even for the leaders</h2>
+<div class="ceil">
+<div class="row"><b>32.5%</b><span>top FrontierRSI score — Gemini 4 Neon, 27 open-ended GPU tasks</span></div>
+<div class="row"><b>29.7%</b><span>top RSI Bench gap closed — GPT-6.2 Astra, 45 AI R&amp;D tasks</span></div>
+<div class="row"><b>4 / 26</b><span>RSI studies that compare improvers at matched budget</span></div>
+</div>
+<p class="small" style="margin-top:1.4mm">No public system is close to autonomous RSI. The best agent closes under a third of the gap; most studies never run the one comparison that would show the improver improving.</p>
+</div>
+</div>
+
+<div class="foot">
+<div class="dl"><a href="/rsi-landscape.pdf">Download PDF</a> · <a href="/rsi-landscape.xlsx">Download workbook</a> · Dataset digest <code>SHA-256 63aada0f7c4217543b7e2b79281d0e1f…</code> · content hash, not a signature</div>
+<b>Sources.</b> FRI, <i>How Close Is Recursive Self-Improvement?</i> (Nov 2026) · arXiv 2610.27610, <i>Auditing the Product, Not the Recursion</i> (Oct 2026) · METR, <i>AI R&amp;D Acceleration at Anthropic</i> (Nov 2026) · UK AISI, <i>Technical primer</i> (Nov 2026) · FrontierRSI / Abundant AI (Dec 2026) · Scale Labs <i>RSI Bench</i> (Dec 2026) · RSI4S-Bench (Dec 2026) · AI4AI-Bench (Aug 2026) · Sakana AI, <i>Darwin Gödel Machine</i> (ICLR 2026) · Meta, <i>HyperAgents</i> (Mar 2026) · Google DeepMind, <i>AlphaEvolve</i> (PNAS 2026) · CAIN-42 records at cainstudio.online, mcpgate.online, clawx.click, GitHub <b>cainstudio</b>, Hugging Face <b>vicentenoriega/CAIN-42</b>.
+<b>Method.</b> Constructed index, not an official ranking. Volume = RSI-specific public artifacts; Process = tests the improver with controls and published negatives; Verifiability = code/weights/offline verifiers; Independence = peer review, third-party audit, replication, benchmark presence. Full workbook: <i>RSI_PUBLIC_EVIDENCE_INDEX_2026-12-09.xlsx</i>.
+</div>
+</div></body></html>
