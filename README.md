@@ -4,6 +4,31 @@
 
 This repository holds the new RSI records from the 9 December 2026 campaign: the public-evidence landscape, MECH-1 through MECH-5, and the SOP-3 claim audit. Failures are listed beside the positives.
 
+<!-- CAIN-RSI-CENSUS:BEGIN -->
+## RSI census and KSR-81R re-run (11 December 2026)
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+We sorted every recursive self-improvement study by what it shows (OMEGA-000002202, [signed bundle](https://clawx.click/evidence/rsi-census-2026-12-11/)):
+
+| Result | Entries |
+|---|---:|
+| **Verified RSI** | **0** |
+| **Partially verified RSI** (E172, IOP-2, SOP-3, SOP-6) | **4** |
+| Supporting evidence (ordinary improvement) | 74 |
+| Related, but not proof of RSI | 135 |
+| Inconclusive | 106 |
+| Failed | 92 |
+| Blocked or never finished | 23 |
+| Invalid | 9 |
+| Duplicate (adds nothing) | 9 |
+| **Total** | **452** |
+
+FIRME AI CORPORATION classified its own studies. Rechecking 771 sealed bundles: 749 passed, 17 failed, 2 timed out, 3 were missing.
+
+**KSR-81R re-run: REPRODUCED (reviewer-reported).** 40/40 seeds and 14/14 primary claims on a separate device, and the supplied log matches our record for all 40 seeds. The signed report is pending, so independence is not confirmed. It covers one experiment, not all of CAIN-42. [Details](https://clawx.click/ksr81r-rerun.html)
+<!-- CAIN-RSI-CENSUS:END -->
+
 ## Records
 
 | Record | Verdict | File |

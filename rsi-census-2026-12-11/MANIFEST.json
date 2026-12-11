@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.rsi-census.manifest.v1",
+ "study": "RSI census 2026-12-11",
+ "organization": "FIRME AI CORPORATION",
+ "files": {
+  "BASELINE.json": "654f4af7a73c81672b14904a185a884c3cf9aa1ccfbdc3827ef393d1e83995c3",
+  "FOLDERS.json": "acdfbb6fb0036e6814afda9a84ab1e27ce502af96273d647e7a80f4cf29192e0",
+  "GAPS.json": "cc03d59e3589753d863e48e9b9a6d57e93d65ffbdc21b42d702deb3b3f003193",
+  "LIMITATIONS.md": "298b274d5dedbbb89150678899ca4cc89026c39a197b76fbb31330d31b89d891",
+  "PROFILE.json": "66d4b35a7f7f3ba594b700603762df1db3e719f67a68cce5cb0faa5c1e22492f",
+  "REPORT.json": "1d01406fd57440a23953b21534b6c375739f1d27b5788d6485d6839491c6cbc1",
+  "REVERIFY.json": "5fbd1ff2b339d381f2e665782c388eaf22c1015f184725a5b2c282d409e29572",
+  "RGN2_PREREGISTRATION.json": "c6227a2c9a863974889a6dc216f009916c9a6fa1dd8c80716e869980cf58f230",
+  "RGN2_PREREGISTRATION.json.tsq": "6108a807d7a39ba37d6245ddec212687ef0ef0f72b377ccaaefedab90f41f24b",
+  "RGN2_PREREGISTRATION.json.tsr": "d12a4a0786f308d217fec6b99f1e24cc9e318f0b57cfc64d68c43b2669e0bffe",
+  "RGN3_DEVELOPMENT.json": "7af8b78f318b65a9c28e107cac5ac21432c4db10da14d8b8d9ca976d5cd2dcb2",
+  "RSI_EVIDENCE_LEDGER.json": "d08015d6ddc81ab036137ac2d4d8d3252abcd68e1da7d02a7e52122813472d14",
+  "verify_rsi_census_offline.py": "c29f5cdf82a1a5f585c00e40685dcee3adca1b6a86c003d738d12e15d27a4e0b"
+ },
+ "merkle_root": "7cb99eff03f6972c79598a3b4e312facfe955e24e17c686b8c3aac45dae341ec",
+ "public_key": "db0abefffdd00245a919e42f2ff7287da952be5e44f10850b7397fba6fabdfad",
+ "engine_source": "withheld",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "signature": "9e58c0312b5ae0aed917867d215fff47ae5f0b7282a18dbba64343da4af7b440307de1349f0d01cbe85ba4e1265a9ff2075b791ba502a0ceea9eb83dc345b30a"
+}

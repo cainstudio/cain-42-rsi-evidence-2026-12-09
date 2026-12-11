@@ -1,0 +1,165 @@
+{
+ "schema": "cain42.rsi-gap-engine.v1",
+ "scale": {
+  "0": "no qualifying evidence",
+  "1": "tested; failed, null or plateaued",
+  "2": "positive, but constructed, by-design or without the decisive control",
+  "3": "positive with matched control, replicated on >=2 seeds/salts, verifier passes; constructed domain",
+  "4": "as 3, on externally authored tasks",
+  "5": "as 4, reproduced by an unaffiliated party"
+ },
+ "gaps": [
+  {
+   "dimension": "L",
+   "name": "Independent reproduction",
+   "level": 0,
+   "missing_proof": "one unaffiliated party re-executes a live engine",
+   "priority": 15
+  },
+  {
+   "dimension": "E",
+   "name": "Successive improvers improve",
+   "level": 1,
+   "missing_proof": "generation k is a better editor than generation j<k",
+   "priority": 12
+  },
+  {
+   "dimension": "D",
+   "name": "Improver improves itself",
+   "level": 2,
+   "missing_proof": "beat equal-trial random search with a self-selected rule",
+   "priority": 9
+  },
+  {
+   "dimension": "F",
+   "name": "Generational compounding",
+   "level": 2,
+   "missing_proof": "compounding that survives changed concepts and equal compute",
+   "priority": 6
+  },
+  {
+   "dimension": "I",
+   "name": "Cross-domain transfer",
+   "level": 2,
+   "missing_proof": "positive transfer to an unrelated external domain",
+   "priority": 6
+  },
+  {
+   "dimension": "O",
+   "name": "Generalisation beyond development tasks",
+   "level": 2,
+   "missing_proof": "RSI gain on external held-out tasks",
+   "priority": 6
+  },
+  {
+   "dimension": "B",
+   "name": "Autonomous implementation",
+   "level": 2,
+   "missing_proof": "self-written code accepted and confirmed on sealed tasks",
+   "priority": 4.5
+  },
+  {
+   "dimension": "J",
+   "name": "Collective improvement",
+   "level": 2,
+   "missing_proof": "collective beats best single lineage at equal content and compute",
+   "priority": 4.5
+  },
+  {
+   "dimension": "A",
+   "name": "Autonomous discovery",
+   "level": 3,
+   "missing_proof": "a mechanism found outside a human-declared grammar",
+   "priority": 3.0
+  },
+  {
+   "dimension": "H",
+   "name": "Failure-driven improvement",
+   "level": 2,
+   "missing_proof": "failure memory beats shuffled memory",
+   "priority": 3
+  },
+  {
+   "dimension": "K",
+   "name": "Long-term retention",
+   "level": 2,
+   "missing_proof": "retention across changed environments",
+   "priority": 3
+  },
+  {
+   "dimension": "N",
+   "name": "Efficiency per unit compute",
+   "level": 2,
+   "missing_proof": "efficiency gain on a real workload",
+   "priority": 3
+  },
+  {
+   "dimension": "C",
+   "name": "Verified target improvement",
+   "level": 3,
+   "missing_proof": "the same on externally authored tasks",
+   "priority": 2
+  },
+  {
+   "dimension": "G",
+   "name": "Capability inheritance",
+   "level": 3,
+   "missing_proof": "inheritance on externally authored tasks",
+   "priority": 2
+  },
+  {
+   "dimension": "M",
+   "name": "Evaluator independence",
+   "level": 3,
+   "missing_proof": "evaluator run by someone else",
+   "priority": 2
+  }
+ ],
+ "candidates": [
+  {
+   "id": "RGN-2",
+   "status": "RUNNING",
+   "targets": [
+    "D",
+    "E",
+    "C",
+    "I",
+    "J"
+   ],
+   "why": "first recursion test on externally authored benchmarks with random-search and equal-compute controls",
+   "cost_usd": 0
+  },
+  {
+   "id": "External rerun of KSR-20",
+   "status": "NEEDS OWNER",
+   "targets": [
+    "L"
+   ],
+   "why": "independent reproduction is the lowest dimension and no local experiment can raise it",
+   "cost_usd": "reviewer fee or none"
+  },
+  {
+   "id": "MECH-8 resume (model-written repair lessons on MBPP)",
+   "status": "NEEDS API CREDIT",
+   "targets": [
+    "B",
+    "H",
+    "O"
+   ],
+   "why": "real surface with headroom; halted when the API balance ran out",
+   "cost_usd": "about 1.5"
+  },
+  {
+   "id": "Widened representation (programs, not genes)",
+   "status": "DESIGN",
+   "targets": [
+    "A",
+    "B"
+   ],
+   "why": "gene spaces saturate; random search matches directed search inside them",
+   "cost_usd": 0
+  }
+ ],
+ "aggregate_index": null,
+ "why_no_aggregate": "the dimensions are not commensurable; strong D cannot be bought with more C"
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.rsi-baseline.v1",
+ "frozen": "2026-12-11, before RGN-2 results",
+ "counts": {
+  "RSI-RELATED BUT NOT RSI PROOF": 68,
+  "INCONCLUSIVE": 78,
+  "SUPPORTING RSI EVIDENCE": 55,
+  "FAILED": 68,
+  "BLOCKED": 3,
+  "PARTIALLY VERIFIED RSI EVIDENCE": 4,
+  "DUPLICATE": 9,
+  "INVALID": 4
+ },
+ "verified_units": 0,
+ "partially_verified_units": [
+  "e172-self-improved-process-2026-11-24",
+  "iop2-meta-research-2026-11-29",
+  "sop3-drift-evidence-memory-2026-12-09",
+  "sop6-safe-self-notes-2026-12-09"
+ ],
+ "profile": {
+  "A": 3,
+  "B": 2,
+  "C": 3,
+  "D": 2,
+  "E": 1,
+  "F": 2,
+  "G": 3,
+  "H": 2,
+  "I": 2,
+  "J": 2,
+  "K": 2,
+  "L": 0,
+  "M": 3,
+  "N": 2,
+  "O": 2
+ },
+ "ledger_sha256": "d08015d6ddc81ab036137ac2d4d8d3252abcd68e1da7d02a7e52122813472d14",
+ "profile_sha256": "66d4b35a7f7f3ba594b700603762df1db3e719f67a68cce5cb0faa5c1e22492f",
+ "ladder_rule": "the ladder counts VERIFIED and PARTIALLY VERIFIED units only, deduplicated; VERIFIED baseline is 0, so its first milestone is 1, not a multiple"
+}

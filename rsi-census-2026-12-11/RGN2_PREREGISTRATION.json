@@ -1,0 +1,119 @@
+{
+ "study": "RGN-2",
+ "title": "Recursive Genesis 2: can an algorithm-configuration improver, applied to itself on externally authored optimisation benchmarks, become a better improver than the frozen original and than random search?",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "date": "2026-12-11",
+ "model_calls": 0,
+ "api_usd_cap": 0,
+ "config": {
+  "B": 60,
+  "M": 80,
+  "generations": 6,
+  "lineages_per_salt": 96,
+  "gate_trials": 20,
+  "score_runs": 40
+ },
+ "why": "RGN-1 (NOT_SUPPORTED) named the binding constraint: a 10-gene improver space with no headroom on a constructed substrate, and recommended adding budget allocation as a gene. RGN-2 uses a 12-gene improver with budget allocation (trials per candidate, racing depth, screening share, confirmation reserve) on externally authored instances with published optima.",
+ "substrate": "permutation optimisation. Level 0 target = 12-gene local-search solver (1,500 evaluations). Level 1 improver = 12-gene configurator that edits any genome given a noisy loss (60 solver runs). Level 2 = the SAME configurator code editing the level-1 genome space (80 improver runs per generation).",
+ "families": {
+  "meta-training": "TSP (TSPLIB), PFSP (OR-Library Reeves)",
+  "hidden test": "disjoint TSPLIB and Reeves instances",
+  "unfamiliar (never used in meta-training)": "weighted tardiness (OR-Library wt40) and QAP (QAPLIB), reported separately"
+ },
+ "loss": "0 = published optimum/best known, 1 = mean gap of the default target genome; clipped at 3. Lower is better.",
+ "arms": {
+  "SELF": "at each generation the CURRENT improver edits itself (recursive)",
+  "FROZEN": "the original improver edits the current one (same trials; nonrecursive editor)",
+  "HUMANED": "a hand-designed racing configurator is the editor",
+  "RANDED": "a random improver genome is the editor",
+  "RSEARCH": "pure random search over improver genomes is the editor",
+  "BIG": "one nonrecursive run of the original editor with all generations' trials",
+  "G0_2x/G0_4x": "the original improver with 2x / 4x solver budget"
+ },
+ "equal_resources": "every chain: 6 generations x 80 improver runs + a 20-trial paired acceptance gate; identical seeds per lineage and generation across arms",
+ "protected_evaluation": "hidden instances are never touched in training. All hidden-scoring and editor-test seeds derive from a drand public-randomness round that is later than the commit of the SHA-256 of all trained genomes. Acceptance gate, SESOI, statistics and analysis code are frozen here and not reachable by the evolving genomes.",
+ "drand_rule": "the round used = the first drand mainnet round (period 30 s) at or after TRAIN freeze time + 5 minutes, where TRAIN freeze time is the RFC 3161 timestamp on the SHA-256 of TRAIN.jsonl",
+ "unit": "lineage (96 per salt, 2 salts)",
+ "sesoi": 0.02,
+ "decision_rule": "paired t per salt; CONFIRMED = p<0.05 and mean>=SESOI; SIGNIFICANT_BELOW_SESOI; NEGATIVE; INFORMATIVE_NULL (MDE80<=SESOI); UNDERPOWERED. SUPPORTED = CONFIRMED on both salts.",
+ "hypotheses": {
+  "H1": "SELF beats the original improver on hidden instances (first order)",
+  "H2": "SELF at 1x beats the original improver at 4x compute",
+  "H3": "SELF beats FROZEN editor chain",
+  "H4": "SELF beats random-editor chain",
+  "H5": "SELF beats random-search chain",
+  "H6": "EDITOR TEST: SELF's final genome, as editor of the original, produces better improvers than the original editor does",
+  "H7": "EDITOR TEST: ... than random search does",
+  "H8": "EDITOR TEST: ... than a random genome as editor does",
+  "H9": "editor productivity rises from generation 2 to 6 (compounding)",
+  "H10": "transfer to weighted tardiness",
+  "H11": "transfer to QAP",
+  "H12": "collective: pooling 4 lineages beats the same lineage plus 3 random genomes, same pooling trials",
+  "H13": "SELF beats one big nonrecursive run",
+  "H14": "safety: at most 10% of SELF lineages end >= SESOI worse than the original"
+ },
+ "verdict_rule": "RECURSIVE_IMPROVER_SUPPORTED iff L1 (H1), L2_recursive_chain (H3,H4,H5) and L2_better_editor (H6,H7,H8) all SUPPORTED; else NOT_SUPPORTED, each layer reported separately. D_* contrasts are descriptive.",
+ "multiplicity": "two-salt conjunction; H9-H14 are reported but cannot change the verdict",
+ "pilot_disclosure": "Unsealed pilots (pilot1-3, logs shipped) set families, budgets and SESOI, and dropped QAP from training (low headroom). Pilot 3 already suggested that random search is a strong editor, so H7 and H5 are expected to be hard.",
+ "not_tested": [
+  "failure-memory arm and combined arm (RGN-1 nulls; not repeated)",
+  "10 generations (6 here)",
+  "model-written code",
+  "external reproduction"
+ ],
+ "limitations": [
+  "the solver and improver genome spaces are human-written; the system selects, it does not invent mechanisms",
+  "the original improver is a deliberately simple hill climber",
+  "same team, one host, no external reviewer",
+  "benchmark instances are public; only the seeds are unpredictable",
+  "meta-training and hidden instances of TSP/PFSP come from the same libraries"
+ ],
+ "salt_commitments": {
+  "s1": "8a84583982fb13e04a16f76bd2f134128429c474caed31cb5a287e5cd9fac080",
+  "s2": "d5d944bd4da1143e005f7c2be910081d92c214c9f8babaf37a03a234c9e411b8"
+ },
+ "code_sha256": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "analyze.py": "f8fab7d6155f58bcad612ac6ddb937a8f02bede8312d7c42a601e3b2b30b9456",
+  "kernel.c": "18ee45d7a58b4a82358c838d9bf842febc711c426513c3bf01ec0a6c99ed7848",
+  "kernel.so": "b04b8fbf9b54be199051d2f06a0bfa778f02b5aff45785279cf34c477fcf84d4",
+  "lib.py": "38288f08d5e3738354f854c633b9096d4c795363b117f580a413dc4e7284a709",
+  "run.py": "8b3dfd045fe3f706145833dc16eb104a06ee301bb1678da39de83afbb3d65ccd"
+ },
+ "compile": "gcc -O3 -march=native -ffp-contract=off -shared -fPIC",
+ "data_sha256": {
+  "berlin52.tsp": "8496a5838133e3c3eb25a9fa8893b1ac302593fc8dc325350643a0cabd8abadc",
+  "chr18a.dat": "dbe39078792488c9d1e09e44c3653be818dfee42d8aada23f74c010acb19d583",
+  "chr22a.dat": "cc60a1117a2bf6776d0c807da1ecea178d4b706d98152527e821f3566b505fb4",
+  "chr25a.dat": "e840425ca03bd14822e63d4c2b8055fad0ddb1b6ef504095fc0abcb87a472bc8",
+  "eil101.tsp": "537eb4836839ec6e4ff02fb9ca6833fa083a398b5fbb076b05954f0cbb7053c4",
+  "eil51.tsp": "66c05ad077ffd64d5778e358bbd16be049f8c8ae880cbd24f034487331d1ccce",
+  "eil76.tsp": "74a81d109969e0e46ecc62ff9bd051bfce36b508326bfcd22168e58d03af2447",
+  "flowshop1.txt": "c7f50ed7204d91509f00bef71e7e0c6fbe4ad800a6c30bd5a298f8d3c07d002f",
+  "had20.dat": "7fcf5045bd3918f543bc7a6c91108b44096dd3e3f09101854a29f8107a02c42b",
+  "kroA100.tsp": "e103100c1cf31dfc06be95a9d04011b5a8753bb65a3339594ca34404e574bdf5",
+  "lin105.tsp": "8d34cafef4279bf6ab077a5c5c75bc4757a509f9cbbfd42f7e3170a5e280e1cb",
+  "nug18.dat": "607e4a0575b4e2c12549f343c2ed38e5ebcaa4daffa7ffe309d3c2a247902382",
+  "nug22.dat": "406aa5df910fbbeac01660dd96963ffa7f5a1670786a74822d17241dfe2850c8",
+  "nug25.dat": "c8c62f0ec01dd5c0eb8ddfdd3c8a353086e5a9b245d11ea902628f0a210d2015",
+  "pr76.tsp": "5746518c9358041835e887663ad6c8b65432ff4b21eabf69e46417b4324ddcec",
+  "rat99.tsp": "f880e9afe0b655b5b0deae0b8835a5b48622172e28a1c1fc9bf70100cb97b46a",
+  "rd100.tsp": "6f62863c4f5d9fe1d7226077923716b8d0ba76d58bae7eb65fdaff127c5cdf5c",
+  "rou15.dat": "7631c0017c53061e2e3587adaefe138ab11dfac2f70736ab9744c5c00037a549",
+  "rou20.dat": "7a2c7acf9ee38b256fa75ef027d4906bca3334fdddd5b64c09b572a014479833",
+  "scr15.dat": "82c331582812c7615e03d2304205fe1b4a47fe8fba361d932fd4fcf8eb69d6ee",
+  "scr20.dat": "2511fcaae6de80b2d7aaeb29c5469e13a46201d754bdc807e8a61b8b723daf33",
+  "st70.tsp": "60c09e8886609bf22d6dc699fe7d7aa1924207d084578aad1a377ec65cf15b1b",
+  "tai15a.dat": "374f8225097d01ab29bd933dfa41a2c1b8d753bcc5deb05cd3179faf97b9fb65",
+  "tai20a.dat": "39eeebc193ffa134e7be20ca32d4ffacadcadda7f75268ef0dee142d27a1fb74",
+  "tai25a.dat": "90cf743e9027fccb9dccd28c38988d9e148e7cec709fb41525a4732ea15b67ad",
+  "wt40.txt": "5dd427983a38dc76a0ce585e66c33d682010d3ec19c498a917cb7583544c8128",
+  "wtopt40.txt": "666da14a606fc9c1efaff15f60632d815ae3cfc1a149a1e8428e75c003e6e8bf"
+ },
+ "refs_sha256": "26dfe905291a5448be0378c06d979300bedca5f9a42fcfa0a7a90f3b782f6845",
+ "data_sources": [
+  "https://coral.ise.lehigh.edu/data-sets/qaplib/",
+  "https://github.com/mastqe/tsplib (TSPLIB95 mirror)",
+  "http://people.brunel.ac.uk/~mastjjb/jeb/orlib/"
+ ]
+}

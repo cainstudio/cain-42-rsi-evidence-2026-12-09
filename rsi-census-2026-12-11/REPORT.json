@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.rsi-census.report.v1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "verified": 0,
+ "partially_verified": 4,
+ "sealed_ledger": {
+  "total": 289,
+  "counts": {
+   "RSI-RELATED BUT NOT RSI PROOF": 68,
+   "INCONCLUSIVE": 78,
+   "SUPPORTING RSI EVIDENCE": 55,
+   "FAILED": 68,
+   "BLOCKED": 3,
+   "PARTIALLY VERIFIED RSI EVIDENCE": 4,
+   "DUPLICATE": 9,
+   "INVALID": 4
+  }
+ },
+ "folders": {
+  "total": 211,
+  "counts": {
+   "RSI-RELATED BUT NOT RSI PROOF": 67,
+   "SUPPORTING RSI EVIDENCE": 19,
+   "DUPLICATE": 48,
+   "FAILED": 24,
+   "BLOCKED": 20,
+   "INVALID": 5,
+   "INCONCLUSIVE": 28
+  },
+  "new_studies": 163
+ },
+ "combined": {
+  "total": 452,
+  "counts": {
+   "RSI-RELATED BUT NOT RSI PROOF": 135,
+   "INCONCLUSIVE": 106,
+   "SUPPORTING RSI EVIDENCE": 74,
+   "FAILED": 92,
+   "BLOCKED": 23,
+   "PARTIALLY VERIFIED RSI EVIDENCE": 4,
+   "DUPLICATE": 9,
+   "INVALID": 9
+  }
+ },
+ "reverify": {
+  "total": 771,
+  "counts": {
+   "PASS": 749,
+   "FAIL": 17,
+   "BUNDLE_MISSING": 3,
+   "TIMEOUT": 2
+  }
+ },
+ "ledger_sha256": "d08015d6ddc81ab036137ac2d4d8d3252abcd68e1da7d02a7e52122813472d14",
+ "rgn2": {
+  "state": "TRAINING, NOT SCORED",
+  "training_runs_done": 112,
+  "training_runs_planned": 192
+ },
+ "independent_reproductions": 0
+}

@@ -1,0 +1,1703 @@
+{
+ "schema": "cain42.rsi-folder-classification.v1",
+ "rows": [
+  {
+   "folder": "artifacts/abp",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e462-alpha-ledger-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/acx2_wordnum",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "+0.298 on an external benchmark with a constructed surface; hand-written normaliser; first order",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/admission",
+   "classification": "DUPLICATE",
+   "reason": "copy of cga-curriculum-admission-2026-11-28, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "cga-curriculum-admission-2026-11-28",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/aln",
+   "classification": "FAILED",
+   "reason": "own verdict",
+   "sealed_bundle": "e460-aln-two-sided-alignment-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/blind_grammar",
+   "classification": "FAILED",
+   "reason": "own verdict",
+   "sealed_bundle": "e513-blind-grammar-transfer-2026-12-01",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/capacity_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr4-capacity-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/cdm",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e463-cdm-coverage-dividend-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/cdx",
+   "classification": "FAILED",
+   "reason": "own verdict",
+   "sealed_bundle": "e479-cdx-capability-dominance-2026-11-29",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/cfs",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/content-boundary",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e426-cbt-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/cross-host-lifecycle",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e438-c-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/cross_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr8-cross-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/crown3",
+   "classification": "BLOCKED",
+   "reason": "preregistration and amendment only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/csp1",
+   "classification": "DUPLICATE",
+   "reason": "copy of e488-csp1-cost-selection-2026-12-01, already counted as FAILED",
+   "sealed_bundle": "e488-csp1-cost-selection-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/curriculum",
+   "classification": "DUPLICATE",
+   "reason": "copy of cgo-curriculum-organism-2026-11-28, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "cgo-curriculum-organism-2026-11-28",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/denial-price",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e442-x-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/distill_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr2-distillation-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/dpl",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e463-discovery-ledger-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e109",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "causal discovery, not self-improvement; partial",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e133",
+   "classification": "INVALID",
+   "reason": "E135 found the search returned programs in the wrong order; its tier-8 solves scored 0/10",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e133-seed131",
+   "classification": "INVALID",
+   "reason": "same defect as e133",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e135-real",
+   "classification": "DUPLICATE",
+   "reason": "copy of e135-real-tier12-2026-12-01, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "e135-real-tier12-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/e135-seed131",
+   "classification": "DUPLICATE",
+   "reason": "second seed of E135, already counted",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/e142",
+   "classification": "FAILED",
+   "reason": "treatment worse; 5 gates failed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e143",
+   "classification": "BLOCKED",
+   "reason": "stalled at 10/40, never finished",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e144",
+   "classification": "INCONCLUSIVE",
+   "reason": "underpowered; stopped early by the owner",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e153",
+   "classification": "DUPLICATE",
+   "reason": "analysis exists: recursion hypotheses not supported, not promoted (H1 efficiency only). The ledger row for e153-dev says BLOCKED and is the same study",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/e161",
+   "classification": "FAILED",
+   "reason": "code-RSI track -0.042, did not replicate; the CLADDER result is not RSI",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e171",
+   "classification": "INCONCLUSIVE",
+   "reason": "fresh-salt replication inconclusive; not promoted",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e176",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "code and maths benchmark; p=0.31; no improver contrast",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e177",
+   "classification": "INCONCLUSIVE",
+   "reason": "ran, results never analysed or reported",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e178",
+   "classification": "INCONCLUSIVE",
+   "reason": "ran, results never analysed or reported",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e190",
+   "classification": "BLOCKED",
+   "reason": "preregistration only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e220",
+   "classification": "INCONCLUSIVE",
+   "reason": "H1 (learning vs library growth) did not replicate; other contrasts did",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e230",
+   "classification": "BLOCKED",
+   "reason": "preregistration only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e254",
+   "classification": "INCONCLUSIVE",
+   "reason": "no final report",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e257",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e265-x",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e265-exact-structure-2026-11-25",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e331t",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e331-schedule-transfer-2026-11-25",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e333b",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e333-audit-budget-2026-11-25",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e355",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e356r",
+   "classification": "DUPLICATE",
+   "reason": "fresh-salt replication of E356",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/e372",
+   "classification": "DUPLICATE",
+   "reason": "same study as sealed E372-U",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/e375p",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "infrastructure",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e403mr",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e405y",
+   "classification": "BLOCKED",
+   "reason": "precondition not met",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e406m",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e410rr",
+   "classification": "DUPLICATE",
+   "reason": "replication of E408-R",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/e419m",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e423r-ranking-reliability-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e432a",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e432-a-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e448r",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e461c",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e461-credit-ledger-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e463s",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e463-selective-action-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e464t",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e464-truth-maintenance-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e480_genesis",
+   "classification": "BLOCKED",
+   "reason": "frozen, never reported",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e80",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "release engineering",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/e81",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "workforce engineering; collaboration gain 0",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ebl",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ebq",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e469-ebq-experiment-queue-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/equal-experience-ledger",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "synthesis: memory is coordination, not capability",
+   "sealed_bundle": "e425-ledger-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/erasure-proof",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e433-e-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/esr",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/eval1",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "evidence-allocation method; informative null",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/evg",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e464-evg-bounded-memory-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/evolution163",
+   "classification": "DUPLICATE",
+   "reason": "copy of e163-recursive-generalization-2026-11-24, already counted as FAILED",
+   "sealed_bundle": "e163-recursive-generalization-2026-11-24",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/evolution164",
+   "classification": "INCONCLUSIVE",
+   "reason": "E163 gain did not replicate at significance",
+   "sealed_bundle": "e164-preregistered-integration-2026-11-24",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/evolution165",
+   "classification": "DUPLICATE",
+   "reason": "copy of e165-self-improver-breakthrough-2026-11-24, already counted as FAILED",
+   "sealed_bundle": "e165-self-improver-breakthrough-2026-11-24",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/evs",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e468-evs-evaluation-commitment-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/flood_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr6-filter-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/frontier-judgment",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "frj-research-judgment-2026-11-29",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/gcx",
+   "classification": "INCONCLUSIVE",
+   "reason": "raw run, no analysis",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/generator_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr5-breadth-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/grow",
+   "classification": "FAILED",
+   "reason": "worse than the equal-budget fixed library (-0.067); no compounding",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/halo",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e461-halo-hedged-alignment-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/hdo",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "handoff protocol",
+   "sealed_bundle": "e464-hdo-handoff-dividend-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ico",
+   "classification": "DUPLICATE",
+   "reason": "copy of e476-ico-intelligence-compounding-2026-11-29, already counted as FAILED",
+   "sealed_bundle": "e476-ico-intelligence-compounding-2026-11-29",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ilp",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "constructed proof library",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp10",
+   "classification": "FAILED",
+   "reason": "level 2 not reached",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp2",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "composition; constructed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp3",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "composition; constructed, plateaus at level 4",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp4",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "by construction",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp5",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "by construction",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp6",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "selects among human-written rules; constructed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp7",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "transfer between two constructed domains",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp8",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "specificity control",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ilp9",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "method switching, by construction",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr10",
+   "classification": "BLOCKED",
+   "reason": "own record says blocked",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr143r",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "audit: reproduces KSR-20, refutes KSR-81R second-order at equal compute",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr19",
+   "classification": "FAILED",
+   "reason": "the improver admitted no change after generation 1; unreported",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr29i",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "memory security; partial",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr31",
+   "classification": "BLOCKED",
+   "reason": "crashed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr32",
+   "classification": "BLOCKED",
+   "reason": "not run",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr33",
+   "classification": "INCONCLUSIVE",
+   "reason": "smoke run, n=4",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr35",
+   "classification": "INCONCLUSIVE",
+   "reason": "beats frozen and single-pass, but loses to the human-designed improver and to its own ablation; ties best-of-N",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr36",
+   "classification": "FAILED",
+   "reason": "inheritance worse than amnesia (-0.083)",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr38",
+   "classification": "INCONCLUSIVE",
+   "reason": "underpowered",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr38_capture",
+   "classification": "DUPLICATE",
+   "reason": "KSR-38",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr39",
+   "classification": "FAILED",
+   "reason": "ties the strongest fixed policy",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr52_meta_prior",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "+0.057 over fixed prior; the online update adds nothing",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr53-unified",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "human-designed representation",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr61",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "human-designed representation",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr62",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "human-designed representation; tie",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr63",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "representation router",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr64",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "human-designed representation",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr66",
+   "classification": "INCONCLUSIVE",
+   "reason": "evolved improver +0.325, but +0.026 once its own cost is charged (below threshold); second order zero; chain regressed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr66_parallel_agent",
+   "classification": "DUPLICATE",
+   "reason": "parallel KSR-66 without a report",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr66_same_start",
+   "classification": "DUPLICATE",
+   "reason": "ksr66",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr67",
+   "classification": "INCONCLUSIVE",
+   "reason": "editor gain confirmed, but compute-matched control identical by construction and cost-adjusted gate failed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr74",
+   "classification": "INCONCLUSIVE",
+   "reason": "non-inferior; higher order adds cost",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr78",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "strategy inheritance confirmed in a simulator; second order FAILED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr78_partial_dev_2026-12-05",
+   "classification": "DUPLICATE",
+   "reason": "KSR-78 development",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr78_pre_existing_2026-12-05",
+   "classification": "DUPLICATE",
+   "reason": "earlier KSR-78",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr7b",
+   "classification": "DUPLICATE",
+   "reason": "copy of ksr7x-credit-assignment-2026-12-01, already counted as FAILED",
+   "sealed_bundle": "ksr7x-credit-assignment-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr7c",
+   "classification": "DUPLICATE",
+   "reason": "copy of ksr7x-credit-assignment-2026-12-01, already counted as FAILED",
+   "sealed_bundle": "ksr7x-credit-assignment-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/ksr80",
+   "classification": "BLOCKED",
+   "reason": "development folder for KSR-80; final confirmation never ran",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr80_confirm",
+   "classification": "BLOCKED",
+   "reason": "0 of 30 seeds completed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr80_portfolio",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "inheritance made necessary by design",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr89",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "operator synthesis in a finite algebra; human-written grammar",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr9",
+   "classification": "INVALID",
+   "reason": "own verdict INSTRUMENT_INVALID",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr94",
+   "classification": "BLOCKED",
+   "reason": "pilot and freeze only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/ksr97",
+   "classification": "BLOCKED",
+   "reason": "protocol only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/lev3",
+   "classification": "DUPLICATE",
+   "reason": "copy of e486-lev3-selection-fidelity-2026-12-01, already counted as FAILED",
+   "sealed_bundle": "e486-lev3-selection-fidelity-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/leve1",
+   "classification": "DUPLICATE",
+   "reason": "copy of level-e1-improver-fixed-point-2026-12-01, already counted as FAILED",
+   "sealed_bundle": "level-e1-improver-fixed-point-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/loss-boundary",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e427-loss-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/mech1",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "bounded construction, both salts",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/mech2",
+   "classification": "INCONCLUSIVE",
+   "reason": "underpowered",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/mech2r",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "learns at the improver level: it learns the rule behind its own successes and constructs better (+0.340/+0.353 vs fixed, +0.324/+0.343 vs random, 256 lineages x 2 salts). Not counted as partial RSI: the rule was planted, the learning method is human-written, and it is unsealed (same treatment as KSR-111)",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/memory-reconstruction",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e429-r-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/meta-e135",
+   "classification": "DUPLICATE",
+   "reason": "copy of meta-e135-order-2026-12-01, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "meta-e135-order-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/msr",
+   "classification": "BLOCKED",
+   "reason": "never reported",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/nfc",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/oel",
+   "classification": "DUPLICATE",
+   "reason": "copy of e481-oel-open-ended-lineage-2026-11-30, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "e481-oel-open-ended-lineage-2026-11-30",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/oel2",
+   "classification": "DUPLICATE",
+   "reason": "copy of e482-oel-fresh-salt-2026-11-30, already counted as DUPLICATE",
+   "sealed_bundle": "e482-oel-fresh-salt-2026-11-30",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/oel3",
+   "classification": "FAILED",
+   "reason": "own verdict",
+   "sealed_bundle": "e483-oel-invented-macro-2026-11-30",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/oel4",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial",
+   "sealed_bundle": "e484-oel-joint-identification-2026-11-30",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/oel5",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "first-order search efficiency; unsealed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/olc",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/olc2",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/olc3",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/olc4",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/olc5",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/olc6",
+   "classification": "BLOCKED",
+   "reason": "not run",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/open_ended",
+   "classification": "BLOCKED",
+   "reason": "pilot only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/osch",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "learned experiment scheduling; designed competence matrix",
+   "sealed_bundle": "e456s-organism-scheduler-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/osr",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e461-osr-open-set-routing-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/partition_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr3-partitioning-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/pdi",
+   "classification": "DUPLICATE",
+   "reason": "copy of e485-pdi1-primitive-identification-2026-12-01, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "e485-pdi1-primitive-identification-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/pgl",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e464-promotion-gate-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/portfolio-rsi",
+   "classification": "DUPLICATE",
+   "reason": "copy of prsi-portfolio-2026-11-27, already counted as FAILED",
+   "sealed_bundle": "prsi-portfolio-2026-11-27",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/power_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "statistical method",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/prc",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e466-prc-experiment-contract-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/predict_rsi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "rtr7-predict-2026-12-04",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/pvr",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e475-pvr-partial-verification-2026-11-29",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/quorum-memory-rsi",
+   "classification": "DUPLICATE",
+   "reason": "copy of quorum-memory-rsi-2026-11-27, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "quorum-memory-rsi-2026-11-27",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rdx",
+   "classification": "DUPLICATE",
+   "reason": "copy of e487-rdx2-hard-family-2026-12-01, already counted as INCONCLUSIVE",
+   "sealed_bundle": "e487-rdx2-hard-family-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/real-process-lifecycle",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e435-x-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/rebuild-admission",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e430-a-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/retention-boundary",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e431-t-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/retention_rsi",
+   "classification": "DUPLICATE",
+   "reason": "copy of rtr1-retention-rsi-2026-12-04, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "rtr1-retention-rsi-2026-12-04",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/review-kit",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e447-r-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/rgn2",
+   "classification": "BLOCKED",
+   "reason": "running now; not scored",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/rpl",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e467-rpl-reproduction-gate-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/rsi-alphabet",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-alphabet-expansion-2026-11-30, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "rsi-alphabet-expansion-2026-11-30",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsi-ascent",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-ascent-fifth-rung-2026-11-30, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "rsi-ascent-fifth-rung-2026-11-30",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsi-depth100",
+   "classification": "DUPLICATE",
+   "reason": "copy of depth100-coverage-2026-12-01, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "depth100-coverage-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsi-ninth",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-ninth-rung-2026-11-30, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "rsi-ninth-rung-2026-11-30",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsi-sixth",
+   "classification": "DUPLICATE",
+   "reason": "sealed as rsi-sixth-rung",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsi-twelfth",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-twelfth-rung-2026-11-30, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "rsi-twelfth-rung-2026-11-30",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsi-twelfth-pub",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-twelfth-independent-2026-12-01, already counted as DUPLICATE",
+   "sealed_bundle": "rsi-twelfth-independent-2026-12-01",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/rsn",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial",
+   "sealed_bundle": "e477-rsn-resolution-2026-11-29",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/shared-memory-frontier",
+   "classification": "DUPLICATE",
+   "reason": "copy of smf-frontier-law-2026-11-27, already counted as SUPPORTING RSI EVIDENCE",
+   "sealed_bundle": "smf-frontier-law-2026-11-27",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/shared-memory-rsi",
+   "classification": "DUPLICATE",
+   "reason": "copy of shared-memory-rsi-2026-11-27, already counted as FAILED",
+   "sealed_bundle": "shared-memory-rsi-2026-11-27",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/shared-memory-rsi-borrow",
+   "classification": "DUPLICATE",
+   "reason": "copy of shared-memory-rsi-borrow-2026-11-27, already counted as INCONCLUSIVE",
+   "sealed_bundle": "shared-memory-rsi-borrow-2026-11-27",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/srs",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial",
+   "sealed_bundle": "e478-srs-shift-robust-selection-2026-11-29",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/supply",
+   "classification": "DUPLICATE",
+   "reason": "copy of csg-curriculum-supply-2026-11-28, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "csg-curriculum-supply-2026-11-28",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "artifacts/tcl",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e464-tcl-team-contract-lease-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/tct",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e463-tct-team-contract-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/tse",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e465-tse-test-set-escrow-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/vagi_model_arm_2026-11-18",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "model benchmark",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/vbi",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e474-vbi-value-of-information-2026-11-29",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/verification-price",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "sealed study of memory, governance, audit or measurement; no test of an improver",
+   "sealed_bundle": "e440-v-2026-11-27",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "artifacts/xfr",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial",
+   "sealed_bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+   "sealed": true,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr100",
+   "classification": "INVALID",
+   "reason": "hardcoded answer table (found by KSR-101)",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr101",
+   "classification": "FAILED",
+   "reason": "identical to baseline",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr102",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "first order; ties the human design and 2x compute",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr103",
+   "classification": "INVALID",
+   "reason": "the human baseline was denied the data the engine used (found by KSR-104)",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr104",
+   "classification": "INCONCLUSIVE",
+   "reason": "gap collapses with a fair baseline; a learned-prior edge remains",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr105",
+   "classification": "INCONCLUSIVE",
+   "reason": "ties a human given the same split",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr106",
+   "classification": "FAILED",
+   "reason": "second order failed",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr107",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "one labelled probe; its \"second order\" label is a first-order information gain",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr108",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial: tuned step helps, learned update does not",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr109",
+   "classification": "INCONCLUSIVE",
+   "reason": "active probing no better than random",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr110",
+   "classification": "FAILED",
+   "reason": "own verdict NOT_SUPPORTED",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr111",
+   "classification": "SUPPORTING RSI EVIDENCE",
+   "reason": "learns a planted schedule",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr112",
+   "classification": "INCONCLUSIVE",
+   "reason": "partial",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr114",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-kit-4-2026-12-08, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "rsi-kit-4-2026-12-08",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/ksr115",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-kit-4-2026-12-08, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "rsi-kit-4-2026-12-08",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/ksr116",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-kit-4-2026-12-08, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "rsi-kit-4-2026-12-08",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/ksr116k",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-kit-4-2026-12-08, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "rsi-kit-4-2026-12-08",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/ksr116p",
+   "classification": "DUPLICATE",
+   "reason": "copy of rsi-kit-4-2026-12-08, already counted as RSI-RELATED BUT NOT RSI PROOF",
+   "sealed_bundle": "rsi-kit-4-2026-12-08",
+   "sealed": true,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/ksr139",
+   "classification": "BLOCKED",
+   "reason": "preregistration only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr22b",
+   "classification": "INCONCLUSIVE",
+   "reason": "underpowered",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr22r",
+   "classification": "FAILED",
+   "reason": "own verdict NEGATIVE",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr96",
+   "classification": "INCONCLUSIVE",
+   "reason": "second order +0.200 confirmed on one seed set, but loses to the human design and fails transfer",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr99",
+   "classification": "INCONCLUSIVE",
+   "reason": "second order identical (0.000); real memory worse than shuffled",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/ksr_protected_eval",
+   "classification": "RSI-RELATED BUT NOT RSI PROOF",
+   "reason": "evaluator, not a study",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/mech1",
+   "classification": "DUPLICATE",
+   "reason": "artifacts/mech1",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/mech2",
+   "classification": "DUPLICATE",
+   "reason": "artifacts/mech2",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/mech2r",
+   "classification": "DUPLICATE",
+   "reason": "artifacts/mech2r",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 0
+  },
+  {
+   "folder": "experiments/mech8",
+   "classification": "BLOCKED",
+   "reason": "API credit ran out",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  },
+  {
+   "folder": "experiments/vertical_benchmark_2027",
+   "classification": "BLOCKED",
+   "reason": "preregistration only",
+   "sealed_bundle": null,
+   "sealed": false,
+   "new_unit": 1
+  }
+ ],
+ "counts": {
+  "RSI-RELATED BUT NOT RSI PROOF": 67,
+  "SUPPORTING RSI EVIDENCE": 19,
+  "DUPLICATE": 48,
+  "FAILED": 24,
+  "BLOCKED": 20,
+  "INVALID": 5,
+  "INCONCLUSIVE": 28
+ },
+ "method": "copies matched by SHA-256 of preregistration/report files; unsealed folders judged from their own verdicts and, for positive or unclear ones, their reports and controls. Same-team judgment; verifiers of unsealed folders were not rerun."
+}

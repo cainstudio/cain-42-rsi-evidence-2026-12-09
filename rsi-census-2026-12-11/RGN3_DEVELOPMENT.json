@@ -1,0 +1,36 @@
+{
+ "state": "DEVELOPMENT PILOTS. Not preregistered, not hidden-tested, not RSI evidence; raises no RSI level.",
+ "designed_by": "the model-based editing method was designed by the research team (with an AI assistant), not by CAIN",
+ "data": "training instances only; RGN-2 hidden and unfamiliar instances were not used",
+ "scores": "lower is better",
+ "pilot_1_room_to_improve": {
+  "designs_tested": 152,
+  "starting_improver": 0.7975,
+  "human_design": 0.6614,
+  "one_self_edit_mean": 0.6875,
+  "best_design_found": 0.6058,
+  "model_of_lessons_cv_correlation": 0.842,
+  "note": "best of 150 random designs, so optimistic"
+ },
+ "pilot_2_learn_on_one_family_improve_on_another": {
+  "trials": 24,
+  "budget": 40,
+  "means": {
+   "starting improver": 0.7854,
+   "scrambled memory": 0.7165,
+   "human design": 0.7011,
+   "current self-edit method": 0.6959,
+   "memory only, no edit": 0.6775,
+   "new method, no memory": 0.6719,
+   "new method with memory": 0.6634,
+   "new method, no memory, 4x editing budget": 0.6611
+  },
+  "memory_minus_no_memory": {
+   "mean": -0.0085,
+   "se": 0.0053,
+   "reading": "not statistically convincing"
+  },
+  "cost_note": "the memory version also used 400 earlier evaluations"
+ },
+ "pilot_3": "running at publication; 48 trials, a quarter of the editing budget"
+}

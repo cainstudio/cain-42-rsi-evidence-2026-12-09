@@ -1,0 +1,4631 @@
+{
+ "what": "each sealed bundle's own verifier run from a clean copy, 2026-12-11. Non-passing bundles were retried once in a deeper directory with a longer limit; causes of the remaining non-passes are not yet investigated.",
+ "rows": [
+  {
+   "bundle": "ace-autonomous-cognitive-evolution-2026-11-29",
+   "seal": "OMEGA-000000904",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ace2-prior-replication-2026-11-29",
+   "seal": "OMEGA-000000910",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ace3-split-majority-2026-11-29",
+   "seal": "OMEGA-000000916",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "act1-real-activation-2026-11-29",
+   "seal": "OMEGA-000000951",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "acx-surface-invariant-2026-11-29",
+   "seal": "OMEGA-000000880",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ada-adaptive-conformal-2026-11-29",
+   "seal": "OMEGA-000000820",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "amr-anchored-mission-receipt-2026-11-28",
+   "seal": "OMEGA-000000730",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "b1r-second-order-replication-2026-11-30",
+   "seal": "OMEGA-000001015",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "b1r2-independent-replication-2026-11-30",
+   "seal": "OMEGA-000001018",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+   "seal": "OMEGA-000001065",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "bid-block-identifiability-2026-11-30",
+   "seal": "OMEGA-000001071",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "blc-blocked-redecision-2026-11-30",
+   "seal": "OMEGA-000001055",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "blv-blocked-variance-2026-11-30",
+   "seal": "OMEGA-000001064",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cap-capability-activation-2026-11-29",
+   "seal": "OMEGA-000000879",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cba-confirmation-allocation-2026-11-28",
+   "seal": "OMEGA-000000813",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+   "seal": "OMEGA-000000868",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cev-evaluator-quorum-2026-11-29",
+   "seal": "OMEGA-000000845",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cfi-conformal-forecast-2026-11-29",
+   "seal": "OMEGA-000000818",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cga-curriculum-admission-2026-11-28",
+   "seal": "OMEGA-000000793",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cgo-curriculum-organism-2026-11-28",
+   "seal": "OMEGA-000000782",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cic1-cognitive-inheritance-2026-11-29",
+   "seal": "OMEGA-000000922",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cic2-gate-calibration-2026-11-29",
+   "seal": "OMEGA-000000923",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cic3-third-generation-2026-11-29",
+   "seal": "OMEGA-000000926",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cic4-process-self-improvement-2026-11-29",
+   "seal": "OMEGA-000000929",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cic5-third-order-space-2026-11-29",
+   "seal": "OMEGA-000000933",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cic6-learned-research-policy-2026-11-29",
+   "seal": "OMEGA-000000935",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cii-cumulative-intelligence-index-2026-11-29",
+   "seal": "OMEGA-000000876",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cladder-full-1-2026-11-30",
+   "seal": "OMEGA-000001000",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "classel-class-selection-2026-11-29",
+   "seal": "OMEGA-000000917",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "clt-cross-lineage-transfer-2026-11-30",
+   "seal": "OMEGA-000001342",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "clw-closed-loop-world-model-2026-11-29",
+   "seal": "OMEGA-000000887",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cmj-colony-merge-2026-11-28",
+   "seal": "OMEGA-000000728",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "coe-coevolution-plateau-2026-11-29",
+   "seal": "OMEGA-000000940",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cov1-grammar-coverage-2026-11-29",
+   "seal": "OMEGA-000000911",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cov2-partition-discovery-2026-11-29",
+   "seal": "OMEGA-000000914",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "crown-improver-selection-2026-11-30",
+   "seal": "OMEGA-000000996",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "csg-curriculum-supply-2026-11-28",
+   "seal": "OMEGA-000000789",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+   "seal": "OMEGA-000001056",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "csp2-protocol-replication-2026-11-30",
+   "seal": "OMEGA-000001063",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "csp3-sesoi-boundary-2026-11-30",
+   "seal": "OMEGA-000001072",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ctd-confirm-to-decide-2026-11-30",
+   "seal": "OMEGA-000001035",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "cust-customer-harness-2026-11-29",
+   "seal": "OMEGA-000000859",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "depth-evaluation-hierarchy-2026-11-30",
+   "seal": "OMEGA-000001351",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "depth100-coverage-2026-12-01",
+   "seal": "OMEGA-000001340",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "dg7-decision-grade-2026-11-30",
+   "seal": "OMEGA-000001029",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "dsd-depth-scaling-2026-12-01",
+   "seal": "OMEGA-000001344",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "dst-distinct-complete-2026-11-28",
+   "seal": "OMEGA-000000827",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e129-rsi-2026-11-21",
+   "seal": "OMEGA-000000353",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e130-rsi-2026-11-21",
+   "seal": "OMEGA-000000355",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e131-rsi-2026-11-21",
+   "seal": "OMEGA-000000356",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e132-rsi-2026-11-21",
+   "seal": "OMEGA-000000358",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e135-real-tier12-2026-12-01",
+   "seal": "OMEGA-000001335",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e135-rsi-2026-11-21",
+   "seal": "OMEGA-000000360",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e136-rsi-2026-11-21",
+   "seal": "OMEGA-000000361",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e145-mass-scale-research-2026-11-22",
+   "seal": "OMEGA-000000077",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e146-rsi-acceptance-fix-2026-11-22",
+   "seal": "OMEGA-000000078",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e147-diagnosing-proposer-2026-11-22",
+   "seal": "OMEGA-000000079",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e149-replication-2026-11-22",
+   "seal": "OMEGA-000000081",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e150-recursive-research-2026-11-22",
+   "seal": "OMEGA-000000082",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e151-self-writing-research-2026-11-23",
+   "seal": "OMEGA-000000084",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e152-compounding-code-2026-11-23",
+   "seal": "OMEGA-000000083",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e154-claude-research-phase1-2026-11-23",
+   "seal": "OMEGA-000000090",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e154-claude-research-r2-2026-11-23",
+   "seal": "OMEGA-000000087",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e155-superorganism-preregistration-2026-11-23",
+   "seal": "OMEGA-000000086",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "seal": "OMEGA-000000099",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e156-atlas-replication-2026-11-23",
+   "seal": "OMEGA-000000085",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e157-research-organism-2026-11-23",
+   "seal": "OMEGA-000000088",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e158-unified-superorganism-2026-11-23",
+   "seal": "OMEGA-000000091",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e159-meta-rsi-superorganism-2026-11-23",
+   "seal": "OMEGA-000000092",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e160-wallbreaker-superorganism-2026-11-23",
+   "seal": "OMEGA-000000089",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e162-generalization-2026-11-23",
+   "seal": "OMEGA-000000104",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e163-recursive-generalization-2026-11-24",
+   "seal": "OMEGA-000000102",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e164-preregistered-integration-2026-11-24",
+   "seal": "OMEGA-000000103",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e166-generalization-firewall-2026-11-24",
+   "seal": "OMEGA-000000111",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e167-written-vs-chosen-2026-11-24",
+   "seal": "OMEGA-000000114",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e168-generalization-firewall-2026-11-24",
+   "seal": "OMEGA-000000115",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e169-document-accuracy-reader-2026-11-24",
+   "seal": "OMEGA-000000124",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e170-second-order-rsi-2026-11-24",
+   "seal": "OMEGA-000000122",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e172-self-improved-process-2026-11-24",
+   "seal": "OMEGA-000000123",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e173-real-benchmarks-2026-11-24",
+   "seal": "OMEGA-000000126",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e174-harder-benchmarks-2026-11-24",
+   "seal": "OMEGA-000000128",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e175-advanced-software-math-2026-11-24",
+   "seal": "OMEGA-000000127",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e179-compounding-generations-2026-11-24",
+   "seal": "OMEGA-000000131",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e180-prereg-chain-2026-11-24",
+   "seal": "OMEGA-000000142",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e181-compounding-chains-2026-11-24",
+   "seal": "OMEGA-000000159",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e183-rsi-capability-stack-2026-11-24",
+   "seal": "OMEGA-000000136",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e184-rsi-compounding-2026-11-24",
+   "seal": "OMEGA-000000137",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e185-audit-of-e184-2026-11-24",
+   "seal": "OMEGA-000000135",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e186-compounding-conditions-2026-11-24",
+   "seal": "OMEGA-000000138",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e187-strengthened-learner-2026-11-24",
+   "seal": "OMEGA-000000144",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e188-claim-integrity-2026-11-24",
+   "seal": "OMEGA-000000141",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e192-drift-recovery-2026-11-24",
+   "seal": "OMEGA-000000143",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e195-multidomain-rsi-organism-2026-11-24",
+   "seal": "OMEGA-000000145",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e196-adaptive-lml-gp-organism-2026-11-24",
+   "seal": "OMEGA-000000147",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e200-library-rules-2026-11-24",
+   "seal": "OMEGA-000000151",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e201-program-disjoint-2026-11-24",
+   "seal": "OMEGA-000000148",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e202-equal-search-2026-11-24",
+   "seal": "OMEGA-000000150",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e203-new-families-2026-11-24",
+   "seal": "OMEGA-000000153",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e204-source-secret-2026-11-24",
+   "seal": "OMEGA-000000155",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e205-new-families-2026-11-24",
+   "seal": "OMEGA-000000156",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e231-open-world-2026-11-24",
+   "seal": "OMEGA-000000158",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e232-content-transfer-2026-11-24",
+   "seal": "OMEGA-000000162",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e233-forensic-2026-11-24",
+   "seal": "OMEGA-000000163",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e234-governed-nonidentity-2026-11-24",
+   "seal": "OMEGA-000000165",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e235-coverage-nonidentity-2026-11-24",
+   "seal": "OMEGA-000000169",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e236-knowledge-retention-transfer-2026-11-25",
+   "seal": "OMEGA-000000175",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e237-campaign-2026-11-25",
+   "seal": "OMEGA-000000171",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e237-persistent-organism-2026-11-25",
+   "seal": "OMEGA-000000170",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e238-organism-knowledge-2026-11-25",
+   "seal": "OMEGA-000000209",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e239-model-policies-2026-11-25",
+   "seal": "OMEGA-000000174",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e240-unified-organism-2026-11-25",
+   "seal": "OMEGA-000000180",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e241-model-selectors-2026-11-25",
+   "seal": "OMEGA-000000179",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e242-ood-selectors-2026-11-25",
+   "seal": "OMEGA-000000182",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e243-breakthrough-2026-11-25",
+   "seal": "OMEGA-000000184",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e244-integer-policy-2026-11-25",
+   "seal": "OMEGA-000000185",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e245-recursive-ast-2026-11-25",
+   "seal": "OMEGA-000000188",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e246-recursive-policy-2026-11-25",
+   "seal": "OMEGA-000000187",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e247-code-policies-2026-11-25",
+   "seal": "OMEGA-000000189",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e248-robust-rsi-2026-11-25",
+   "seal": "OMEGA-000000200",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e249-graph-policies-2026-11-25",
+   "seal": "OMEGA-000000192",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e250-synth-checkpoints-2026-11-25",
+   "seal": "OMEGA-000000198",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e251-costseq-2026-11-25",
+   "seal": "OMEGA-000000201",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e252-winners-curse-2026-11-25",
+   "seal": "OMEGA-000000204",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e253-nested-cv-2026-11-25",
+   "seal": "OMEGA-000000203",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e255-graph-cv-2026-11-25",
+   "seal": "OMEGA-000000205",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e256-canonical-index-2026-11-25",
+   "seal": "OMEGA-000000207",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e258-ultimate-rsi-2026-11-25",
+   "seal": "OMEGA-000000211",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e259-dnf-structure-2026-11-25",
+   "seal": "OMEGA-000000210",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e261-dnf-replication-2026-11-25",
+   "seal": "OMEGA-000000212",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e262-reproducible-organism-2026-11-25",
+   "seal": "OMEGA-000000218",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e263-heldout-structure-2026-11-25",
+   "seal": "OMEGA-000000213",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e264-larger-grammar-2026-11-25",
+   "seal": "OMEGA-000000215",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e265-beam-grammar-2026-11-25",
+   "seal": "OMEGA-000000216",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e265-exact-structure-2026-11-25",
+   "seal": "OMEGA-000000221",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e266-canonical-index-v2-2026-11-25",
+   "seal": "OMEGA-000000217",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e267-canonical-index-v3-2026-11-25",
+   "seal": "OMEGA-000000222",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e268-complete-solver-2026-11-25",
+   "seal": "OMEGA-000000224",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e269-complete-identifiability-2026-11-25",
+   "seal": "OMEGA-000000228",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e270-quotient-organism-2026-11-25",
+   "seal": "OMEGA-000000229",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e271-active-identification-2026-11-25",
+   "seal": "OMEGA-000000227",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e272-active-identification-2026-11-25",
+   "seal": "OMEGA-000000225",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e273-active-scales-2026-11-25",
+   "seal": "OMEGA-000000231",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e274-model-repair-scale-2026-11-25",
+   "seal": "OMEGA-000000233",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e275-model-prior-2026-11-25",
+   "seal": "OMEGA-000000234",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e280-frontier-benchmarks-2026-11-25",
+   "seal": "OMEGA-000000252",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e281-byzantine-oracle-2026-11-25",
+   "seal": "OMEGA-000000235",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e282-four-oracle-2026-11-25",
+   "seal": "OMEGA-000000236",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e283-audit-gated-2026-11-25",
+   "seal": "OMEGA-000000237",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e284-cross-panel-audit-2026-11-25",
+   "seal": "OMEGA-000000238",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e285-dedup-cross-audit-2026-11-25",
+   "seal": "OMEGA-000000240",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e286-audit-strength-2026-11-25",
+   "seal": "OMEGA-000000241",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e287-adaptive-collusion-2026-11-25",
+   "seal": "OMEGA-000000243",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e288-audit-scales-2026-11-25",
+   "seal": "OMEGA-000000251",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e289-boundary-cascade-2026-11-25",
+   "seal": "OMEGA-000000244",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e290-escalation-strength-2026-11-25",
+   "seal": "OMEGA-000000245",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e291-correlated-anchors-2026-11-25",
+   "seal": "OMEGA-000000246",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e292-crosscheck-2026-11-25",
+   "seal": "OMEGA-000000247",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e293-quorum-threshold-2026-11-25",
+   "seal": "OMEGA-000000248",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e294-correlated-crosschecks-2026-11-25",
+   "seal": "OMEGA-000000249",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e295-index-v4-2026-11-25",
+   "seal": "OMEGA-000000253",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e296-hypothesis-pinning-2026-11-25",
+   "seal": "OMEGA-000000255",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e297-claim-audit-2026-11-25",
+   "seal": "OMEGA-000000254",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e298-index-v5-2026-11-25",
+   "seal": "OMEGA-000000258",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e298-pinning-depth-2026-11-25",
+   "seal": "OMEGA-000000259",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e299-trust-boundary-2026-11-25",
+   "seal": "OMEGA-000000261",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e301-adaptive-decoy-pinning-2026-11-25",
+   "seal": "OMEGA-000000264",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e302-cross-panel-2026-11-25",
+   "seal": "OMEGA-000000263",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e303-warm-start-pinning-2026-11-25",
+   "seal": "OMEGA-000000265",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e305-rule-consensus-2026-11-25",
+   "seal": "OMEGA-000000266",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e306-certificate-identification-2026-11-25",
+   "seal": "OMEGA-000000270",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e307-verification-budgeted-anchoring-2026-11-25",
+   "seal": "OMEGA-000000268",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e308-anchor-budget-scheduling-2026-11-25",
+   "seal": "OMEGA-000000273",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e309-cross-rule-resolution-2026-11-25",
+   "seal": "OMEGA-000000274",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e310-fallible-auditor-2026-11-25",
+   "seal": "OMEGA-000000271",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e311-audit-correlation-2026-11-25",
+   "seal": "OMEGA-000000272",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e312-corruption-budget-2026-11-25",
+   "seal": "OMEGA-000000275",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e313-escalation-ladder-2026-11-25",
+   "seal": "OMEGA-000000278",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e314-unanimity-verified-2026-11-25",
+   "seal": "OMEGA-000000281",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e316-certificate-redundancy-2026-11-25",
+   "seal": "OMEGA-000000277",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e317-hitting-number-2026-11-25",
+   "seal": "OMEGA-000000280",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e318-disjoint-cap-2026-11-25",
+   "seal": "OMEGA-000000283",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e320-deferred-anchor-allocation-2026-11-25",
+   "seal": "OMEGA-000000279",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e321-threshold-selection-2026-11-25",
+   "seal": "OMEGA-000000282",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e322-anchor-completeness-2026-11-25",
+   "seal": "OMEGA-000000289",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e323-surface-attestation-2026-11-25",
+   "seal": "OMEGA-000000285",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e324-fractional-hitting-2026-11-25",
+   "seal": "OMEGA-000000286",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e325-top-stack-normalized-2026-11-25",
+   "seal": "OMEGA-000000288",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e326-fallible-verifier-2026-11-25",
+   "seal": "OMEGA-000000291",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e327-live-surface-verified-2026-11-25",
+   "seal": "OMEGA-000000293",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e327q-quantized-audit-2026-11-25",
+   "seal": "OMEGA-000000296",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e330-live-state-attestation-2026-11-25",
+   "seal": "OMEGA-000000294",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e331-schedule-transfer-2026-11-25",
+   "seal": "OMEGA-000000298",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e331-silent-drift-2026-11-25",
+   "seal": "OMEGA-000000299",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e331d-silent-drift-2026-11-25",
+   "seal": "OMEGA-000000302",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e331l-rule-leases-2026-11-25",
+   "seal": "OMEGA-000000307",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e331r-governed-surface-repair-2026-11-25",
+   "seal": "OMEGA-000000303",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e332-sequential-certificate-2026-11-25",
+   "seal": "OMEGA-000000300",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e333-audit-budget-2026-11-25",
+   "seal": "OMEGA-000000304",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e333-transition-closure-2026-11-25",
+   "seal": "OMEGA-000000309",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e334-buying-disjointness-2026-11-25",
+   "seal": "OMEGA-000000308",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e335-pre-purchase-verification-2026-11-26",
+   "seal": "OMEGA-000000312",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e336-pooled-audit-2026-11-26",
+   "seal": "OMEGA-000000311",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e337-whole-class-certificate-2026-11-26",
+   "seal": "OMEGA-000000323",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e338-repeated-partitions-2026-11-26",
+   "seal": "OMEGA-000000313",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e339-cost-of-trust-2026-11-26",
+   "seal": "OMEGA-000000314",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e340-noisy-audit-2026-11-26",
+   "seal": "OMEGA-000000316",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e340p-certificate-pipeline-2026-11-26",
+   "seal": "OMEGA-000000317",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e341-reread-split-2026-11-26",
+   "seal": "OMEGA-000000318",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e341m-midpipeline-2026-11-26",
+   "seal": "OMEGA-000000319",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e342-adaptive-cascade-2026-11-26",
+   "seal": "OMEGA-000000320",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e342r-retry-policy-2026-11-26",
+   "seal": "OMEGA-000000322",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e343-class-certificates-2026-11-26",
+   "seal": "OMEGA-000000328",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e343g-governed-identification-2026-11-26",
+   "seal": "OMEGA-000000330",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e343x-flaky-purchase-2026-11-26",
+   "seal": "OMEGA-000000331",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e344-refusal-guided-reread-2026-11-26",
+   "seal": "OMEGA-000000332",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e344p-cross-process-2026-11-26",
+   "seal": "OMEGA-000000334",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e345-repair-budget-2026-11-26",
+   "seal": "OMEGA-000000335",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e345r-immediate-revocation-2026-11-26",
+   "seal": "OMEGA-000000338",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e346-exact-minimum-2026-11-26",
+   "seal": "OMEGA-000000337",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e346l-signed-lift-2026-11-26",
+   "seal": "OMEGA-000000342",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e347-replacement-2026-11-26",
+   "seal": "OMEGA-000000339",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e348-robustness-ceiling-2026-11-26",
+   "seal": "OMEGA-000000340",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e349-source-diversity-2026-11-26",
+   "seal": "OMEGA-000000341",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e350-regional-blindness-2026-11-26",
+   "seal": "OMEGA-000000354",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e350g-lift-governance-2026-11-26",
+   "seal": "OMEGA-000000351",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e351-live-assurance-2026-11-26",
+   "seal": "OMEGA-000000350",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e352-source-correlation-2026-11-26",
+   "seal": "OMEGA-000000357",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e352q-lift-quota-2026-11-26",
+   "seal": "OMEGA-000000362",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e353-drift-detection-2026-11-26",
+   "seal": "OMEGA-000000364",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e353p-signed-policy-2026-11-26",
+   "seal": "OMEGA-000000365",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e354-out-of-class-2026-11-26",
+   "seal": "OMEGA-000000367",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e354b-pbft-monotonic-safety-2026-11-26",
+   "seal": "OMEGA-000000366",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e354p-policy-bound-ledger-2026-11-26",
+   "seal": "OMEGA-000000368",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e355a-pbft-anchored-ledger-2026-11-26",
+   "seal": "OMEGA-000000369",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e356-superorganism-name-2026-11-26",
+   "seal": "OMEGA-000000370",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e357-superorganism-docket-2026-11-26",
+   "seal": "OMEGA-000000373",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e357a-anchor-before-accept-2026-11-26",
+   "seal": "OMEGA-000000372",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e358-two-layer-drift-2026-11-26",
+   "seal": "OMEGA-000000376",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e358c-governed-recovery-2026-11-26",
+   "seal": "OMEGA-000000375",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e358s-surface-convergence-2026-11-26",
+   "seal": "OMEGA-000000377",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e359-quorum-law-2026-11-26",
+   "seal": "OMEGA-000000378",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e360-quorum-law-live-2026-11-26",
+   "seal": "OMEGA-000000380",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e360r-policy-admin-rotation-2026-11-26",
+   "seal": "OMEGA-000000379",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e361-cost-curve-2026-11-26",
+   "seal": "OMEGA-000000381",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e361r-detection-recovery-2026-11-26",
+   "seal": "OMEGA-000000382",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e362-targeted-quorum-2026-11-26",
+   "seal": "OMEGA-000000383",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e362b-batched-anchor-2026-11-26",
+   "seal": "OMEGA-000000384",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e363-audit-quorum-2026-11-26",
+   "seal": "OMEGA-000000387",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e363a-self-healing-colony-2026-11-26",
+   "seal": "OMEGA-000000388",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e363l-recovery-lease-2026-11-26",
+   "seal": "OMEGA-000000386",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e364-schedule-timing-2026-11-26",
+   "seal": "OMEGA-000000389",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e365-superorganism-doctrine-2026-11-26",
+   "seal": "OMEGA-000000390",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e366-independence-2026-11-26",
+   "seal": "OMEGA-000000391",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e367-fallible-anchor-quorum-2026-11-26",
+   "seal": "OMEGA-000000392",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e368-correlated-audit-2026-11-26",
+   "seal": "OMEGA-000000394",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e368a-common-mode-limit-2026-11-26",
+   "seal": "OMEGA-000000396",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e368b-synchronous-batch-anchor-2026-11-26",
+   "seal": "OMEGA-000000402",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e368x-exception-recovery-2026-11-26",
+   "seal": "OMEGA-000000395",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e369-flat-budget-2026-11-26",
+   "seal": "OMEGA-000000404",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e369u-exception-union-2026-11-26",
+   "seal": "OMEGA-000000400",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e370-superorganism-doctrine-v2-2026-11-26",
+   "seal": "OMEGA-000000397",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e371-superorganism-lab-2026-11-26",
+   "seal": "OMEGA-000000403",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e371a-common-mode-limit-2026-11-26",
+   "seal": "OMEGA-000000399",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e372a-source-independence-2026-11-26",
+   "seal": "OMEGA-000000408",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e372n-noisy-union-lease-2026-11-26",
+   "seal": "OMEGA-000000406",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e372t-transient-drift-2026-11-26",
+   "seal": "OMEGA-000000409",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e372u-unidentifiable-2026-11-26",
+   "seal": "OMEGA-000000407",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e373a-correlation-curve-2026-11-26",
+   "seal": "OMEGA-000000411",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e373d-cross-process-batch-2026-11-26",
+   "seal": "OMEGA-000000410",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e374-discrete-ast-rsi-transfer-2026-11-26",
+   "seal": "OMEGA-000000417",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e374a-source-diversity-2026-11-26",
+   "seal": "OMEGA-000000415",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e374c-read-independence-2026-11-26",
+   "seal": "OMEGA-000000412",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e374l-leased-queue-2026-11-26",
+   "seal": "OMEGA-000000418",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e375-used-set-law-2026-11-26",
+   "seal": "OMEGA-000000413",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e376-discrete-ast-meta-rsi-transfer-2026-11-26",
+   "seal": "OMEGA-000000420",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e376a-source-diversity-powered-2026-11-26",
+   "seal": "OMEGA-000000421",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e376m-minimax-allocation-2026-11-26",
+   "seal": "OMEGA-000000426",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e376n-noise-curve-2026-11-26",
+   "seal": "OMEGA-000000419",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e377-powered-ast-meta-rsi-transfer-2026-11-26",
+   "seal": "OMEGA-000000425",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e377r-receipt-store-2026-11-26",
+   "seal": "OMEGA-000000422",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e378a-effect-size-2026-11-26",
+   "seal": "OMEGA-000000429",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e378q-digest-index-2026-11-26",
+   "seal": "OMEGA-000000424",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e378s-fallible-second-source-2026-11-26",
+   "seal": "OMEGA-000000423",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e379m-certainty-without-truth-2026-11-26",
+   "seal": "OMEGA-000000428",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e380m-shared-memory-2026-11-26",
+   "seal": "OMEGA-000000431",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e381m-shared-memory-missions-2026-11-26",
+   "seal": "OMEGA-000000432",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e382-memory-equivocation-2026-11-26",
+   "seal": "OMEGA-000000435",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e382f-federated-memory-2026-11-26",
+   "seal": "OMEGA-000000436",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e382m-writer-quorum-2026-11-26",
+   "seal": "OMEGA-000000433",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+   "seal": "OMEGA-000000438",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e383m-durable-memory-2026-11-26",
+   "seal": "OMEGA-000000434",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e384f-durable-federated-memory-2026-11-26",
+   "seal": "OMEGA-000000442",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e384m-effect-intent-2026-11-26",
+   "seal": "OMEGA-000000439",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e385-anchor-lag-window-2026-11-26",
+   "seal": "OMEGA-000000445",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e386f-cross-domain-conflict-2026-11-26",
+   "seal": "OMEGA-000000448",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e387-anchor-quorum-2026-11-26",
+   "seal": "OMEGA-000000451",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+   "seal": "OMEGA-000000455",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e388-quorum-frontier-2026-11-26",
+   "seal": "OMEGA-000000456",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e389-correlated-failures-2026-11-26",
+   "seal": "OMEGA-000000463",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e392a-disagreement-audit-2026-11-26",
+   "seal": "OMEGA-000000440",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+   "seal": "OMEGA-000000449",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e394m-compaction-2026-11-26",
+   "seal": "OMEGA-000000447",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e395m-selective-disclosure-2026-11-26",
+   "seal": "OMEGA-000000453",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e397m-client-enforced-scope-2026-11-26",
+   "seal": "OMEGA-000000459",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e398m-revocation-freshness-2026-11-26",
+   "seal": "OMEGA-000000462",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e398q-qualifier-integrity-2026-11-26",
+   "seal": "OMEGA-000000475",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e400c-public-credibility-2026-11-26",
+   "seal": "OMEGA-000000467",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e401-epoch-key-continuity-2026-11-26",
+   "seal": "OMEGA-000000469",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e401m-grant-attenuation-2026-11-26",
+   "seal": "OMEGA-000000473",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e402c-identity-regeneration-2026-11-26",
+   "seal": "OMEGA-000000474",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e403m-governed-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000553",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+   "seal": "OMEGA-000000555",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e405m-drift-breaks-champion-2026-11-27",
+   "seal": "OMEGA-000000563",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e405x-controlled-drift-2026-11-27",
+   "seal": "OMEGA-000000566",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e405z-frozen-exploration-2026-11-27",
+   "seal": "OMEGA-000000570",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e408r-shared-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000554",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e410m-shared-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000558",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000564",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e412m-verified-memory-2026-11-27",
+   "seal": "OMEGA-000000560",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e413m-verified-memory-2026-11-27",
+   "seal": "OMEGA-000000571",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e414q-byzantine-tolerance-2026-11-27",
+   "seal": "OMEGA-000000565",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+   "seal": "OMEGA-000000562",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000559",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e418m-partition-recovery-2026-11-27",
+   "seal": "OMEGA-000000567",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e419s-memory-scaling-law-2026-11-27",
+   "seal": "OMEGA-000000577",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e420m-division-of-labour-2026-11-27",
+   "seal": "OMEGA-000000575",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e420x-cross-mission-memory-2026-11-27",
+   "seal": "OMEGA-000000576",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e421d-three-host-distributed-2026-11-27",
+   "seal": "OMEGA-000000573",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e422c-rule-consensus-2026-11-27",
+   "seal": "OMEGA-000000584",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e422m-experiment-coordination-2026-11-27",
+   "seal": "OMEGA-000000583",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e422n-negative-knowledge-2026-11-27",
+   "seal": "OMEGA-000000582",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e422x-colony-signal-2026-11-27",
+   "seal": "OMEGA-000000603",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e423n-auditor-quorum-2026-11-27",
+   "seal": "OMEGA-000000588",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e423r-ranking-reliability-2026-11-27",
+   "seal": "OMEGA-000000585",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e424m-portfolio-promotion-2026-11-27",
+   "seal": "OMEGA-000000594",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e424n-working-set-2026-11-27",
+   "seal": "OMEGA-000000590",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e425-ledger-2026-11-27",
+   "seal": "OMEGA-000000589",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e426-cbt-2026-11-27",
+   "seal": "OMEGA-000000591",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e427-loss-2026-11-27",
+   "seal": "OMEGA-000000593",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e427n-byzantine-index-2026-11-27",
+   "seal": "OMEGA-000000592",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e428m-audit-routing-2026-11-27",
+   "seal": "OMEGA-000000596",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e428n-verified-retrieval-2026-11-27",
+   "seal": "OMEGA-000000598",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e429-r-2026-11-27",
+   "seal": "OMEGA-000000597",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e429m-audience-independence-2026-11-27",
+   "seal": "OMEGA-000000600",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e429m-auditor-independence-2026-11-27",
+   "seal": "OMEGA-000000602",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e429n-authoritative-payloads-2026-11-27",
+   "seal": "OMEGA-000000601",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e430-a-2026-11-27",
+   "seal": "OMEGA-000000599",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e431-t-2026-11-27",
+   "seal": "OMEGA-000000607",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e431m-auditor-diversity-2026-11-27",
+   "seal": "OMEGA-000000605",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e431n-retrieval-pipeline-2026-11-27",
+   "seal": "OMEGA-000000606",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e432-a-2026-11-27",
+   "seal": "OMEGA-000000625",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e432m-audit-budget-2026-11-27",
+   "seal": "OMEGA-000000608",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e433-e-2026-11-27",
+   "seal": "OMEGA-000000609",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e433n-cost-frontier-2026-11-27",
+   "seal": "OMEGA-000000610",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e434m-question-selection-2026-11-27",
+   "seal": "OMEGA-000000611",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e435-x-2026-11-27",
+   "seal": "OMEGA-000000612",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e436d-mdd-gate-2026-11-27",
+   "seal": "OMEGA-000000626",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e436m-answer-binding-2026-11-27",
+   "seal": "OMEGA-000000614",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e436n-rsi-byzantine-carrier-2026-11-27",
+   "seal": "OMEGA-000000613",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e437m-signed-binding-2026-11-27",
+   "seal": "OMEGA-000000618",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e437r-lineage-retraction-2026-11-27",
+   "seal": "OMEGA-000000619",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e438-c-2026-11-27",
+   "seal": "OMEGA-000000617",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e438n-policy-learning-2026-11-27",
+   "seal": "OMEGA-000000620",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e439d-governed-collective-correctness-2026-11-27",
+   "seal": "OMEGA-000000621",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e439r-late-poison-2026-11-27",
+   "seal": "OMEGA-000000624",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e440n-denial-of-experiment-2026-11-27",
+   "seal": "OMEGA-000000622",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e441m-budgeted-governance-2026-11-27",
+   "seal": "OMEGA-000000627",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e441r-semantic-audit-2026-11-27",
+   "seal": "OMEGA-000000629",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e442-x-2026-11-27",
+   "seal": "OMEGA-000000628",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e442n-audit-randomisation-2026-11-27",
+   "seal": "OMEGA-000000630",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e443m-measurement-gate-2026-11-27",
+   "seal": "OMEGA-000000631",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e444m-committed-audit-2026-11-27",
+   "seal": "OMEGA-000000633",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e444n-audit-independence-2026-11-27",
+   "seal": "OMEGA-000000632",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e444r-batch-audit-2026-11-27",
+   "seal": "OMEGA-000000635",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e445m-capability-gate-2026-11-27",
+   "seal": "OMEGA-000000636",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e446m-paired-resolution-2026-11-27",
+   "seal": "OMEGA-000000656",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e446n-live-sealed-retrieval-2026-11-27",
+   "seal": "OMEGA-000000657",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e446q-replication-audit-arc-2026-11-27",
+   "seal": "OMEGA-000000659",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e447-r-2026-11-27",
+   "seal": "OMEGA-000000660",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e447m-endpoint-resolution-2026-11-27",
+   "seal": "OMEGA-000000661",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e448m-procedure-gap-2026-11-27",
+   "seal": "OMEGA-000000678",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e448n-receipt-not-reexecution-2026-11-27",
+   "seal": "OMEGA-000000677",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e449m-asymmetric-gap-2026-11-27",
+   "seal": "OMEGA-000000685",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e449q-reviewer-kit-sweep-2026-11-27",
+   "seal": "OMEGA-000000683",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e450m-selection-ledger-2026-11-27",
+   "seal": "OMEGA-000000682",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e450n-correlated-belief-2026-11-27",
+   "seal": "OMEGA-000000681",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e451m-dominant-oracle-2026-11-27",
+   "seal": "OMEGA-000000704",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e452m-surface-convergence-2026-11-27",
+   "seal": "OMEGA-000000686",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e452n-colony-vote-receipt-2026-11-27",
+   "seal": "OMEGA-000000687",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e454n-vote-action-binding-2026-11-27",
+   "seal": "OMEGA-000000705",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e455m-derivational-repair-2026-11-27",
+   "seal": "OMEGA-000000723",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e455r-stopping-rule-2026-11-28",
+   "seal": "OMEGA-000000724",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e456s-organism-scheduler-2026-11-28",
+   "seal": "OMEGA-000000726",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e457c-skill-card-2026-11-28",
+   "seal": "OMEGA-000000729",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e457m-scope-certified-repair-2026-11-28",
+   "seal": "OMEGA-000000765",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+   "seal": "OMEGA-000000767",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e458p-cause-set-2026-11-28",
+   "seal": "OMEGA-000000763",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e459c-contrast-set-2026-11-28",
+   "seal": "OMEGA-000000770",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e459m-nonstationary-routing-2026-11-28",
+   "seal": "OMEGA-000000776",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+   "seal": "OMEGA-000000775",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e460m-memory-conformance-2026-11-28",
+   "seal": "OMEGA-000000774",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e461-credit-ledger-2026-11-28",
+   "seal": "OMEGA-000000778",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e461-halo-hedged-alignment-2026-11-28",
+   "seal": "OMEGA-000000784",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e461-osr-open-set-routing-2026-11-28",
+   "seal": "OMEGA-000000779",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e461m-budget-routing-2026-11-28",
+   "seal": "OMEGA-000000777",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e462-alpha-ledger-2026-11-28",
+   "seal": "OMEGA-000000781",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+   "seal": "OMEGA-000000785",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e463-discovery-ledger-2026-11-28",
+   "seal": "OMEGA-000000788",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e463-selective-action-2026-11-28",
+   "seal": "OMEGA-000000787",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e463-tct-team-contract-2026-11-28",
+   "seal": "OMEGA-000000786",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+   "seal": "OMEGA-000000792",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e464-promotion-gate-2026-11-28",
+   "seal": "OMEGA-000000794",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+   "seal": "OMEGA-000000795",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e464-truth-maintenance-2026-11-28",
+   "seal": "OMEGA-000000791",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+   "seal": "OMEGA-000000803",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+   "seal": "OMEGA-000000801",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e465-tse-test-set-escrow-2026-11-28",
+   "seal": "OMEGA-000000804",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+   "seal": "OMEGA-000000811",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e466-prc-experiment-contract-2026-11-28",
+   "seal": "OMEGA-000000805",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+   "seal": "OMEGA-000000809",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+   "seal": "OMEGA-000000810",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+   "seal": "OMEGA-000000812",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e469-ebq-experiment-queue-2026-11-28",
+   "seal": "OMEGA-000000817",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e470-gma-assurance-certificate-2026-11-29",
+   "seal": "OMEGA-000000822",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e471-gmc-browser-verify-2026-11-29",
+   "seal": "OMEGA-000000826",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e472-gmx-certificate-succession-2026-11-29",
+   "seal": "OMEGA-000000832",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e473-gbx-succession-verifier-2026-11-29",
+   "seal": "OMEGA-000000834",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e474-vbi-value-of-information-2026-11-29",
+   "seal": "OMEGA-000000839",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e475-pvr-partial-verification-2026-11-29",
+   "seal": "OMEGA-000000844",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+   "seal": "OMEGA-000000902",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e477-rsn-resolution-2026-11-29",
+   "seal": "OMEGA-000000907",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+   "seal": "OMEGA-000000912",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e479-cdx-capability-dominance-2026-11-29",
+   "seal": "OMEGA-000000915",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+   "seal": "OMEGA-000001007",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e482-oel-fresh-salt-2026-11-30",
+   "seal": "OMEGA-000001014",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e483-oel-invented-macro-2026-11-30",
+   "seal": "OMEGA-000001019",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e484-oel-joint-identification-2026-11-30",
+   "seal": "OMEGA-000001023",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+   "seal": "OMEGA-000001486",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+   "seal": "OMEGA-000001488",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e488-csp1-cost-selection-2026-12-01",
+   "seal": "OMEGA-000001513",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e513-blind-grammar-transfer-2026-12-01",
+   "seal": "OMEGA-000001512",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e95-recursive-intelligence-2026-11-18",
+   "seal": "OMEGA-000000800",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "eg-docket-2026-11-30",
+   "seal": "OMEGA-000000983",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "evd-evaluation-cache-2026-11-28",
+   "seal": "OMEGA-000000807",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "evidence-genesis-corpus-2026-11-29",
+   "seal": "OMEGA-000000975",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "exs-experiment-set-2026-11-28",
+   "seal": "OMEGA-000000814",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "fdc-forecast-docket-2026-11-29",
+   "seal": "OMEGA-000000837",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "fdy-open-world-foundry-2026-11-29",
+   "seal": "OMEGA-000000900",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "fmr-federated-memory-2026-11-27",
+   "seal": "OMEGA-000000709",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "frd-frontier-docket-2026-11-30",
+   "seal": "OMEGA-000001260",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "gbd-global-registry-2026-11-28",
+   "seal": "OMEGA-000000835",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "genesis2-pure-rsi-2026-11-29",
+   "seal": "OMEGA-000000943",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "gfs-algebraic-improver-2026-12-01",
+   "seal": "OMEGA-000001350",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "gmr-governed-mission-receipt-2026-11-28",
+   "seal": "OMEGA-000000725",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "gmy-assurance-succession-2026-11-29",
+   "seal": "OMEGA-000000838",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "gmz-assurance-succession-2026-11-29",
+   "seal": "OMEGA-000000851",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "gtx-governed-transfer-2026-11-29",
+   "seal": "OMEGA-000000872",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "hpx-operator-headroom-2026-11-30",
+   "seal": "OMEGA-000001036",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ice-intelligence-compounding-2026-11-29",
+   "seal": "OMEGA-000000898",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ifi-intelligence-feeds-intelligence-2026-11-29",
+   "seal": "OMEGA-000000941",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "imb-input-manifest-2026-11-29",
+   "seal": "OMEGA-000000831",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "iocp-intelligence-operations-2026-11-29",
+   "seal": "OMEGA-000000944",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "iocp2-benchmark-reproduction-2026-11-29",
+   "seal": "OMEGA-000000950",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "iocp3-governed-campaign-2026-11-29",
+   "seal": "OMEGA-000000956",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "iop-inheritance-organism-2026-11-29",
+   "seal": "OMEGA-000000924",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "iop2-meta-research-2026-11-29",
+   "seal": "OMEGA-000000931",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lev1-level-e-2026-11-29",
+   "seal": "OMEGA-000000973",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lev2-improver-improvement-2026-11-30",
+   "seal": "OMEGA-000000993",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "leve-evaluation-repair-compounding-2026-12-01",
+   "seal": "OMEGA-000001484",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "leve2-six-generations-2026-12-01",
+   "seal": "OMEGA-000001508",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e1-improver-fixed-point-2026-12-01",
+   "seal": "OMEGA-000001444",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e3-meta-improvement-2026-12-01",
+   "seal": "OMEGA-000001487",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e4-heterogeneous-2026-12-01",
+   "seal": "OMEGA-000001496",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e6-evidence-curve-2026-12-01",
+   "seal": "OMEGA-000001509",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lex-lineage-exchange-2026-11-29",
+   "seal": "OMEGA-000000952",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lex2-induced-divergence-2026-11-29",
+   "seal": "OMEGA-000000958",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lrl-lineage-relay-2026-12-01",
+   "seal": "OMEGA-000001365",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lse-registry-lease-2026-11-28",
+   "seal": "OMEGA-000000852",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lve7-nonfixed-level-e-2026-12-01",
+   "seal": "OMEGA-000001507",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lve8-grammar-level-e-2026-12-01",
+   "seal": "OMEGA-000001511",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mal-mechanism-library-2026-12-01",
+   "seal": "OMEGA-000001345",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "man-trial-manifest-2026-11-29",
+   "seal": "OMEGA-000000823",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mec1-mechanism-class-2026-11-29",
+   "seal": "OMEGA-000000905",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "meta-e135-order-2026-12-01",
+   "seal": "OMEGA-000001363",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mfo-frontier-organism-2026-11-29",
+   "seal": "OMEGA-000000885",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mgt-materiality-gate-2026-12-01",
+   "seal": "OMEGA-000001333",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mlr-two-party-ledger-2026-11-28",
+   "seal": "OMEGA-000000768",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mod1-model-primitive-invention-2026-11-29",
+   "seal": "OMEGA-000000982",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mod1b-heldout-family-2026-11-29",
+   "seal": "OMEGA-000000979",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mod1c-heldout-family-hint-2026-11-29",
+   "seal": "OMEGA-000000981",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mth1-methodology-selection-2026-11-29",
+   "seal": "OMEGA-000000959",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mth2-corrected-equal-budget-2026-11-29",
+   "seal": "OMEGA-000000963",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mvc-customer-verifier-2026-11-28",
+   "seal": "OMEGA-000000772",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "oec-open-ended-composition-2026-11-29",
+   "seal": "OMEGA-000000897",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "oec2-top-k-composition-2026-11-29",
+   "seal": "OMEGA-000000899",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "oid-organism-integrity-2026-11-28",
+   "seal": "OMEGA-000000769",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "omega-organism-2026-11-23",
+   "seal": "OMEGA-000000094",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "omr-operational-mission-receipt-2026-11-28",
+   "seal": "OMEGA-000000766",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "seal": "OMEGA-000000930",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "org2-quantitative-organism-2026-11-29",
+   "seal": "OMEGA-000000936",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p16-real-traffic-ap-2026-11-30",
+   "seal": "OMEGA-000000986",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p17-real-traffic-graded-2026-11-30",
+   "seal": "OMEGA-000000985",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p3-transfer-matrix-2026-11-29",
+   "seal": "OMEGA-000000953",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p4-paired-selection-2026-11-29",
+   "seal": "OMEGA-000000955",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p5-paired-meta-selection-2026-11-29",
+   "seal": "OMEGA-000000957",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p6-substrate-transfer-2026-11-29",
+   "seal": "OMEGA-000000960",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "p7-substrate-powered-2026-11-29",
+   "seal": "OMEGA-000000962",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pad-pareto-admission-2026-11-29",
+   "seal": "OMEGA-000000909",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pbft-safety-fix-2026-11-24",
+   "seal": "OMEGA-000000157",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pbft-safety-hardening-2026-11-26",
+   "seal": "OMEGA-000000363",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pcg-proxy-constraint-2026-11-28",
+   "seal": "OMEGA-000000830",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pds-portfolio-ceiling-2026-11-29",
+   "seal": "OMEGA-000000918",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pps-poisoned-pilot-2026-11-30",
+   "seal": "OMEGA-000001253",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pri-priority-anchor-2026-11-29",
+   "seal": "OMEGA-000000841",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "prs-pure-rsi-genesis-2026-11-29",
+   "seal": "OMEGA-000000947",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "prsi-portfolio-2026-11-27",
+   "seal": "OMEGA-000000587",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "pwr-block-budget-2026-11-30",
+   "seal": "OMEGA-000001069",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "quorum-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000581",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rbc-robust-conformal-2026-11-29",
+   "seal": "OMEGA-000000829",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rbl-repeated-block-2026-11-30",
+   "seal": "OMEGA-000001257",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rdl-depth-ladder-2026-12-01",
+   "seal": "OMEGA-000001338",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "real-governed-workload-2026-11-29",
+   "seal": "OMEGA-000000855",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "real-memory-multi-agent-2026-11-29",
+   "seal": "OMEGA-000000865",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+   "seal": "OMEGA-000000854",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "reg-denominator-2026-11-28",
+   "seal": "OMEGA-000000816",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "review-packet-cladder-lev2-2026-11-30",
+   "seal": "OMEGA-000001005",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rfl-retrieval-flood-2026-11-28",
+   "seal": "OMEGA-000000821",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rhv-review-value-2026-11-29",
+   "seal": "OMEGA-000000853",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rl2d-powered-rep2-2026-12-01",
+   "seal": "OMEGA-000001483",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rl2d-powered-replication-2026-12-01",
+   "seal": "OMEGA-000001377",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rmj-revocation-monotone-2026-11-28",
+   "seal": "OMEGA-000000771",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "seal": "OMEGA-000000995",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rse-representation-expansion-2026-11-30",
+   "seal": "OMEGA-000001321",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-alphabet-expansion-2026-11-30",
+   "seal": "OMEGA-000001315",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-ascent-fifth-rung-2026-11-30",
+   "seal": "OMEGA-000001313",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-depth-100-2026-12-01",
+   "seal": "OMEGA-000001336",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-depth-k3-2026-12-01",
+   "seal": "OMEGA-000001341",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-evidence-audit-2026-12-01",
+   "seal": "OMEGA-000001495",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-gen-phase2-2026-12-01",
+   "seal": "OMEGA-000001348",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-k3-exhaustive-2026-12-01",
+   "seal": "OMEGA-000001343",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-k3-oracle-budget-2026-12-01",
+   "seal": "OMEGA-000001349",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-kit-3-2026-11-30",
+   "seal": "OMEGA-000001256",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-ninth-rung-2026-11-30",
+   "seal": "OMEGA-000001320",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-r6-evidence-2026-12-01",
+   "seal": "OMEGA-000001326",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-r6-label-budget-2026-12-01",
+   "seal": "OMEGA-000001337",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-rl2d-powered-2026-12-01",
+   "seal": "OMEGA-000001493",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-rung6-mechanistic-2026-12-01",
+   "seal": "OMEGA-000001324",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-rungs-sixth-2026-11-30",
+   "seal": "OMEGA-000001318",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-twelfth-independent-2026-12-01",
+   "seal": "OMEGA-000001323",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-twelfth-rung-2026-11-30",
+   "seal": "OMEGA-000001322",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsib-powered-meta-2026-11-30",
+   "seal": "OMEGA-000001008",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr-waste-router-2026-11-30",
+   "seal": "OMEGA-000001033",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rvp-reviewer-packet-2026-11-29",
+   "seal": "OMEGA-000000846",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rwm-real-workload-2026-11-29",
+   "seal": "OMEGA-000000862",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "samp1-sample-frontier-2026-11-29",
+   "seal": "OMEGA-000000920",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sap-standing-approval-2026-11-29",
+   "seal": "OMEGA-000000849",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "scope-signed-call-2026-11-29",
+   "seal": "OMEGA-000000864",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sel1-selection-resolution-2026-11-29",
+   "seal": "OMEGA-000000901",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sel2-replication-2026-11-29",
+   "seal": "OMEGA-000000908",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "shared-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000557",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "shared-memory-rsi-borrow-2026-11-27",
+   "seal": "OMEGA-000000568",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia-1-adaptive-allocation-2026-11-30",
+   "seal": "OMEGA-000001001",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia-cr-certify-retire-2026-11-30",
+   "seal": "OMEGA-000001251",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia10c-segmented-factor-2026-11-30",
+   "seal": "OMEGA-000001070",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia11r-real-cladder-2026-11-30",
+   "seal": "OMEGA-000001077",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia13r-cv-shrinkage-2026-11-30",
+   "seal": "OMEGA-000001248",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia17s-streaming-discovery-2026-11-30",
+   "seal": "OMEGA-000001249",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia18c-cost-aware-streaming-2026-11-30",
+   "seal": "OMEGA-000001250",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "seal": "OMEGA-000001255",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia2-sparse-discovery-2026-11-30",
+   "seal": "OMEGA-000001004",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia20m-guard-audit-2026-11-30",
+   "seal": "OMEGA-000001261",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia21a-alias-gate-2026-11-30",
+   "seal": "OMEGA-000001312",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia3-discovery-cost-2026-11-30",
+   "seal": "OMEGA-000001009",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia4-regime-transfer-2026-11-30",
+   "seal": "OMEGA-000001016",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia5-adaptive-discovery-2026-11-30",
+   "seal": "OMEGA-000001025",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia6-heterogeneous-loading-2026-11-30",
+   "seal": "OMEGA-000001026",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia7-covariate-meta-2026-11-30",
+   "seal": "OMEGA-000001028",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia7c-contrast-shock-2026-11-30",
+   "seal": "OMEGA-000001032",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia7f-multifactor-2026-11-30",
+   "seal": "OMEGA-000001030",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia8c-sparse-contrast-2026-11-30",
+   "seal": "OMEGA-000001037",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia8f-stopped-multifactor-2026-11-30",
+   "seal": "OMEGA-000001038",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sia9c-rotating-contrast-2026-11-30",
+   "seal": "OMEGA-000001059",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sib-provenance-vote-2026-11-28",
+   "seal": "OMEGA-000000808",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "smf-frontier-law-2026-11-27",
+   "seal": "OMEGA-000000580",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sml-superorganism-loop-2026-11-30",
+   "seal": "OMEGA-000001339",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "soo-self-originating-2026-11-29",
+   "seal": "OMEGA-000000896",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "synth-synthesized-operator-2026-11-29",
+   "seal": "OMEGA-000000949",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "trb-tiebreak-capture-2026-11-28",
+   "seal": "OMEGA-000000819",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "trg-triage-2026-11-29",
+   "seal": "OMEGA-000000866",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "tsm-tombstone-merge-2026-11-28",
+   "seal": "OMEGA-000000764",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "vwt-value-weight-2026-11-29",
+   "seal": "OMEGA-000000836",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "xgr-grammar-extension-2026-11-29",
+   "seal": "OMEGA-000000961",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "xir-clean-room-replication-2026-11-30",
+   "seal": "OMEGA-000001325",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+   "seal": "OMEGA-000001031",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e246x-meta-method-transfer-2026-12-01",
+   "seal": "OMEGA-000001522",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e246y-level-e-selector-2026-12-01",
+   "seal": "OMEGA-000001523",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ascent-1-discovery-process-2026-12-01",
+   "seal": "OMEGA-000001524",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "leve9-research-system-2026-12-01",
+   "seal": "OMEGA-000002090",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "vista-1-search-prior-2026-12-01",
+   "seal": "OMEGA-000001526",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e247-representation-escape-2026-12-01",
+   "seal": "OMEGA-000001527",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rde-1-recursive-discovery-2026-12-01",
+   "seal": "OMEGA-000001529",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lex1-recursive-process-2026-12-01",
+   "seal": "OMEGA-000001533",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ler1-level-e-replication-2026-12-01",
+   "seal": "OMEGA-000001534",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ror1-research-organism-2026-12-01",
+   "seal": "OMEGA-000001536",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "levx-powered-level-e-2026-12-01",
+   "seal": "OMEGA-000002091",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lve9-compounding-process-2026-12-01",
+   "seal": "OMEGA-000001537",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ler2-cost-of-discovery-2026-12-01",
+   "seal": "OMEGA-000001539",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-depth-2-saturation-breakthrough-2026-12-01",
+   "seal": "OMEGA-000001549",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-depth-2b-loggap-breakthrough-2026-12-01",
+   "seal": "OMEGA-000001551",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-rungs-2-beyond-six-2026-12-01",
+   "seal": "OMEGA-000001554",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ror2-third-visit-2026-12-01",
+   "seal": "OMEGA-000001543",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lve10-gate-calibration-2026-12-01",
+   "seal": "OMEGA-000001545",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ler3-level-e-docket-2026-12-01",
+   "seal": "OMEGA-000001548",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "arcx-color-role-2026-12-01",
+   "seal": "OMEGA-000002092",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e-reviewer-packet-2026-12-01",
+   "seal": "OMEGA-000001563",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e-supreme-6g-12lin-2026-12-01",
+   "seal": "OMEGA-000001550",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lve11-operator-supply-2026-12-01",
+   "seal": "OMEGA-000001552",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
+   "seal": "OMEGA-000001555",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rca-rsi-failure-2026-12-01",
+   "seal": "OMEGA-000002093",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
+   "seal": "OMEGA-000001559",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
+   "seal": "OMEGA-000001562",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
+   "seal": "OMEGA-000001556",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ror3-protocol-ablation-2026-12-01",
+   "seal": "OMEGA-000001558",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+   "seal": "OMEGA-000001561",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e-omega-recursive-research-2026-12-01",
+   "seal": "OMEGA-000001564",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e-omega-2-multigen-2026-12-01",
+   "seal": "OMEGA-000001565",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rwt-1-real-world-transfer-2026-12-01",
+   "seal": "OMEGA-000001566",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001567",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001568",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lve12-frontier-acquisition-2026-12-01",
+   "seal": "OMEGA-000001571",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rca1-root-cause-2026-12-01",
+   "seal": "OMEGA-000001572",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "adv-falsify-1-campaign-audit-2026-12-01",
+   "seal": "OMEGA-000001569",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "repro-kits-omega-inf2-2026-12-01",
+   "seal": "OMEGA-000001570",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "lex3-fidelity-falsification-2026-12-01",
+   "seal": "OMEGA-000001574",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr1-real-code-repair-process-2026-12-01",
+   "seal": "OMEGA-000001575",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+   "seal": "OMEGA-000001576",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
+   "seal": "OMEGA-000001577",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+   "seal": "OMEGA-000001578",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "level-e-supreme-6g-v2-exp-space-2026-12-01",
+   "seal": "OMEGA-000001579",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+   "seal": "OMEGA-000001580",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+   "seal": "OMEGA-000001581",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+   "seal": "OMEGA-000001584",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr7-open-ended-rsi-ascent-2026-12-01",
+   "seal": "OMEGA-000001589",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr7x-credit-assignment-2026-12-01",
+   "seal": "OMEGA-000001590",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+   "seal": "OMEGA-000001601",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr9d-gate-diagnostic-2026-12-01",
+   "seal": "OMEGA-000001599",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr11s-structural-discovery-2026-12-01",
+   "seal": "OMEGA-000001602",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ceil1-nonrecursive-control-ceiling-2026-12-01",
+   "seal": "OMEGA-000001604",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr9e-reuse-generation-2026-12-01",
+   "seal": "OMEGA-000001605",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr13-structural-selection-2026-12-02",
+   "seal": "OMEGA-000001606",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr9f-shift-boundary-2026-12-01",
+   "seal": "OMEGA-000001609",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr11t-composition-aware-2026-12-01",
+   "seal": "OMEGA-000001608",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr14-ensemble-controlled-2026-12-01",
+   "seal": "OMEGA-000001610",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr9g-calibrated-transfer-2026-12-01",
+   "seal": "OMEGA-000001611",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr9h-powered-calibration-2026-12-01",
+   "seal": "OMEGA-000001612",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr11-structural-rsi-breakthrough-2026-12-01",
+   "seal": "OMEGA-000001613",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr9i-mismatch-control-2026-12-01",
+   "seal": "OMEGA-000001614",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr12-recursive-discovery-compounding-2026-12-01",
+   "seal": "OMEGA-000001616",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+   "seal": "OMEGA-000001618",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr14-scale100-bounded-rsi-2026-12-02",
+   "seal": "OMEGA-000001620",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr15-unified-frontier-rsi-2026-12-02",
+   "seal": "OMEGA-000001622",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+   "seal": "OMEGA-000001626",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+   "seal": "OMEGA-000001627",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr18-external-task-bank-2026-12-02",
+   "seal": "OMEGA-000001628",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr20-governed-rsi-2026-12-02",
+   "seal": "OMEGA-000001636",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr22-ultimate-rsi-evolution-2026-12-02",
+   "seal": "OMEGA-000001637",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+   "seal": "OMEGA-000001639",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+   "seal": "OMEGA-000001642",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+   "seal": "OMEGA-000001647",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr25-latent-subgoal-rsi-2026-12-02",
+   "seal": "OMEGA-000001653",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr25x-bridge-disjoint-audit-2026-12-02",
+   "seal": "OMEGA-000001655",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+   "seal": "OMEGA-000001657",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+   "seal": "OMEGA-000001658",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "arcx2-object-centric-2026-12-02",
+   "seal": "OMEGA-000002089",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr28-persistent-governed-memory-rsi-2026-12-02",
+   "seal": "OMEGA-000001661",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr34-open-ended-rsi-2026-12-03",
+   "seal": "OMEGA-000001914",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr1-retention-rsi-2026-12-04",
+   "seal": "OMEGA-000001918",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr2-capacity-ceiling-2026-12-04",
+   "seal": "OMEGA-000001921",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "name-evidence-2-2026-12-04",
+   "seal": "OMEGA-000001920",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "name-docket-2026-12-04",
+   "seal": "OMEGA-000001922",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr2-distillation-2026-12-04",
+   "seal": "OMEGA-000001957",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "arc-cycle1-2026-12-04",
+   "seal": "OMEGA-000001962",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr3-partitioning-2026-12-04",
+   "seal": "OMEGA-000001961",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr4-capacity-2026-12-04",
+   "seal": "OMEGA-000001964",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "arc-live-1-blocked-2026-12-04",
+   "seal": "OMEGA-000001966",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr5-breadth-2026-12-04",
+   "seal": "OMEGA-000001967",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr4-capacity-scaling-2026-12-04",
+   "seal": "OMEGA-000001968",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr6-filter-2026-12-04",
+   "seal": "OMEGA-000001969",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr7-predict-2026-12-04",
+   "seal": "OMEGA-000001970",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rtr8-cross-2026-12-04",
+   "seal": "OMEGA-000001972",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr79-meta-program-transfer-2026-12-06",
+   "seal": "OMEGA-000002003",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr81-autonomous-invention-meta-improvement-2026-12-06",
+   "seal": "OMEGA-000002015",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr46-capability-ladder-2026-12-05",
+   "seal": "OMEGA-000002016",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr47-nonstationary-2026-12-05",
+   "seal": "OMEGA-000002017",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr49-operator-synthesis-2026-12-05",
+   "seal": "OMEGA-000002018",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr50-primitive-invention-2026-12-05",
+   "seal": "OMEGA-000002019",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr60-meta-prior-2026-12-05",
+   "seal": "OMEGA-000002020",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr77-meta-improver-evolution-2026-12-05",
+   "seal": "OMEGA-000002031",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr51-curriculum-free-2026-12-05",
+   "seal": "OMEGA-000002032",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr69-frozen-200-controlled-curriculum-2026-12-05",
+   "seal": "OMEGA-000002036",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr81r-autonomous-invention-meta-improvement-2026-12-06",
+   "seal": "OMEGA-000002034",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr87-latent-factor-action-synthesis-2026-12-06",
+   "seal": "OMEGA-000002042",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr83-recursive-intelligence-breakthrough-2026-12-06",
+   "seal": "OMEGA-000002072",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr84-recursive-intelligence-frontier-2026-12-06",
+   "seal": "OMEGA-000002052",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr84r-engine-replay-2026-12-06",
+   "seal": "OMEGA-000002057",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr85-synthesizing-missing-operator-2026-12-06",
+   "seal": "OMEGA-000002054",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr86-repair-ceiling-2026-12-06",
+   "seal": "OMEGA-000002055",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr88-compact-polynomial-recovery-2026-12-06",
+   "seal": "OMEGA-000002056",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr92-shared-mechanism-discovery-2026-12-07",
+   "seal": "OMEGA-000002065",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "omega-content-ledger-2026-12-07",
+   "seal": "OMEGA-000002069",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr95-cain43-recursive-discovery-2026-12-07",
+   "seal": "OMEGA-000002083",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr98-cain43-curiosity-transfer-2026-12-08",
+   "seal": "OMEGA-000002086",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr118-135-rsi-institution-2026-12-08",
+   "seal": "OMEGA-000002105",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr113-116k-recursive-improvement-2026-12-08",
+   "seal": "OMEGA-000002107",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr136-autonomous-scientific-superorganism-2026-12-08",
+   "seal": "OMEGA-000002109",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr137-recursive-improver-breakthrough-2026-12-08",
+   "seal": "OMEGA-000002110",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr138-collective-to-single-lineage-distillation-2026-12-08",
+   "seal": "OMEGA-000002112",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rsi-kit-4-2026-12-08",
+   "seal": "OMEGA-000002119",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop1-second-order-shared-linkage-2026-12-09",
+   "seal": "OMEGA-000002132",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop2-second-order-powered-2026-12-09",
+   "seal": "OMEGA-000002133",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop3-drift-evidence-memory-2026-12-09",
+   "seal": "OMEGA-000002134",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop4-self-rewritten-update-rule-2026-12-09",
+   "seal": "OMEGA-000002135",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop5-real-model-self-notes-2026-12-09",
+   "seal": "OMEGA-000002136",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "extbench-rsi-1-canonical-ml-2026-12-09",
+   "seal": "OMEGA-000002138",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop6-safe-self-notes-2026-12-09",
+   "seal": "OMEGA-000002139",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "sop7-self-designed-policy-2026-12-09",
+   "seal": "OMEGA-000002141",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr139i-independent-distillation-2026-12-09",
+   "seal": "OMEGA-000002153",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rgn1-recursive-genesis-2026-12-10",
+   "seal": "OMEGA-000002174",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "capa-capability-acquisition-2026-11-29",
+   "seal": "OMEGA-000000877",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "clr-continual-governed-memory-2026-11-29",
+   "seal": "OMEGA-000000871",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "cmp-composition-2026-11-29",
+   "seal": "OMEGA-000000964",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "e148-confirmatory-rsi-2026-11-22",
+   "seal": "OMEGA-000000080",
+   "seal_verdict": "DENIED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "e165-self-improver-breakthrough-2026-11-24",
+   "seal": "OMEGA-000000101",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "e287-four-oracle-2026-11-25",
+   "seal": "OMEGA-000000242",
+   "seal_verdict": "ALLOWED",
+   "status": "BUNDLE_MISSING"
+  },
+  {
+   "bundle": "e295-complete-version-space-2026-11-25",
+   "seal": "OMEGA-000000256",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "e369-flat-budget-2026-11-26.denied-398",
+   "seal": "OMEGA-000000398",
+   "seal_verdict": "DENIED",
+   "status": "BUNDLE_MISSING"
+  },
+  {
+   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+   "seal": "OMEGA-000000437",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e392m-two-host-memory-2026-11-26",
+   "seal": "OMEGA-000000443",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+   "seal": "OMEGA-000000450",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e396r-replicated-apply-2026-11-26",
+   "seal": "OMEGA-000000454",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e397r-per-replica-proofs-2026-11-26",
+   "seal": "OMEGA-000000458",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e399r-cross-host-proof-2026-11-26",
+   "seal": "OMEGA-000000464",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e400r-chained-epochs-2026-11-26",
+   "seal": "OMEGA-000000466",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e402r-cross-host-epochs-2026-11-26",
+   "seal": "OMEGA-000000472",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e440-v-2026-11-27",
+   "seal": "OMEGA-000000623",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "e464-evg-bounded-memory-2026-11-28",
+   "seal": "OMEGA-000000802",
+   "seal_verdict": "ALLOWED",
+   "status": "TIMEOUT"
+  },
+  {
+   "bundle": "e487-rdx2-hard-family-2026-12-01",
+   "seal": "OMEGA-000001506",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "frj-research-judgment-2026-11-29",
+   "seal": "OMEGA-000000873",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
+   "seal": "OMEGA-000000906",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "ice3-three-paradigm-2026-11-29",
+   "seal": "OMEGA-000000913",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "seal": "OMEGA-000000937",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "omega-seal-2026-11-23",
+   "seal": "OMEGA-000000093",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "prm-provenance-market-2026-11-28",
+   "seal": "OMEGA-000000824",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "qrg-quorum-registry-2026-11-28",
+   "seal": "OMEGA-000000847",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "rcp-run-passport-2026-11-28",
+   "seal": "OMEGA-000000833",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "real-precision-repair-2026-11-29",
+   "seal": "OMEGA-000000863",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "rsi-kit-2-2026-11-30",
+   "seal": "OMEGA-000001067",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "rsi-reviewer-kit-2026-11-30",
+   "seal": "OMEGA-000001013",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "rsi-sixth-rung-2026-11-30",
+   "seal": "OMEGA-000001317",
+   "seal_verdict": "DENIED",
+   "status": "BUNDLE_MISSING"
+  },
+  {
+   "bundle": "sia12m-pilot-audit-2026-11-30",
+   "seal": "OMEGA-000001183",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "synth2-inheritance-budget-2026-11-29",
+   "seal": "OMEGA-000000968",
+   "seal_verdict": "ALLOWED",
+   "status": "TIMEOUT"
+  },
+  {
+   "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+   "seal": "OMEGA-000001585",
+   "seal_verdict": "ALLOWED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "ksr26-model-invented-miners-2026-12-02",
+   "seal": "OMEGA-000001656",
+   "seal_verdict": "DENIED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "ksr69-200-rung-extension-2026-12-05",
+   "seal": "OMEGA-000002025",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr70-failure-directed-recovery-2026-12-05",
+   "seal": "OMEGA-000002026",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr72-reliability-2026-12-05",
+   "seal": "OMEGA-000002027",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr73-obsolescence-2026-12-05",
+   "seal": "OMEGA-000002028",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr75-compounding-2026-12-05",
+   "seal": "OMEGA-000002029",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr76-recursive-improvement-breakthrough-2026-12-05",
+   "seal": "OMEGA-000002030",
+   "seal_verdict": "DENIED",
+   "status": "FAIL"
+  },
+  {
+   "bundle": "ksr65-curriculum-free-2026-12-05",
+   "seal": "OMEGA-000002033",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  },
+  {
+   "bundle": "ksr68-strict-rpr-2026-12-05",
+   "seal": "OMEGA-000002035",
+   "seal_verdict": "ALLOWED",
+   "status": "PASS"
+  }
+ ]
+}

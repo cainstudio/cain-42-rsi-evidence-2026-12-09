@@ -1,0 +1,32 @@
+{
+ "state": "DEVELOPMENT PILOT. Not preregistered or hidden-tested; not RSI evidence",
+ "trials": 48,
+ "editing_budget": 10,
+ "scores": "lower is better",
+ "means": {
+  "starting improver": 0.785,
+  "scrambled memory": 0.7662,
+  "current self-edit method": 0.7613,
+  "new method, no memory": 0.7253,
+  "human design": 0.7009,
+  "new method, no memory, 4x editing budget": 0.6823,
+  "memory only, no edit": 0.6734,
+  "new method with memory": 0.6717,
+  "current self-edit method, starting from the remembered design": 0.6695
+ },
+ "differences": {
+  "memory minus no memory": [
+   -0.0536,
+   0.012
+  ],
+  "memory minus memory only, no edit": [
+   -0.0018,
+   0.0037
+  ],
+  "memory minus current method from the remembered design": [
+   0.0021,
+   0.004
+  ]
+ },
+ "reading": "Remembered knowledge transfers and helps when the editing budget is small. But further editing adds nothing measurable beyond using the remembered design, so this is inheritance, not a better ability to improve. The memory cost 400 earlier evaluations."
+}

@@ -1,0 +1,266 @@
+{
+ "adjudicated_by": "same-team reading of the sealed record, 2026-12-11; ordinal, arguable, not independent",
+ "dimensions": {
+  "A": {
+   "name": "Autonomous discovery",
+   "level": 3,
+   "evidence": [
+    "OEL-1/OEL-1R",
+    "KSR-92",
+    "KSR-87"
+   ],
+   "against": [
+    "E163-E170",
+    "LVE-11",
+    "MEC-1"
+   ],
+   "missing": "a mechanism found outside a human-declared grammar"
+  },
+  "B": {
+   "name": "Autonomous implementation",
+   "level": 2,
+   "evidence": [
+    "KSR-16",
+    "KSR-17"
+   ],
+   "against": [
+    "E151",
+    "E152",
+    "E167"
+   ],
+   "missing": "self-written code accepted and confirmed on sealed tasks"
+  },
+  "C": {
+   "name": "Verified target improvement",
+   "level": 3,
+   "evidence": [
+    "KSR-20 (reproduced internally)",
+    "E166",
+    "KSR-139I",
+    "PRS-1 I1"
+   ],
+   "against": [
+    "E145",
+    "E165"
+   ],
+   "missing": "the same on externally authored tasks"
+  },
+  "D": {
+   "name": "Improver improves itself",
+   "level": 2,
+   "evidence": [
+    "E172",
+    "SOP-3",
+    "IOP-2",
+    "SOP-6"
+   ],
+   "against": [
+    "RGN-1",
+    "SOP-4",
+    "SOP-7",
+    "KSR-143R",
+    "KSR-139I",
+    "LEV-1..3",
+    "B1-R/R2"
+   ],
+   "missing": "beat equal-trial random search with a self-selected rule"
+  },
+  "E": {
+   "name": "Successive improvers improve",
+   "level": 1,
+   "evidence": [],
+   "against": [
+    "LEVEL-E 1..6",
+    "LEX-1",
+    "LEX-3",
+    "PRS-1",
+    "META-1",
+    "LVE-9",
+    "RGN-1 H8"
+   ],
+   "missing": "generation k is a better editor than generation j<k"
+  },
+  "F": {
+   "name": "Generational compounding",
+   "level": 2,
+   "evidence": [
+    "E181",
+    "E186 (vanishes when concepts change)",
+    "SOP-3 H4"
+   ],
+   "against": [
+    "E180",
+    "E187",
+    "E203",
+    "E205",
+    "KSR-34"
+   ],
+   "missing": "compounding that survives changed concepts and equal compute"
+  },
+  "G": {
+   "name": "Capability inheritance",
+   "level": 3,
+   "evidence": [
+    "PRS-1 I1",
+    "KSR-139I near-domain +0.17",
+    "KSR-92"
+   ],
+   "against": [
+    "KSR-139I far domain -0.09/-0.16"
+   ],
+   "missing": "inheritance on externally authored tasks"
+  },
+  "H": {
+   "name": "Failure-driven improvement",
+   "level": 2,
+   "evidence": [
+    "KSR-20 diagnosis"
+   ],
+   "against": [
+    "RGN-1 H6/H7",
+    "KSR-143R memory arms",
+    "KSR-81R shuffled memory = real memory"
+   ],
+   "missing": "failure memory beats shuffled memory"
+  },
+  "I": {
+   "name": "Cross-domain transfer",
+   "level": 2,
+   "evidence": [
+    "E231",
+    "E232",
+    "CLT-2B"
+   ],
+   "against": [
+    "XLT-1",
+    "E195",
+    "KSR-139I",
+    "SIA-11R"
+   ],
+   "missing": "positive transfer to an unrelated external domain"
+  },
+  "J": {
+   "name": "Collective improvement",
+   "level": 2,
+   "evidence": [
+    "OEL-1 exchange",
+    "E420-M"
+   ],
+   "against": [
+    "E425-L",
+    "CLR",
+    "META-1",
+    "RGN-1 H9",
+    "KSR-73"
+   ],
+   "missing": "collective beats best single lineage at equal content and compute"
+  },
+  "K": {
+   "name": "Long-term retention",
+   "level": 2,
+   "evidence": [
+    "SMF",
+    "KSR-25M",
+    "RTR-1"
+   ],
+   "against": [
+    "KSR-72"
+   ],
+   "missing": "retention across changed environments"
+  },
+  "L": {
+   "name": "Independent reproduction",
+   "level": 0,
+   "evidence": [
+    "owner-reported KSR-81R rerun (not independent)"
+   ],
+   "against": [],
+   "missing": "one unaffiliated party re-executes a live engine"
+  },
+  "M": {
+   "name": "Evaluator independence",
+   "level": 3,
+   "evidence": [
+    "KSR-139I and RGN-1 host-separated secrets"
+   ],
+   "against": [
+    "KSR-136..138 answer key",
+    "KSR-4 witness leak"
+   ],
+   "missing": "evaluator run by someone else"
+  },
+  "N": {
+   "name": "Efficiency per unit compute",
+   "level": 2,
+   "evidence": [
+    "DG7",
+    "CTD",
+    "SIA-8F (simulated)"
+   ],
+   "against": [
+    "E156",
+    "KSR-143R equal compute"
+   ],
+   "missing": "efficiency gain on a real workload"
+  },
+  "O": {
+   "name": "Generalisation beyond development tasks",
+   "level": 2,
+   "evidence": [
+    "CLADDER-FULL-1 (external, not RSI)",
+    "KSR-18"
+   ],
+   "against": [
+    "E162",
+    "E166 wording C",
+    "MECH-6/7 MBPP null"
+   ],
+   "missing": "RSI gain on external held-out tasks"
+  }
+ },
+ "candidates": [
+  {
+   "id": "RGN-2",
+   "status": "RUNNING",
+   "targets": [
+    "D",
+    "E",
+    "C",
+    "I",
+    "J"
+   ],
+   "why": "first recursion test on externally authored benchmarks with random-search and equal-compute controls",
+   "cost_usd": 0
+  },
+  {
+   "id": "External rerun of KSR-20",
+   "status": "NEEDS OWNER",
+   "targets": [
+    "L"
+   ],
+   "why": "independent reproduction is the lowest dimension and no local experiment can raise it",
+   "cost_usd": "reviewer fee or none"
+  },
+  {
+   "id": "MECH-8 resume (model-written repair lessons on MBPP)",
+   "status": "NEEDS API CREDIT",
+   "targets": [
+    "B",
+    "H",
+    "O"
+   ],
+   "why": "real surface with headroom; halted when the API balance ran out",
+   "cost_usd": "about 1.5"
+  },
+  {
+   "id": "Widened representation (programs, not genes)",
+   "status": "DESIGN",
+   "targets": [
+    "A",
+    "B"
+   ],
+   "why": "gene spaces saturate; random search matches directed search inside them",
+   "cost_usd": 0
+  }
+ ]
+}
