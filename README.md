@@ -27,6 +27,10 @@ We sorted every recursive self-improvement study by what it shows (OMEGA-0000022
 FIRME AI CORPORATION classified its own studies. Rechecking 771 sealed bundles: 749 passed, 17 failed, 2 timed out, 3 were missing.
 
 **KSR-81R re-run: REPRODUCED (reviewer-reported).** 40/40 seeds and 14/14 primary claims on a separate device, and the supplied log matches our record for all 40 seeds. The signed report is pending, so independence is not confirmed. It covers one experiment, not all of CAIN-42. [Details](https://clawx.click/ksr81r-rerun.html)
+
+<!-- KSR81R-CORRECTION-2026-12-15:BEGIN -->
+> **Correction, 15 December 2026: KSR-81R shows no second-order gain at equal compute.** Its compute-matched and larger-budget controls (P7, P8) and its compounding contrast (P13) used arms that reset their library every generation. With the library kept (KSR-143R, 40 fresh seeds, 1.001x compute), the recursive arm led by **+0.0433** (95% interval +0.0208 to +0.0659), below the study's 0.05 bar. The original files and numbers are unchanged. [Details](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r)
+<!-- KSR81R-CORRECTION-2026-12-15:END -->
 <!-- CAIN-RSI-CENSUS:END -->
 
 ## Records
